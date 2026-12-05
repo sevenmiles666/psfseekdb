@@ -22,6 +22,7 @@
 #include <unistd.h>
 
 #include "sql/engine/ob_exec_context.h"
+#include "query/engine/expr/ob_expr_lob_utils.h"
 #include "sql/session/ob_sql_session_info.h"
 
 namespace oceanbase
@@ -258,7 +259,7 @@ int ObFileScanOp::project_cells()
       const ObFileCell &cell = cells_.at(column_idx);
       const ObFileColumnType type = static_cast<ObFileColumnType>(
         file_spec().file_column_types_.at(column_idx));
-      OZ (write_cell(cell, type, datum));
+      OZ (write_cell(cell, type, *expr, datum, eval_ctx_.get_batch_idx()));
       OX (expr->set_evaluated_projected(eval_ctx_));
     }
   }
@@ -267,7 +268,9 @@ int ObFileScanOp::project_cells()
 
 int ObFileScanOp::write_cell(const ObFileCell &cell,
                              const ObFileColumnType type,
-                             ObDatum &datum)
+                             const ObExpr &expr,
+                             ObDatum &datum,
+                             const int64_t batch_idx)
 {
   int ret = OB_SUCCESS;
   if (cell.is_null_ || ObFileColumnType::NULL_TYPE == type) {
@@ -282,6 +285,14 @@ int ObFileScanOp::write_cell(const ObFileCell &cell,
     datum.set_date(cell.date_value_);
   } else if (ObFileColumnType::DATETIME == type) {
     datum.set_datetime(cell.datetime_value_);
+  } else if (ObFileColumnType::JSON == type) {
+    const std::string &bytes = cell.string_value_;
+    ObTextStringDatumResult result(ObJsonType, &expr, &eval_ctx_, &datum);
+    if (OB_FAIL(result.init_with_batch_idx(bytes.length(), batch_idx))) {
+    } else if (OB_FAIL(result.append(bytes.data(), bytes.length()))) {
+    } else {
+      result.set_result();
+    }
   } else if (ObFileColumnType::VARCHAR == type) {
     datum.set_string(cell.string_value_.data(), cell.string_value_.length());
   } else {
@@ -361,7 +372,7 @@ int ObFileScanOp::inner_get_next_batch(const int64_t max_row_cnt)
         } else if (OB_FAIL(write_cell(batch_cells_.at(row_idx).at(column_idx),
                                      static_cast<ObFileColumnType>(
                                        file_spec().file_column_types_.at(column_idx)),
-                                     datums[row_idx]))) {
+                                     *expr, datums[row_idx], row_idx))) {
           LOG_WARN("failed to write file batch cell", K(ret), K(row_idx), K(column_idx));
         }
       }

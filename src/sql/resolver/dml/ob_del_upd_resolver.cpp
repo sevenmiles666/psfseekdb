@@ -534,15 +534,31 @@ int ObDelUpdResolver::resolve_additional_assignments(ObIArray<ObTableAssignment>
       bool ai_rowkey_assigned = false;
       if (!session_info_->is_ai_column_internal_dml()
           && table_schema->get_ai_column_schema_count() > 0) {
+        ObSEArray<ObAssignment, 8> changed_assignments;
+        for (int64_t j = 0; OB_SUCC(ret) && j < assigns.at(i).assignments_.count(); ++j) {
+          const ObAssignment &assign = assigns.at(i).assignments_.at(j);
+          const ObRawExpr *value = assign.expr_;
+          if (nullptr != value && T_FUN_COLUMN_CONV == value->get_expr_type()) {
+            value = value->get_param_expr(4);
+          }
+          const bool self_assignment = nullptr != value && value->is_column_ref_expr()
+              && assign.column_expr_->get_table_id()
+                     == static_cast<const ObColumnRefRawExpr *>(value)->get_table_id()
+              && assign.column_expr_->get_column_id()
+                     == static_cast<const ObColumnRefRawExpr *>(value)->get_column_id();
+          if (!self_assignment && OB_FAIL(changed_assignments.push_back(assign))) {
+            LOG_WARN("failed to collect changed AI inputs", K(ret));
+          }
+        }
         ObArray<uint64_t> rowkey_ids;
-        if (OB_FAIL(table_schema->get_rowkey_info().get_column_ids(rowkey_ids))) {
+        if (OB_SUCC(ret) && OB_FAIL(table_schema->get_rowkey_info().get_column_ids(rowkey_ids))) {
           LOG_WARN("failed to get rowkey columns for AI assignment", K(ret),
                    KPC(table_schema));
         }
         for (int64_t j = 0; OB_SUCC(ret) && !ai_rowkey_assigned
                 && j < rowkey_ids.count(); ++j) {
           if (OB_FAIL(ObResolverUtils::check_whether_assigned(
-                  stmt, assigns.at(i).assignments_, table_item->table_id_,
+                  stmt, changed_assignments, table_item->table_id_,
                   rowkey_ids.at(j), ai_rowkey_assigned))) {
             LOG_WARN("failed to check AI rowkey assignment", K(ret), K(j));
           }
@@ -563,11 +579,11 @@ int ObDelUpdResolver::resolve_additional_assignments(ObIArray<ObTableAssignment>
             if (OB_ISNULL(dependency)) {
               ret = OB_SCHEMA_ERROR;
             } else if (OB_FAIL(ObResolverUtils::check_whether_assigned(
-                           stmt, assigns.at(i).assignments_, table_item->table_id_,
+                           stmt, changed_assignments, table_item->table_id_,
                            dependency_id, affected))) {
               LOG_WARN("failed to check AI dependency assignment", K(ret), K(dependency_id));
             } else if (!affected && OB_FAIL(check_need_assignment(
-                           assigns.at(i).assignments_, table_item->table_id_,
+                           changed_assignments, table_item->table_id_,
                            trigger_exist, *dependency, affected))) {
               LOG_WARN("failed to check implicit AI dependency assignment", K(ret), K(dependency_id));
             }
