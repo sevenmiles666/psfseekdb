@@ -1,0 +1,54 @@
+--disable_query_log
+SET @saved_sql_mode=@@session.sql_mode;
+SET NAMES utf8mb4;
+--exec python3 tools/deploy/mysql_test/test_suite/ai_function/include/ai_column_mock.py start 19131
+CALL DBMS_AI_SERVICE.CREATE_AI_MODEL('round1_rowkey_embed','{"type":"dense_embedding","model_name":"mock-embed"}');
+CALL DBMS_AI_SERVICE.CREATE_AI_MODEL_ENDPOINT('round1_rowkey_ep','{"ai_model_name":"round1_rowkey_embed","url":"http://127.0.0.1:19131/v1/embeddings","access_key":"local-fixture","provider":"openai","request_model_name":"mock-embed"}');
+SET SESSION sql_mode='';
+CREATE TABLE round1_rowkey_default_definition(id VARCHAR(100) COLLATE utf8mb4_bin PRIMARY KEY, content VARCHAR(100), emb VECTOR(4) AI COLUMN(AI_EMBED('round1_rowkey_embed',content)) WITH(sync_mode='async',max_retries=2));
+SET SESSION sql_mode='NO_BACKSLASH_ESCAPES';
+INSERT INTO round1_rowkey_default_definition(id,content) VALUES (CONVERT(X'615C6E' USING utf8mb4),'vec-ten'),(CONVERT(X'612762' USING utf8mb4),'vec-ten'),(CONVERT(X'E4B8ADE69687' USING utf8mb4),'vec-ten'),('plain','vec-ten');
+let $retry = 300;
+let $ready = 0;
+while ($retry)
+{
+  let $ready = `SELECT COUNT(*)=4 FROM round1_rowkey_default_definition WHERE emb=[10,0,0,0]`;
+  if ($ready == 1)
+  {
+    let $retry = 0;
+  }
+  if ($ready == 0)
+  {
+    --real_sleep 0.1
+    dec $retry;
+  }
+}
+eval SELECT $ready AS default_definition_ready;
+SELECT HEX(id) AS key_hex, emb=[10,0,0,0] AS embedding_matches FROM round1_rowkey_default_definition ORDER BY HEX(id);
+DROP TABLE round1_rowkey_default_definition;
+SET SESSION sql_mode='NO_BACKSLASH_ESCAPES';
+CREATE TABLE round1_rowkey_no_backslash_definition(id VARCHAR(100) COLLATE utf8mb4_bin PRIMARY KEY, content VARCHAR(100), emb VECTOR(4) AI COLUMN(AI_EMBED('round1_rowkey_embed',content)) WITH(sync_mode='async',max_retries=2));
+SET SESSION sql_mode='';
+INSERT INTO round1_rowkey_no_backslash_definition(id,content) VALUES (CONVERT(X'615C6E' USING utf8mb4),'vec-ten'),(CONVERT(X'612762' USING utf8mb4),'vec-ten'),(CONVERT(X'E4B8ADE69687' USING utf8mb4),'vec-ten'),('plain','vec-ten');
+let $retry = 300;
+let $ready = 0;
+while ($retry)
+{
+  let $ready = `SELECT COUNT(*)=4 FROM round1_rowkey_no_backslash_definition WHERE emb=[10,0,0,0]`;
+  if ($ready == 1)
+  {
+    let $retry = 0;
+  }
+  if ($ready == 0)
+  {
+    --real_sleep 0.1
+    dec $retry;
+  }
+}
+eval SELECT $ready AS no_backslash_definition_ready;
+SELECT HEX(id) AS key_hex, emb=[10,0,0,0] AS embedding_matches FROM round1_rowkey_no_backslash_definition ORDER BY HEX(id);
+DROP TABLE round1_rowkey_no_backslash_definition;
+CALL DBMS_AI_SERVICE.DROP_AI_MODEL_ENDPOINT('round1_rowkey_ep');
+CALL DBMS_AI_SERVICE.DROP_AI_MODEL('round1_rowkey_embed');
+SET SESSION sql_mode=@saved_sql_mode;
+--exec python3 tools/deploy/mysql_test/test_suite/ai_function/include/ai_column_mock.py stop 19131

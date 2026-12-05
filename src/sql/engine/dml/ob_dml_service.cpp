@@ -210,6 +210,10 @@ int append_ai_column_literal(ObEvalCtx &eval_ctx,
   ObExpr *expr = NULL;
   ObDatum *datum = NULL;
   ObObj value;
+  // The worker parses this persisted predicate under the AI definition's SQL
+  // mode, which can differ from the writing session's escaping rules.
+  ObObjPrintParams rowkey_print_params = print_params;
+  rowkey_print_params.character_hex_safe_represent_ = true;
   if (OB_FAIL(find_ai_row_expr(dml_ctdef, row, column_id, expr))) {
     LOG_WARN("failed to find AI maintenance row expression", K(ret), K(column_id));
   } else if (OB_ISNULL(expr)) {
@@ -223,7 +227,7 @@ int append_ai_column_literal(ObEvalCtx &eval_ctx,
   } else if (OB_FAIL(datum->to_obj(value, expr->obj_meta_))) {
     LOG_WARN("failed to convert AI rowkey datum", K(ret), K(column_id));
   } else if (OB_FAIL(value.print_sql_literal(buf, buf_len, pos, alloc,
-                                             print_params))) {
+                                             rowkey_print_params))) {
     LOG_WARN("failed to print AI rowkey literal", K(ret), K(column_id));
   }
   return ret;

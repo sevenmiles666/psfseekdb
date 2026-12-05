@@ -1,0 +1,38 @@
+{
+  "format": "seekdb-finals-development-record-v1",
+  "scope": "决赛第一轮源码修正记录",
+  "base_commit": "a88862f636efad179e6ec7252c96d3506e679fec",
+  "units": [
+    {
+      "id": "B2-01",
+      "topic": "AI任务字符串主键跨SQL模式回写",
+      "status": "implemented_not_database_validated",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "你现在先进行第一轮优化"
+        }
+      ],
+      "evidence": {
+        "kind": "source_inspection",
+        "files": [
+          "src/sql/engine/dml/ob_dml_service.cpp",
+          "src/observer/omt/ob_ai_service.cpp",
+          "src/oblib/common/object/ob_obj_funcs.h",
+          "src/oblib/common/object/ob_object.cpp"
+        ],
+        "regression": "tests/integration/ai_column_rowkey/string_rowkey_modes.test",
+        "coverage": [
+          "默认建表模式与NO_BACKSLASH_ESCAPES写入",
+          "反向模式组合",
+          "反斜杠主键",
+          "单引号主键",
+          "Unicode主键",
+          "普通主键"
+        ]
+      },
+      "limitations": "尚未编译候选并运行数据库回归。预期结果文件为手工编写；没有性能收益测量。学生的技术判断及结果复盘尚待后续真实对话补充。",
+      "assistant_analysis": "第一轮检查 B2 旧任务回写。写入会话生成的主键条件随后按 AI 定义的 SQL 模式解析，字符串转义可能改变匹配的主键。复用现有字符十六进制输出以保持字节、字符集和排序规则。"
+    }
+  ]
+}
