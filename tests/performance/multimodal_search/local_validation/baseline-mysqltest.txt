@@ -1,0 +1,56 @@
+Starting local Bazel server (9.3.0) and connecting to it...
+INFO: Invocation ID: c22ed76e-b943-4709-8d76-9a4c2d200924
+Computing main repo mapping:
+Loading:
+Loading: 1 packages loaded
+Analyzing: target //:seekdb (6 packages loaded, 6 targets configured)
+Analyzing: target //:seekdb (6 packages loaded, 8 targets configured)
+
+Analyzing: target //:seekdb (111 packages loaded, 2517 targets configured)
+
+Analyzing: target //:seekdb (306 packages loaded, 17900 targets configured)
+
+Analyzing: target //:seekdb (479 packages loaded, 29748 targets configured)
+
+INFO: Analyzed target //:seekdb (479 packages loaded, 29778 targets configured, 1889 aspect applications).
+[289 / 760] checking cached actions
+[2,429 / 2,921] [Scann] Compiling src/sql/sql_runtime_ob_sql_resolver_dml_0.unity.cpp
+[2,795 / 2,921] Compiling src/sql/sql_runtime_ob_sql_resolver_dml_0.unity.cpp; 1s disk-cache, processwrapper-sandbox
+[2,917 / 2,921] Compiling src/sql/sql_runtime_ob_sql_resolver_dml_0.unity.cpp; 14s disk-cache, processwrapper-sandbox
+[2,919 / 2,921] Linking seekdb executable src/observer/seekdb; 0s disk-cache, processwrapper-sandbox
+[2,920 / 2,921] [Prepa] runfiles for //src/observer:_executable_link
+INFO: Found 1 target...
+Target //src/observer:_executable_link up-to-date:
+  /data/seekdb-final-c41d1c5005/build/bin/src/observer/seekdb
+INFO: Elapsed time: 28.472s, Critical Path: 18.49s
+INFO: 5 processes: 2916 action cache hit, 2 internal, 3 processwrapper-sandbox.
+INFO: Build completed successfully, 5 total actions
+INFO:
+INFO:
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py destroy --base-dir /data/seekdb-final-c41d1c5005/build/mm-txn-fix-instance
+destroyed
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py start --binary /data/seekdb-final-c41d1c5005/build/bin/src/observer/seekdb --base-dir /data/seekdb-final-c41d1c5005/build/mm-txn-fix-instance --port 2881
+started pid=44686
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py wait-ready --client /data/seekdb-final-c41d1c5005/deps/3rd/u01/obclient/bin/obclient --base-dir /data/seekdb-final-c41d1c5005/build/mm-txn-fix-instance --host 127.0.0.1 --port 2881 --user root --timeout 600
+ready
++ /data/seekdb-final-c41d1c5005/deps/3rd/u01/obclient/bin/obclient -h 127.0.0.1 -P 2881 -uroot -A -c -Doceanbase < /data/seekdb-final-c41d1c5005/tools/deploy/init.sql
++ /data/seekdb-final-c41d1c5005/deps/3rd/u01/obclient/bin/obclient -h 127.0.0.1 -P 2881 -uroot -A -c -Dtest < /data/seekdb-final-c41d1c5005/tools/deploy/init_user.sql
+[ RUN      ] multimodal_search.ai_dependency_rollback
+[       OK ] multimodal_search.ai_dependency_rollback (0.407s)
+[ RUN      ] multimodal_search.file_import_formats
+[       OK ] multimodal_search.file_import_formats (0.109s)
+[ RUN      ] multimodal_search.filter_boundaries
+[       OK ] multimodal_search.filter_boundaries (0.029s)
+[ RUN      ] multimodal_search.rrf_reference
+[       OK ] multimodal_search.rrf_reference (0.027s)
+[ RUN      ] multimodal_search.typed_embedding_input
+[       OK ] multimodal_search.typed_embedding_input (0.369s)
+[ RUN      ] multimodal_search.vector_ann
+[       OK ] multimodal_search.vector_ann (1.067s)
+[ RUN      ] multimodal_search.vector_routes
+[       OK ] multimodal_search.vector_routes (0.025s)
+[ RUN      ] multimodal_search.vector_transaction
+[       OK ] multimodal_search.vector_transaction (0.027s)
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py destroy --base-dir /data/seekdb-final-c41d1c5005/build/mm-txn-fix-instance
+destroyed
+slice 0 finished: cases=8, failed=0, success=True

@@ -1,0 +1,410 @@
+{
+  "claims": {
+    "1": {
+      "count": 12,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.301,
+          "p99_ms": 4.536
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 2.145,
+          "p99_ms": 2.939
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.52,
+          "p99_ms": 1.587
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.052,
+          "p99_ms": 0.252
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 3.765,
+          "p99_ms": 5.941
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 0.27,
+          "p99_ms": 0.422
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 7.006,
+          "p99_ms": 10.184
+        }
+      }
+    },
+    "64": {
+      "count": 192,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.833,
+          "p99_ms": 2.939
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 101.305,
+          "p99_ms": 293.736
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.503,
+          "p99_ms": 3.21
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.078,
+          "p99_ms": 1.186
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 6.517,
+          "p99_ms": 27.169
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 1.406,
+          "p99_ms": 10.603
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 112.312,
+          "p99_ms": 298.197
+        }
+      }
+    }
+  },
+  "candidate": {
+    "1": {
+      "count": 12,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.457,
+          "p99_ms": 3.534
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 2.365,
+          "p99_ms": 2.851
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.433,
+          "p99_ms": 2.071
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.07,
+          "p99_ms": 0.193
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 3.638,
+          "p99_ms": 5.908
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 0.24,
+          "p99_ms": 0.367
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 6.907,
+          "p99_ms": 9.456
+        }
+      }
+    },
+    "64": {
+      "count": 192,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.67,
+          "p99_ms": 1.926
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 104.744,
+          "p99_ms": 209.485
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.482,
+          "p99_ms": 1.247
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.038,
+          "p99_ms": 0.601
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 6.714,
+          "p99_ms": 14.276
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 1.157,
+          "p99_ms": 4.989
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 117.192,
+          "p99_ms": 216.256
+        }
+      }
+    }
+  },
+  "finals-c3-rep-no-ai-cooldown.VolfeS": {
+    "1": {
+      "count": 12,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.472,
+          "p99_ms": 4.421
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 2.345,
+          "p99_ms": 2.839
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.528,
+          "p99_ms": 1.549
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.059,
+          "p99_ms": 0.145
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 3.843,
+          "p99_ms": 5.546
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 0.317,
+          "p99_ms": 0.371
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 7.187,
+          "p99_ms": 10.013
+        }
+      }
+    },
+    "64": {
+      "count": 192,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.893,
+          "p99_ms": 2.813
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 137.294,
+          "p99_ms": 345.196
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.732,
+          "p99_ms": 1.67
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.06,
+          "p99_ms": 1.058
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 7.632,
+          "p99_ms": 19.916
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 1.224,
+          "p99_ms": 8.037
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 149.118,
+          "p99_ms": 356.065
+        }
+      }
+    }
+  },
+  "finals-c3-rep-no-ai-cooldown.xZhMYH": {
+    "1": {
+      "count": 12,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.223,
+          "p99_ms": 4.798
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 2.471,
+          "p99_ms": 3.102
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.464,
+          "p99_ms": 1.38
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.052,
+          "p99_ms": 0.405
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 3.208,
+          "p99_ms": 6.032
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 0.268,
+          "p99_ms": 0.391
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 6.501,
+          "p99_ms": 9.864
+        }
+      }
+    },
+    "64": {
+      "count": 192,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.428,
+          "p99_ms": 1.776
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 107.032,
+          "p99_ms": 209.125
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.453,
+          "p99_ms": 1.148
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.037,
+          "p99_ms": 0.555
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 6.556,
+          "p99_ms": 14.571
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 1.096,
+          "p99_ms": 5.359
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 115.42,
+          "p99_ms": 214.331
+        }
+      }
+    }
+  },
+  "finals-c3-rep-round1.1Vx74H": {
+    "1": {
+      "count": 12,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.417,
+          "p99_ms": 3.801
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 2.323,
+          "p99_ms": 4.524
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.4,
+          "p99_ms": 1.351
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.044,
+          "p99_ms": 0.144
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 3.489,
+          "p99_ms": 5.562
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 0.243,
+          "p99_ms": 0.423
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 6.895,
+          "p99_ms": 11.7
+        }
+      }
+    },
+    "64": {
+      "count": 192,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 2.21,
+          "p99_ms": 2.715
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 97.469,
+          "p99_ms": 262.371
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.563,
+          "p99_ms": 1.396
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.061,
+          "p99_ms": 0.935
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 6.921,
+          "p99_ms": 15.687
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 1.512,
+          "p99_ms": 7.66
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 106.524,
+          "p99_ms": 275.182
+        }
+      }
+    }
+  },
+  "finals-c3-rep-round1.b2WykZ": {
+    "1": {
+      "count": 12,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.354,
+          "p99_ms": 4.117
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 2.214,
+          "p99_ms": 2.654
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.442,
+          "p99_ms": 1.534
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.051,
+          "p99_ms": 0.075
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 4.044,
+          "p99_ms": 5.427
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 0.291,
+          "p99_ms": 0.381
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 6.943,
+          "p99_ms": 9.034
+        }
+      }
+    },
+    "64": {
+      "count": 192,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.89,
+          "p99_ms": 1.976
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 92.033,
+          "p99_ms": 236.586
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.522,
+          "p99_ms": 1.196
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.066,
+          "p99_ms": 0.68
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 6.657,
+          "p99_ms": 15.002
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 1.367,
+          "p99_ms": 6.335
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 103.354,
+          "p99_ms": 249.924
+        }
+      }
+    }
+  }
+}

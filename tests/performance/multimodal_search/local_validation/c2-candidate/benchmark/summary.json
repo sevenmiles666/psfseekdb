@@ -1,0 +1,43 @@
+{
+  "rounds_requested": 1,
+  "aggregation": "single_round",
+  "scoring_mode": "qps_sum",
+  "score": 65.55000000000001,
+  "scenarios": {
+    "static": {
+      "passed": true,
+      "rounds_completed": 1,
+      "query_qps": 33.7,
+      "p99_ms": 1985.3538059996936,
+      "ready_p99_ms": null,
+      "score": 33.7,
+      "query_error_rate": 0.0,
+      "unfinished_query_rate": 0.08672086720867209,
+      "resource_peaks": {
+        "rss_bytes": 380911616,
+        "backlog": 0,
+        "oldest_task_age_seconds": 0
+      },
+      "reasons": []
+    },
+    "update": {
+      "passed": true,
+      "rounds_completed": 1,
+      "query_qps": 31.85,
+      "p99_ms": 2104.365819001032,
+      "ready_p99_ms": 1483.8063589995727,
+      "score": 31.85,
+      "query_error_rate": 0.0,
+      "unfinished_query_rate": 0.0912981455064194,
+      "resource_peaks": {
+        "rss_bytes": 417918976,
+        "backlog": 0,
+        "oldest_task_age_seconds": 0
+      },
+      "reasons": []
+    }
+  },
+  "performance_passed": true,
+  "contest_passed": false,
+  "note": "Performance rank is static QPS + update QPS after both scenarios pass."
+}

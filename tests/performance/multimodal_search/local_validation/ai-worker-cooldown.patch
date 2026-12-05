@@ -1,0 +1,27 @@
+diff --git a/src/observer/omt/ob_ai_service.cpp b/src/observer/omt/ob_ai_service.cpp
+index dd0847ebc..23c252124 100644
+--- a/src/observer/omt/ob_ai_service.cpp
++++ b/src/observer/omt/ob_ai_service.cpp
+@@ -43,7 +43,7 @@ namespace
+ {
+
+ static const int64_t AI_WORKER_RECOVERY_SCAN_US = 60 * 1000 * 1000;
+-static const int64_t AI_WORKER_BUSY_US = 10 * 1000;
++static const int64_t AI_WORKER_ERROR_BACKOFF_US = 10 * 1000;
+ static const int64_t AI_WORKER_LEASE_SECONDS = 300;
+ static const int64_t AI_WORKER_MIN_THREAD_COUNT = 1;
+ static const int64_t AI_WORKER_MAX_THREAD_COUNT = 64;
+@@ -1152,10 +1152,10 @@ void ObAiService::run1()
+     if (OB_SUCCESS != ret) {
+       LOG_WARN("AI worker round failed", K(ret));
+     }
+-    if (did_work) {
+-      ob_usleep(AI_WORKER_BUSY_US);
+-    } else {
++    if (!did_work) {
+       wait_for_work_(std::min(next_wait_us, AI_WORKER_RECOVERY_SCAN_US));
++    } else if (OB_SUCCESS != ret) {
++      ob_usleep(AI_WORKER_ERROR_BACKOFF_US);
+     }
+   }
+ }

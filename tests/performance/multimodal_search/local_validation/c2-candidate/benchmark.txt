@@ -1,0 +1,44 @@
+Logs and results: /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-6hmhgn5m
+Started seekdb (PID 183779)
+Started mock (PID 183780)
+Waiting for Mock AI...
+Mock AI ready (1s)
+Waiting for seekdb SQL...
+seekdb SQL ready (1s)
+Started adapter (PID 184166)
+Waiting for adapter...
+adapter ready (7s)
+Started throughput (PID 184220)
+[static 1/1] Resetting dataset and waiting for AI/index readiness
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 10s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 20s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 30s elapsed
+[static 1/1] Checkpoint 0/2: initial
+[static 1/1] Checkpoint 0/2: initial ... 10s elapsed
+[static 1/1] Load window 1/2: 10.0s
+[static 1/1] Load window 1/2: 10.0s ... 10s elapsed
+  QPS=33.20, query P99=2019.010050000361, commits=0/0
+[static 1/1] Checkpoint 1/2: static-1
+[static 1/1] Checkpoint 1/2: static-1 ... 10s elapsed
+[static 1/1] Load window 2/2: 10.0s
+[static 1/1] Load window 2/2: 10.0s ... 10s elapsed
+  QPS=34.20, query P99=1845.406937000007, commits=0/0
+[static 1/1] Checkpoint 2/2: static-2
+[static 1/1] Checkpoint 2/2: static-2 ... 10s elapsed
+[static 1/1] Round finished: passed=True; reasons=[]
+[update 1/1] Resetting dataset and waiting for AI/index readiness
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 10s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 20s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 30s elapsed
+[update 1/1] Checkpoint 0/2: initial
+[update 1/1] Load window 1/2: 10.0s
+[update 1/1] Load window 1/2: 10.0s ... 10s elapsed
+  QPS=32.00, query P99=2134.536767998725, commits=10/10
+[update 1/1] Checkpoint 1/2: update-1
+[update 1/1] Load window 2/2: 10.0s
+[update 1/1] Load window 2/2: 10.0s ... 10s elapsed
+  QPS=31.70, query P99=2031.3183790003677, commits=10/10
+[update 1/1] Checkpoint 2/2: update-2
+[update 1/1] Round finished: passed=True; reasons=[]
+{"rounds_requested": 1, "aggregation": "single_round", "scoring_mode": "qps_sum", "score": 65.55000000000001, "scenarios": {"static": {"passed": true, "rounds_completed": 1, "query_qps": 33.7, "p99_ms": 1985.3538059996936, "ready_p99_ms": null, "score": 33.7, "query_error_rate": 0.0, "unfinished_query_rate": 0.08672086720867209, "resource_peaks": {"rss_bytes": 380911616, "backlog": 0, "oldest_task_age_seconds": 0}, "reasons": []}, "update": {"passed": true, "rounds_completed": 1, "query_qps": 31.85, "p99_ms": 2104.365819001032, "ready_p99_ms": 1483.8063589995727, "score": 31.85, "query_error_rate": 0.0, "unfinished_query_rate": 0.0912981455064194, "resource_peaks": {"rss_bytes": 417918976, "backlog": 0, "oldest_task_age_seconds": 0}, "reasons": []}}, "performance_passed": true, "contest_passed": false, "note": "Performance rank is static QPS + update QPS after both scenarios pass."}
+Benchmark exit 0; results in /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-6hmhgn5m/benchmark

@@ -1,0 +1,107 @@
+[
+  {
+    "concurrency": 8,
+    "backlog": 5,
+    "query_qps": 38.375,
+    "p99_ms": 421.78008000155387,
+    "errors": 0,
+    "overflows": 0,
+    "peak_queue": 1,
+    "vm_vcpus": 6,
+    "mean_vm_cpu": 0.9796207724885692,
+    "mean_cores": {
+      "adapter": 2.83436497647479,
+      "seekdb": 0.2468245533001391
+    }
+  },
+  {
+    "concurrency": 16,
+    "backlog": 5,
+    "query_qps": 38.875,
+    "p99_ms": 773.5443199999281,
+    "errors": 0,
+    "overflows": 0,
+    "peak_queue": 1,
+    "vm_vcpus": 6,
+    "mean_vm_cpu": 0.9925499068920244,
+    "mean_cores": {
+      "adapter": 3.27112302135935,
+      "seekdb": 0.2284940532668514
+    }
+  },
+  {
+    "concurrency": 32,
+    "backlog": 5,
+    "query_qps": 35.25,
+    "p99_ms": 2060.608581001361,
+    "errors": 0,
+    "overflows": 7,
+    "peak_queue": 5,
+    "vm_vcpus": 6,
+    "mean_vm_cpu": 0.9925312034428462,
+    "mean_cores": {
+      "adapter": 1.8556384940594706,
+      "seekdb": 0.2236835309416512
+    }
+  },
+  {
+    "concurrency": 64,
+    "backlog": 5,
+    "query_qps": 31.5,
+    "p99_ms": 4133.587464999437,
+    "errors": 0,
+    "overflows": 19,
+    "peak_queue": 6,
+    "vm_vcpus": 6,
+    "mean_vm_cpu": 0.9292045169619643,
+    "mean_cores": {
+      "adapter": 3.258172911910166,
+      "seekdb": 0.24427017725427136
+    }
+  },
+  {
+    "concurrency": 32,
+    "backlog": 128,
+    "query_qps": 35.5,
+    "p99_ms": 1764.8145309995016,
+    "errors": 0,
+    "overflows": 0,
+    "peak_queue": 5,
+    "vm_vcpus": 6,
+    "mean_vm_cpu": 0.9927897394082501,
+    "mean_cores": {
+      "adapter": 2.6808861541133093,
+      "seekdb": 0.2299163366712715
+    }
+  },
+  {
+    "concurrency": 64,
+    "backlog": 128,
+    "query_qps": 32.5,
+    "p99_ms": 3583.7535039991053,
+    "errors": 0,
+    "overflows": 0,
+    "peak_queue": 20,
+    "vm_vcpus": 6,
+    "mean_vm_cpu": 0.9927989207188102,
+    "mean_cores": {
+      "adapter": 3.509212342657867,
+      "seekdb": 0.22846031050078433
+    }
+  },
+  {
+    "concurrency": 32,
+    "backlog": 5,
+    "query_qps": 36.75,
+    "p99_ms": 2329.546377000952,
+    "errors": 0,
+    "overflows": 11,
+    "peak_queue": 5,
+    "vm_vcpus": 6,
+    "mean_vm_cpu": 0.9928338238753929,
+    "mean_cores": {
+      "adapter": 3.0542690018663485,
+      "seekdb": 0.25732860438187505
+    }
+  }
+]

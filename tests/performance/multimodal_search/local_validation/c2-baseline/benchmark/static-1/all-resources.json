@@ -1,0 +1,269 @@
+[
+  {
+    "rss_bytes": 374886400,
+    "read_bytes": 12034048,
+    "write_bytes": 186880000,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0
+  },
+  {
+    "rss_bytes": 374910976,
+    "read_bytes": 12034048,
+    "write_bytes": 186884096,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": -0.022441929999331478
+  },
+  {
+    "rss_bytes": 379039744,
+    "read_bytes": 12034048,
+    "write_bytes": 186937344,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 1.4594380890011962
+  },
+  {
+    "rss_bytes": 396709888,
+    "read_bytes": 12034048,
+    "write_bytes": 187310080,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 3.152331553001204
+  },
+  {
+    "rss_bytes": 419368960,
+    "read_bytes": 12034048,
+    "write_bytes": 187928576,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 4.919702502000291
+  },
+  {
+    "rss_bytes": 398917632,
+    "read_bytes": 12034048,
+    "write_bytes": 188239872,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 6.18926492600076
+  },
+  {
+    "rss_bytes": 382509056,
+    "read_bytes": 12034048,
+    "write_bytes": 188411904,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 7.921407810001256
+  },
+  {
+    "rss_bytes": 382709760,
+    "read_bytes": 12034048,
+    "write_bytes": 188960768,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 9.709195052000723
+  },
+  {
+    "rss_bytes": 356876288,
+    "read_bytes": 12034048,
+    "write_bytes": 215384064,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0
+  },
+  {
+    "rss_bytes": 356876288,
+    "read_bytes": 12034048,
+    "write_bytes": 215388160,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": -0.028059736998329754
+  },
+  {
+    "rss_bytes": 355639296,
+    "read_bytes": 12034048,
+    "write_bytes": 215474176,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 1.6418792410004244
+  },
+  {
+    "rss_bytes": 369876992,
+    "read_bytes": 12034048,
+    "write_bytes": 216051712,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 3.1898807320012565
+  },
+  {
+    "rss_bytes": 360783872,
+    "read_bytes": 12034048,
+    "write_bytes": 216322048,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 4.7392349010006
+  },
+  {
+    "rss_bytes": 360271872,
+    "read_bytes": 12034048,
+    "write_bytes": 216674304,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 6.51997158300037
+  },
+  {
+    "rss_bytes": 349724672,
+    "read_bytes": 12034048,
+    "write_bytes": 217059328,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 8.140911520000373
+  },
+  {
+    "rss_bytes": 341389312,
+    "read_bytes": 12034048,
+    "write_bytes": 217661440,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 9.830965479000952
+  },
+  {
+    "rss_bytes": 370888704,
+    "read_bytes": 12034048,
+    "write_bytes": 217849856,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 10.855248929001391
+  },
+  {
+    "rss_bytes": 339431424,
+    "read_bytes": 12034048,
+    "write_bytes": 244023296,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0
+  }
+]
