@@ -239,7 +239,6 @@ int find_ai_task_candidate(observer::ObInnerSQLConnection &conn,
                            ObIAllocator &allocator,
                            bool &found,
                            uint64_t &table_id,
-                           ObSqlString &rowkey_predicate,
                            ObString &request_hex,
                            int64_t &next_wait_us)
 {
@@ -247,15 +246,14 @@ int find_ai_task_candidate(observer::ObInnerSQLConnection &conn,
   ObSqlString sql;
   found = false;
   table_id = OB_INVALID_ID;
-  rowkey_predicate.reset();
   request_hex.reset();
   next_wait_us = AI_WORKER_RECOVERY_SCAN_US;
+  // Keep the scheduling probe covered by the schedule index. The lease holder
+  // reads the source predicate with the claimed task metadata.
   if (OB_FAIL(sql.append_fmt(
           "SELECT `%s` AS __ai_table_id, HEX(`%s`) AS __ai_request, "
-          "`%s` AS __ai_rowkey, "
           "TIMESTAMPDIFF(MICROSECOND, NOW(6), `%s`) AS __ai_wait_us FROM ",
-          AI_TASK_TABLE_ID, AI_TASK_REQUEST_ID, AI_TASK_ROWKEY_PREDICATE,
-          AI_TASK_ELIGIBLE_TS))) {
+          AI_TASK_TABLE_ID, AI_TASK_REQUEST_ID, AI_TASK_ELIGIBLE_TS))) {
     LOG_WARN("failed to start AI task candidate SQL", K(ret));
   } else if (OB_FAIL(append_ai_task_table(sql))) {
     LOG_WARN("failed to append centralized AI task table", K(ret));
@@ -289,7 +287,6 @@ int find_ai_task_candidate(observer::ObInnerSQLConnection &conn,
       }
     } else {
       ObString request_value;
-      ObString rowkey_value;
       int64_t table_id_value = OB_INVALID_ID;
       int64_t wait_us = 0;
       if (OB_FAIL(result->get_int("__ai_table_id", table_id_value))) {
@@ -304,15 +301,11 @@ int find_ai_task_candidate(observer::ObInnerSQLConnection &conn,
         ret = OB_ERR_UNEXPECTED;
         LOG_WARN("AI task request id is not valid hex", K(ret),
                  K(request_value));
-      } else if (OB_FAIL(result->get_varchar("__ai_rowkey", rowkey_value))) {
-        LOG_WARN("failed to read AI task rowkey predicate", K(ret));
       } else if (OB_FAIL(result->get_int("__ai_wait_us", wait_us))) {
         LOG_WARN("failed to read AI task eligible delay", K(ret));
       } else if (OB_FAIL(ob_write_string(allocator, request_value,
                                          request_hex))) {
         LOG_WARN("failed to copy AI request id", K(ret));
-      } else if (OB_FAIL(rowkey_predicate.append(rowkey_value))) {
-        LOG_WARN("failed to copy AI rowkey predicate", K(ret));
       } else {
         next_wait_us = std::min<int64_t>(
             AI_WORKER_RECOVERY_SCAN_US, std::max<int64_t>(0, wait_us));
@@ -389,17 +382,20 @@ int fetch_claimed_ai_tasks(observer::ObInnerSQLConnection &conn,
                            const uint64_t table_id,
                            const ObString &request_hex,
                            const char *lease_hex,
+                           ObSqlString &rowkey_predicate,
                            ObIArray<ObAIWorkerTaskResult> &tasks,
                            bool &stale)
 {
   int ret = OB_SUCCESS;
   ObSqlString sql;
+  rowkey_predicate.reset();
   tasks.reset();
   stale = false;
   if (OB_FAIL(sql.append_fmt(
           "SELECT `%s` AS __ai_column_id, `%s` AS __ai_spec_version,"
-          " `%s` AS __ai_retry_count FROM ",
-          AI_TASK_COLUMN_ID, AI_TASK_SPEC_VERSION, AI_TASK_RETRY_COUNT))) {
+          " `%s` AS __ai_retry_count, `%s` AS __ai_rowkey FROM ",
+          AI_TASK_COLUMN_ID, AI_TASK_SPEC_VERSION, AI_TASK_RETRY_COUNT,
+          AI_TASK_ROWKEY_PREDICATE))) {
     LOG_WARN("failed to start claimed AI task SQL", K(ret));
   } else if (OB_FAIL(append_ai_task_table(sql))) {
     LOG_WARN("failed to append centralized claimed AI task table", K(ret));
@@ -429,6 +425,7 @@ int fetch_claimed_ai_tasks(observer::ObInnerSQLConnection &conn,
       while (OB_SUCC(ret) && OB_SUCCESS == (next_ret = result->next())) {
         int64_t column_id = OB_INVALID_ID;
         int64_t spec_version = 0;
+        ObString rowkey;
         ObAIWorkerTaskResult task;
         if (tasks.count() >= OB_MAX_COLUMN_NUMBER) {
           ret = OB_ERR_UNEXPECTED;
@@ -447,6 +444,10 @@ int fetch_claimed_ai_tasks(observer::ObInnerSQLConnection &conn,
         } else if (OB_FAIL(result->get_int(
                        "__ai_retry_count", task.retry_count_))) {
           LOG_WARN("failed to read claimed AI retry count", K(ret));
+        } else if (tasks.empty() && OB_FAIL(result->get_varchar("__ai_rowkey", rowkey))) {
+          LOG_WARN("failed to read claimed AI rowkey predicate", K(ret));
+        } else if (tasks.empty() && OB_FAIL(rowkey_predicate.append(rowkey))) {
+          LOG_WARN("failed to copy claimed AI rowkey predicate", K(ret));
         } else {
           task.column_id_ = static_cast<uint64_t>(column_id);
           task.schema_ = base_schema.get_ai_column_schema(task.column_id_);
@@ -955,8 +956,7 @@ int process_one_ai_task(lib::ObMutex &lease_recovery_mutex,
   }
   if (OB_SUCC(ret)
       && OB_FAIL(find_ai_task_candidate(
-             *conn, allocator, found, table_id, rowkey_predicate,
-             request_hex, next_wait_us))) {
+             *conn, allocator, found, table_id, request_hex, next_wait_us))) {
     LOG_WARN("failed to find centralized AI task candidate", K(ret));
   } else if (OB_SUCC(ret)) {
     // Model calls and transactional writeback use the configured internal-SQL
@@ -1003,7 +1003,7 @@ int process_one_ai_task(lib::ObMutex &lease_recovery_mutex,
              K(table_id), K(request_hex), K(lease_hex));
     if (OB_FAIL(fetch_claimed_ai_tasks(
             *conn, *base_schema, table_id, request_hex, lease_hex,
-            tasks, stale))) {
+            rowkey_predicate, tasks, stale))) {
       LOG_WARN("failed to fetch claimed AI task group", K(ret));
     }
   } else if (OB_SUCC(ret) && claimed) {
