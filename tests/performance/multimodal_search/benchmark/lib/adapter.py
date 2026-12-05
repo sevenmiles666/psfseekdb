@@ -4,6 +4,7 @@ This is a proposed organizer interface, NOT an existing seekdb HTTP API.
 Fixed public test identities come from configuration, never from query JSON.
 """
 import json
+import ssl
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -22,7 +23,10 @@ class Adapter:
                 or any(not isinstance(v,str) or not v for v in self.tokens.values())
                 or len(set(self.tokens.values())) != len(self.tokens)):
             raise ValueError('empty identity credentials')
-        self.opener = urllib.request.build_opener(NoRedirect())
+        self.https_context = ssl.create_default_context()
+        self.https_context.set_alpn_protocols(['http/1.1'])
+        if self.https_context.post_handshake_auth is not None:
+            self.https_context.post_handshake_auth = True
 
     def call(self, operation, body, identity, timeout=None):
         path = self.config['operations'][operation]
@@ -30,8 +34,10 @@ class Adapter:
             raise ValueError('invalid configured operation path')
         request = urllib.request.Request(self.url+path, data=json.dumps(body, allow_nan=False).encode(),
                     headers={'Content-Type': 'application/json', 'Authorization': 'Bearer '+self.tokens[identity]}, method='POST')
-        # A separate opener avoids shared mutable request state in load workers.
-        with urllib.request.build_opener(NoRedirect()).open(request, timeout=timeout or self.timeout) as response:
+        # Give each request its own opener and share the configured TLS context.
+        opener = urllib.request.build_opener(NoRedirect(),
+                    urllib.request.HTTPSHandler(context=self.https_context))
+        with opener.open(request, timeout=timeout or self.timeout) as response:
             payload = response.read(16*1024*1024+1)
             if len(payload) > 16*1024*1024:
                 raise ValueError('adapter response exceeds 16 MiB')

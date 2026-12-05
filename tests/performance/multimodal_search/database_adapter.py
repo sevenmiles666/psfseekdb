@@ -54,6 +54,16 @@ def identifier(value):
     return value
 
 
+class LocalConnection(pymysql.connections.Connection):
+    # Keep the driver's preferred TLS mode and reuse its default context.
+    default_tls_context = getattr(pymysql.connect(defer_connect=True), 'ctx', None)
+
+    def _create_ssl_ctx(self, options):
+        if options == {} and self.default_tls_context is not None:
+            return self.default_tls_context
+        return super()._create_ssl_ctx(options)
+
+
 class AdapterError(Exception):
     def __init__(self, message, status=409):
         super().__init__(message)
@@ -147,7 +157,7 @@ class DatabaseAdapter:
         options = dict(self.dsn)
         if not database:
             options.pop('database')
-        conn = pymysql.connect(**options)
+        conn = LocalConnection(**options)
         try:
             self.sql(conn, "SET SESSION time_zone='+00:00'")
             self.sql(conn, "SET SESSION sql_mode='STRICT_ALL_TABLES'")
@@ -1033,6 +1043,7 @@ def main():
         adapter.close_snapshots()
         return
     class Server(ThreadingHTTPServer):
+        request_queue_size = 128
         def service_actions(self):
             adapter.reap_snapshots()
 
