@@ -12,117 +12,51 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Build and expose the native artifacts from seekdb-jemalloc-sys."""
+"""Expose the prebuilt jemalloc archive and headers on supported platforms."""
 
-load(
-    "@rules_cc//cc:find_cc_toolchain.bzl",
-    "CC_TOOLCHAIN_ATTRS",
-    "find_cpp_toolchain",
-    "use_cc_toolchain",
-)
+load("@rules_cc//cc:cc_import.bzl", "cc_import")
 load("@rules_cc//cc:cc_library.bzl", "cc_library")
 
-def _seekdb_jemalloc_build_impl(ctx):
-    cc_toolchain = find_cpp_toolchain(ctx)
-    archive = ctx.actions.declare_file("jemalloc/lib/libjemalloc_pic.a")
-    public_header = ctx.actions.declare_file(
-        "jemalloc/include/jemalloc/jemalloc.h",
-    )
-    cargo_target = ctx.actions.declare_directory("jemalloc/cargo-target")
+_SUPPORTED_PLATFORMS = select({
+    "@platforms//os:linux": [],
+    "@platforms//os:macos": [],
+    "@platforms//os:android": [],
+    "@platforms//os:windows": [],
+    "//conditions:default": ["@platforms//:incompatible"],
+})
 
-    ctx.actions.run(
-        inputs = depset(
-            direct = [
-                ctx.file.external_src,
-                ctx.file.lockfile,
-                ctx.file.manifest,
-            ],
-            transitive = [cc_toolchain.all_files],
-        ),
-        outputs = [archive, public_header, cargo_target],
-        arguments = [
-            "build",
-            "--locked",
-            "--release",
-            "--jobs",
-            "4",
-            "--manifest-path",
-            ctx.file.manifest.path,
-        ],
-        env = {
-            "AR": cc_toolchain.ar_executable,
-            "CARGO_TARGET_DIR": cargo_target.path,
-            "CC": cc_toolchain.compiler_executable,
-            "CFLAGS": "-O2 -fPIC",
-            "JEMALLOC_SYS_CONFIGURE_ARGS": "--with-jemalloc-prefix=je_",
-            "JEMALLOC_SYS_OUTPUT_DIR": archive.dirname + "/..",
-            "MAKEFLAGS": "",
-        },
-        executable = ctx.attr.cargo,
-        execution_requirements = {
-            "no-remote": "1",
-            "no-sandbox": "1",
-        },
-        mnemonic = "SeekdbJemallocBuild",
-        progress_message = "Building seekdb-jemalloc-sys",
-        use_default_shell_env = True,
-    )
-
-    return [
-        DefaultInfo(files = depset([archive, public_header])),
-        OutputGroupInfo(
-            jemalloc_archive = depset([archive]),
-            jemalloc_header = depset([public_header]),
-        ),
-    ]
-
-_seekdb_jemalloc_build = rule(
-    implementation = _seekdb_jemalloc_build_impl,
-    attrs = {
-        "external_src": attr.label(allow_single_file = True, mandatory = True),
-        "lockfile": attr.label(allow_single_file = True, mandatory = True),
-        "manifest": attr.label(allow_single_file = True, mandatory = True),
-        "cargo": attr.string(default = "cargo"),
-    } | CC_TOOLCHAIN_ATTRS,
-    fragments = ["cpp"],
-    toolchains = use_cc_toolchain(),
-)
-
-def seekdb_jemalloc(name, external_src, lockfile, manifest):
-    """Declares the jemalloc Cargo build and its C++ archive/header targets."""
-    build_target = "_%s_build" % name
-    public_header_target = "%s_public_header" % name
-
-    _seekdb_jemalloc_build(
-        name = build_target,
-        external_src = external_src,
-        lockfile = lockfile,
-        manifest = manifest,
-        # Windows and other platforms will be supported later, after their
-        # jemalloc toolchains are provisioned and covered by CI.
-        target_compatible_with = select({
-            "@platforms//os:linux": [],
-            "@platforms//os:macos": [],
-            "//conditions:default": ["@platforms//:incompatible"],
-        }),
-    )
+def jemalloc(name):
+    """Expose the platform's prebuilt jemalloc to C++ targets."""
 
     native.filegroup(
         name = "%s_archive" % name,
-        srcs = [":" + build_target],
-        output_group = "jemalloc_archive",
+        srcs = select({
+            "@platforms//os:linux": ["@third_party_native//:lib/libjemalloc_pic.a"],
+            "@platforms//os:macos": ["@third_party_native//:lib/libjemalloc_pic.a"],
+            "@platforms//os:android": ["@third_party_android//:lib/libjemalloc_pic.a"],
+            "@platforms//os:windows": ["@third_party_native//:lib/jemalloc.lib"],
+            "//conditions:default": [],
+        }),
+        target_compatible_with = _SUPPORTED_PLATFORMS,
         visibility = ["//src/observer:__pkg__"],
-    )
-
-    native.filegroup(
-        name = public_header_target,
-        srcs = [":" + build_target],
-        output_group = "jemalloc_header",
     )
 
     cc_library(
         name = "%s_headers" % name,
-        hdrs = [":" + public_header_target],
-        strip_include_prefix = "jemalloc/include",
-        visibility = ["//src/oblib:__pkg__"],
+        deps = select({
+            "@platforms//os:linux": ["@third_party_native//:jemalloc_headers"],
+            "@platforms//os:macos": ["@third_party_native//:jemalloc_headers"],
+            "@platforms//os:android": ["@third_party_android//:jemalloc_headers"],
+            "@platforms//os:windows": ["@third_party_native//:jemalloc_headers"],
+            "//conditions:default": [],
+        }),
+        target_compatible_with = _SUPPORTED_PLATFORMS,
+        visibility = ["//src/oblib:__pkg__", "//src/observer:__pkg__"],
+    )
+
+    cc_import(
+        name = "%s_library" % name,
+        static_library = ":%s_archive" % name,
+        target_compatible_with = _SUPPORTED_PLATFORMS,
+        visibility = ["//src/oblib:__pkg__", "//unittest/oblib:__pkg__"],
     )

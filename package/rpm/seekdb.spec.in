@@ -1,0 +1,45 @@
+%global _missing_build_ids_terminate_build 0
+%global _binary_payload w2.xzdio
+%global __brp_check_rpaths %{nil}
+%undefine __brp_mangle_shebangs
+%global __requires_exclude ^(/bin/bash|/usr/bin/.*)$
+%define __strip @STRIP@
+%global debug_package %{nil}
+Name: seekdb
+Version: @VERSION@
+Release: @RELEASE@%{?dist}
+Summary: seekdb single-node database
+License: Apache-2.0
+URL: https://www.oceanbase.ai
+Group: Applications/Databases
+Requires: libaio, systemd
+%description
+seekdb single-node relational database.
+%prep
+%build
+%install
+mkdir -p %{buildroot}
+cp -a @PAYLOAD@/. %{buildroot}/
+%pre -p /bin/sh
+@PRE@
+%post -p /bin/sh
+@POST@
+%preun -p /bin/sh
+@PREUN@
+%postun -p /bin/sh
+@POSTUN@
+%files
+%defattr(-,root,root,-)
+%dir /etc/seekdb
+%dir /usr/libexec/seekdb
+%config(noreplace) /etc/seekdb/seekdb.cnf
+/etc/seekdb/ob_system_variable_init.json
+/etc/seekdb/oceanbase-pre.json
+/etc/seekdb/telemetry-pre.json
+/usr/bin/seekdb
+/usr/bin/obshell
+/usr/lib/systemd/system/seekdb.service
+/usr/libexec/seekdb/import*.py
+/usr/libexec/seekdb/scripts
+/usr/libexec/seekdb/lib
+/usr/share/seekdb

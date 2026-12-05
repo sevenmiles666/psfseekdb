@@ -19,7 +19,6 @@
 #include "storage/tx/ob_tx_ctx.h"
 #include "storage/tx/ob_trans_service.h"
 #include "storage/tx_storage/ob_ls_service.h"
-#include "storage/meta_store/ob_storage_meta_io_util.h"
 
 #define USING_LOG_PREFIX STORAGE
 
@@ -360,15 +359,6 @@ int ObTabletCreateDeleteHelper::create_tmp_tablet(
   } else if (OB_ISNULL(handle.get_obj())) {
     ret = OB_ERR_UNEXPECTED;
     LOG_ERROR("new tablet is null", K(ret), K(handle));
-  }
-  return ret;
-}
-
-int ObTabletCreateDeleteHelper::prepare_create_msd_tablet()
-{
-  int ret = OB_SUCCESS;
-  ObStorageMetaMemMgr *t3m = ::oceanbase::share::server_service<::oceanbase::storage::ObStorageMetaMemMgr>();
-  if (OB_FAIL(t3m->get_mstx_tablet_creator().throttle_tablet_creation())) {
   }
   return ret;
 }

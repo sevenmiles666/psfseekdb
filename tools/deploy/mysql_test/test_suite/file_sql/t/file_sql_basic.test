@@ -6,7 +6,6 @@
 --source mysql_test/test_suite/file_sql/include/copy_file_sql_data.inc
 
 --disable_query_log
-let $FILE_SQL_DATA_DIR = $OBSERVER_DIR/data_for_mysqltest_file_sql;
 
 --echo # enable_file_sql defaults to OFF
 select @@session.enable_file_sql AS default_enabled;
@@ -62,6 +61,34 @@ eval copy (select id, name, score
 eval select id, name, score
        from read_csv('$FILE_SQL_DATA_DIR/export.csv')
       order by id;
+
+--echo # COPY preserves embedded NUL, marker text, empty strings and SQL NULL
+--exec rm -f "$FILE_SQL_DATA_DIR/export.csv"
+eval copy (select concat('a', char(0), 'b') as payload, 'NULL' as marker_text,
+                  '' as empty_text, null as missing)
+       to '$FILE_SQL_DATA_DIR/export.csv' (format csv, header, nullstr 'NULL');
+eval select hex(payload) as payload_hex, hex(marker_text) as marker_hex, length(empty_text) as empty_length,
+            missing is null as is_missing
+       from read_csv('$FILE_SQL_DATA_DIR/export.csv', header = true, nullstr = 'NULL', all_varchar = true);
+
+--echo # reading files requires global FILE privilege
+--disable_result_log
+create user file_sql_reader@'%';
+grant select on test.* to file_sql_reader@'%';
+connect (file_reader,$OBMYSQL_MS0,file_sql_reader,,test,$OBMYSQL_PORT);
+set session enable_file_sql = ON;
+--error 1227
+eval select count(*) from read_csv('$FILE_SQL_DATA_DIR/basic.csv');
+connection default;
+disconnect file_reader;
+grant file on *.* to file_sql_reader@'%';
+connect (file_reader,$OBMYSQL_MS0,file_sql_reader,,test,$OBMYSQL_PORT);
+set session enable_file_sql = ON;
+eval select count(*) from read_csv('$FILE_SQL_DATA_DIR/basic.csv');
+connection default;
+disconnect file_reader;
+drop user file_sql_reader@'%';
+--enable_result_log
 
 set session enable_file_sql = OFF;
 --enable_query_log

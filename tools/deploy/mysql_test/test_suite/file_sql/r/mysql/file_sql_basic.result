@@ -4,9 +4,9 @@ default_enabled
 # syntax and format validation
 # CSV scan, type conversion, duplicate headers and multiline quotes
 id	name	score	active	day	created	note	id__2
-1	Alice	98.5	1	2026-08-01	2026-08-01 10:11:12	hello,<NL>world	101
+1	Alice	98.5	1	2026-08-01	2026-08-01 10:11:12.000000	hello,<NL>world	101
 2	Bob	87	0	NULL	NULL	plain	102
-3	Chen	90.25	1	2026-08-03	2026-08-03 12:13:14	say "hi"	103
+3	Chen	90.25	1	2026-08-03	2026-08-03 12:13:14.000000	say "hi"	103
 row_count	id_sum	score_avg	active_count
 3	6	91.92	2
 # JSONL union schema and missing fields
@@ -38,3 +38,7 @@ id	name	score
 1	Alice	98.5
 2	Bob	87
 3	Chen	90.25
+# COPY preserves embedded NUL, marker text, empty strings and SQL NULL
+payload_hex	marker_hex	empty_length	is_missing
+610062	4E554C4C	0	1
+# reading files requires global FILE privilege

@@ -16,7 +16,7 @@
 
 #define USING_LOG_PREFIX SQL_SESSION
 
-#include "config_bridge.h"
+#include "rust/config.h"
 #include <new>
 #include "data_plane/ob_iter_cache_api.h"
 #include "data_plane/ob_tx_ctx_cache_api.h"
@@ -147,6 +147,9 @@ ObSQLSessionInfo::ObSQLSessionInfo() :
       is_ignore_stmt_(false),
       ddl_info_(),
       is_table_name_hidden_(false),
+      ai_column_internal_dml_(false),
+      ai_column_backfill_column_id_(OB_INVALID_ID),
+      ai_task_wakeup_pending_(false),
       piece_cache_(NULL),
       is_load_data_exec_session_(false),
       pl_exact_err_msg_(),
@@ -294,6 +297,9 @@ void ObSQLSessionInfo::reset(bool skip_sys_var)
     priv_user_id_ = OB_INVALID_ID;
     prelock_ = false;
     ddl_info_.reset();
+    ai_column_internal_dml_ = false;
+    ai_column_backfill_column_id_ = OB_INVALID_ID;
+    ai_task_wakeup_pending_ = false;
     cur_exec_ctx_ = nullptr;
     // Process-lifetime dependencies are construction state, not connection
     // state. COM_RESET_CONNECTION must not silently detach them. These
@@ -706,9 +712,9 @@ void ObSQLSessionInfo::update_show_warnings_buf()
   for (int64_t i = 0; i < warnings_buf_.get_readable_warning_count(); i++) {
     const ObWarningBuffer::WarningItem *item = warnings_buf_.get_warning_item(i);
     if (OB_ISNULL(item)) {
-    } else if (item->log_level_ == common::ObLogger::UserMsgLevel::USER_WARN) {
+    } else if (item->log_level_ == common::USER_WARN) {
       show_warnings_buf_.append_warning(item->msg_, item->code_);
-    } else if (item->log_level_ == common::ObLogger::UserMsgLevel::USER_NOTE) {
+    } else if (item->log_level_ == common::USER_NOTE) {
       show_warnings_buf_.append_note(item->msg_, item->code_);
     }
   }
