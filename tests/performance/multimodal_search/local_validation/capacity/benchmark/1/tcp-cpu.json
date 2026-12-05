@@ -1,0 +1,442 @@
+[
+  {
+    "elapsed": 0.2047302570008469,
+    "cores": {
+      "adapter": 0.048844758691230644,
+      "seekdb": 0.048844758691230644
+    },
+    "vm_cpu": 0.7886178861788617,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2077799809994758,
+    "cores": {
+      "adapter": 0.19251132764373924,
+      "seekdb": 0.04812783191093481
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20773827099947084,
+    "cores": {
+      "adapter": 1.9736372986422148,
+      "seekdb": 0.14441248526650352
+    },
+    "vm_cpu": 1.0,
+    "queued": 1,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20773856100095145,
+    "cores": {
+      "adapter": 5.150704784149821,
+      "seekdb": 0.14441228366775197
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20696050900005503,
+    "cores": {
+      "adapter": 5.0251132693132465,
+      "seekdb": 0.24159198410159838
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21281123399967328,
+    "cores": {
+      "adapter": 4.9809400569597155,
+      "seekdb": 0.1409700016120674
+    },
+    "vm_cpu": 0.9922480620155039,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21300349500052107,
+    "cores": {
+      "adapter": 4.929496579375054,
+      "seekdb": 0.18779034588095445
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.22200003299985838,
+    "cores": {
+      "adapter": 5.270269486855195,
+      "seekdb": 0.1801801533967588
+    },
+    "vm_cpu": 1.0,
+    "queued": 1,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21237753899913514,
+    "cores": {
+      "adapter": 3.955220518886513,
+      "seekdb": 0.423773627023555
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20572134400026698,
+    "cores": {
+      "adapter": 5.055382099772061,
+      "seekdb": 0.34026610286927333
+    },
+    "vm_cpu": 0.983739837398374,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20497013299973332,
+    "cores": {
+      "adapter": 4.195733238857384,
+      "seekdb": 0.731813937010009
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20911842200075625,
+    "cores": {
+      "adapter": 4.255961724867938,
+      "seekdb": 0.38255835729150006
+    },
+    "vm_cpu": 0.9920634920634921,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21427864799989038,
+    "cores": {
+      "adapter": 4.060133886977134,
+      "seekdb": 0.32667743918206826
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21259625099992263,
+    "cores": {
+      "adapter": 0.7055627711894815,
+      "seekdb": 0.23518759039649387
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21292193499903078,
+    "cores": {
+      "adapter": 0.18786227919721885,
+      "seekdb": 0.09393113959860942
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20621520000167948,
+    "cores": {
+      "adapter": 2.0367072844124943,
+      "seekdb": 0.09698606116249973
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2241347709987167,
+    "cores": {
+      "adapter": 5.577001704957046,
+      "seekdb": 0.1338480409189691
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2051548030012782,
+    "cores": {
+      "adapter": 4.289443810850079,
+      "seekdb": 0.2924620780125054
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21939594099967508,
+    "cores": {
+      "adapter": 4.5123897711556396,
+      "seekdb": 0.09115938931627554
+    },
+    "vm_cpu": 0.9924242424242424,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2172876879994874,
+    "cores": {
+      "adapter": 5.476610345280158,
+      "seekdb": 0.13806580702386953
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21284154699969804,
+    "cores": {
+      "adapter": 3.8056479640281378,
+      "seekdb": 0.46983308197878243
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20630236500073806,
+    "cores": {
+      "adapter": 0.4847254174698494,
+      "seekdb": 0.19389016698793976
+    },
+    "vm_cpu": 0.992,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20550319199901423,
+    "cores": {
+      "adapter": 0.38928835713843196,
+      "seekdb": 0.14598313392691198
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20713345000149275,
+    "cores": {
+      "adapter": 4.103634637446894,
+      "seekdb": 0.04827805455819875
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20925215899842442,
+    "cores": {
+      "adapter": 4.922290909350931,
+      "seekdb": 0.19115692851848273
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21779396100100712,
+    "cores": {
+      "adapter": 3.4895366083933137,
+      "seekdb": 0.8264691967247322
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2140082349997101,
+    "cores": {
+      "adapter": 1.3550880413568795,
+      "seekdb": 0.5139989122388164
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2188697729998239,
+    "cores": {
+      "adapter": 0.5025819622890023,
+      "seekdb": 0.22844634649500106
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20928961299978255,
+    "cores": {
+      "adapter": 0.7167101981317909,
+      "seekdb": 0.19112271950181092
+    },
+    "vm_cpu": 0.9920634920634921,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21080970399998478,
+    "cores": {
+      "adapter": 0.2371807324391652,
+      "seekdb": 0.047436146487833036
+    },
+    "vm_cpu": 1.0,
+    "queued": 1,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20730049400117423,
+    "cores": {
+      "adapter": 2.990827412097185,
+      "seekdb": 0.14471745542405734
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21498161999988952,
+    "cores": {
+      "adapter": 5.349294511784732,
+      "seekdb": 0.1860624178012081
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2134489809996012,
+    "cores": {
+      "adapter": 4.919208304873387,
+      "seekdb": 0.18739841161422427
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20539304100020672,
+    "cores": {
+      "adapter": 5.112149831789789,
+      "seekdb": 0.1947485650205634
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.20614479299911181,
+    "cores": {
+      "adapter": 4.511392145636233,
+      "seekdb": 0.24254796481915228
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.21177046299999347,
+    "cores": {
+      "adapter": 5.052640414730703,
+      "seekdb": 0.18888375382170852
+    },
+    "vm_cpu": 0.9921875,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.30781302099967434,
+    "cores": {
+      "adapter": 4.580702906656739,
+      "seekdb": 0.29238529191425994
+    },
+    "vm_cpu": 0.9848484848484849,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2279420860013488,
+    "cores": {
+      "adapter": 0.3948371341984974,
+      "seekdb": 0.1316123780661658
+    },
+    "vm_cpu": 0.9918032786885246,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.212655924999126,
+    "cores": {
+      "adapter": 0.5172675061861177,
+      "seekdb": 0.04702431874419252
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  },
+  {
+    "elapsed": 0.2043255959997623,
+    "cores": {
+      "adapter": 5.530388860342854,
+      "seekdb": 0.24470747169658652
+    },
+    "vm_cpu": 1.0,
+    "queued": 0,
+    "capacity": 5,
+    "overflows": 266
+  }
+]

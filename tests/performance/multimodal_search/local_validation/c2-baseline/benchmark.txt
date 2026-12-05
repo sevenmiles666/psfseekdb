@@ -1,0 +1,39 @@
+Logs and results: /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-0rpps5ef
+Started seekdb (PID 170663)
+Started mock (PID 170666)
+Waiting for Mock AI...
+Mock AI ready (1s)
+Waiting for seekdb SQL...
+seekdb SQL ready (1s)
+Started adapter (PID 170782)
+Waiting for adapter...
+adapter ready (7s)
+Started throughput (PID 170842)
+[static 1/1] Resetting dataset and waiting for AI/index readiness
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 10s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 20s elapsed
+[static 1/1] Checkpoint 0/2: initial
+[static 1/1] Load window 1/2: 10.0s
+[static 1/1] Load window 1/2: 10.0s ... 10s elapsed
+  QPS=43.30, query P99=1781.3862929997413, commits=0/0
+[static 1/1] Checkpoint 1/2: static-1
+[static 1/1] Load window 2/2: 10.0s
+[static 1/1] Load window 2/2: 10.0s ... 10s elapsed
+  QPS=44.80, query P99=1914.822764998462, commits=0/0
+[static 1/1] Checkpoint 2/2: static-2
+[static 1/1] Round finished: passed=True; reasons=[]
+[update 1/1] Resetting dataset and waiting for AI/index readiness
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 10s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 20s elapsed
+[update 1/1] Checkpoint 0/2: initial
+[update 1/1] Load window 1/2: 10.0s
+[update 1/1] Load window 1/2: 10.0s ... 10s elapsed
+  QPS=43.00, query P99=1577.2596780007007, commits=10/10
+[update 1/1] Checkpoint 1/2: update-1
+[update 1/1] Load window 2/2: 10.0s
+[update 1/1] Load window 2/2: 10.0s ... 10s elapsed
+  QPS=43.70, query P99=1503.4411160013406, commits=10/10
+[update 1/1] Checkpoint 2/2: update-2
+[update 1/1] Round finished: passed=True; reasons=[]
+{"rounds_requested": 1, "aggregation": "single_round", "scoring_mode": "qps_sum", "score": 87.4, "scenarios": {"static": {"passed": true, "rounds_completed": 1, "query_qps": 44.05, "p99_ms": 1812.1043020000798, "ready_p99_ms": null, "score": 44.05, "query_error_rate": 0.0, "unfinished_query_rate": 0.06772486772486773, "resource_peaks": {"rss_bytes": 419368960, "backlog": 0, "oldest_task_age_seconds": 0}, "reasons": []}, "update": {"passed": true, "rounds_completed": 1, "query_qps": 43.35, "p99_ms": 1564.8210700001073, "ready_p99_ms": 964.8799669994332, "score": 43.35, "query_error_rate": 0.0, "unfinished_query_rate": 0.06874328678839957, "resource_peaks": {"rss_bytes": 422961152, "backlog": 0, "oldest_task_age_seconds": 0}, "reasons": []}}, "performance_passed": true, "contest_passed": false, "note": "Performance rank is static QPS + update QPS after both scenarios pass."}
+Benchmark exit 0; results in /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-0rpps5ef/benchmark

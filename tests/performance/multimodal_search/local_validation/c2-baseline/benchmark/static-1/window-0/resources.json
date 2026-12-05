@@ -1,0 +1,107 @@
+[
+  {
+    "rss_bytes": 374910976,
+    "read_bytes": 12034048,
+    "write_bytes": 186884096,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": -0.022441929999331478
+  },
+  {
+    "rss_bytes": 379039744,
+    "read_bytes": 12034048,
+    "write_bytes": 186937344,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 1.4594380890011962
+  },
+  {
+    "rss_bytes": 396709888,
+    "read_bytes": 12034048,
+    "write_bytes": 187310080,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 3.152331553001204
+  },
+  {
+    "rss_bytes": 419368960,
+    "read_bytes": 12034048,
+    "write_bytes": 187928576,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 4.919702502000291
+  },
+  {
+    "rss_bytes": 398917632,
+    "read_bytes": 12034048,
+    "write_bytes": 188239872,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 6.18926492600076
+  },
+  {
+    "rss_bytes": 382509056,
+    "read_bytes": 12034048,
+    "write_bytes": 188411904,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 7.921407810001256
+  },
+  {
+    "rss_bytes": 382709760,
+    "read_bytes": 12034048,
+    "write_bytes": 188960768,
+    "process_ids": [
+      170663,
+      170782
+    ],
+    "boundary": "database_and_adapter_process_trees",
+    "database_start_tick": 978496,
+    "backlog": 0,
+    "failed_task_count": 0,
+    "oldest_task_age_seconds": 0,
+    "at_seconds": 9.709195052000723
+  }
+]

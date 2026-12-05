@@ -1,0 +1,1260 @@
+{"event": "db_started", "time": 1796442756.654643, "stage": "first", "pid": 206648}
+{"event": "mock_start", "time": 1796442763.128727, "token": "seed", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.128798, "token": "seed", "attempt": 1}
+{"event": "commit_start", "time": 1796442763.8638196, "size": 1, "run": 0}
+{"event": "commit_ack", "time": 1796442763.867621, "size": 1, "run": 0}
+{"event": "mock_start", "time": 1796442763.8733106, "token": "c3-1-0-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.8733811, "token": "c3-1-0-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.878943, "token": "c3-1-0-0-new"}
+{"event": "ann_visible", "time": 1796442763.8793209, "token": "c3-1-0-0-new"}
+{"event": "C3_sample", "time": 1796442763.8793354, "token": "c3-1-0-0-new", "size": 1, "run": 0, "commit_start": 1796442763.8638196, "commit_ack": 1796442763.867621, "request_id": "537F0380F05F11F19CA47FFE6A007141", "mock_start": 1796442763.8733106, "mock_return": 1796442763.8733811, "write_visible": 1796442763.878943, "ann_visible": 1796442763.8793209}
+{"event": "commit_start", "time": 1796442763.8822536, "size": 1, "run": 1}
+{"event": "commit_ack", "time": 1796442763.8838406, "size": 1, "run": 1}
+{"event": "mock_start", "time": 1796442763.886537, "token": "c3-1-1-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.8866107, "token": "c3-1-1-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.8907695, "token": "c3-1-1-0-new"}
+{"event": "ann_visible", "time": 1796442763.8911927, "token": "c3-1-1-0-new"}
+{"event": "C3_sample", "time": 1796442763.8912015, "token": "c3-1-1-0-new", "size": 1, "run": 1, "commit_start": 1796442763.8822536, "commit_ack": 1796442763.8838406, "request_id": "53827F94F05F11F19CAB7FFE6A007141", "mock_start": 1796442763.886537, "mock_return": 1796442763.8866107, "write_visible": 1796442763.8907695, "ann_visible": 1796442763.8911927}
+{"event": "commit_start", "time": 1796442763.893403, "size": 1, "run": 2}
+{"event": "commit_ack", "time": 1796442763.8947, "size": 1, "run": 2}
+{"event": "mock_start", "time": 1796442763.8973618, "token": "c3-1-2-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.8974044, "token": "c3-1-2-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9023268, "token": "c3-1-2-0-new"}
+{"event": "ann_visible", "time": 1796442763.9025326, "token": "c3-1-2-0-new"}
+{"event": "C3_sample", "time": 1796442763.9025385, "token": "c3-1-2-0-new", "size": 1, "run": 2, "commit_start": 1796442763.893403, "commit_ack": 1796442763.8947, "request_id": "5384369FF05F11F19CB07FFE6A007141", "mock_start": 1796442763.8973618, "mock_return": 1796442763.8974044, "write_visible": 1796442763.9023268, "ann_visible": 1796442763.9025326}
+{"event": "commit_start", "time": 1796442763.905691, "size": 1, "run": 3}
+{"event": "commit_ack", "time": 1796442763.907227, "size": 1, "run": 3}
+{"event": "mock_start", "time": 1796442763.909542, "token": "c3-1-3-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.9095964, "token": "c3-1-3-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9142976, "token": "c3-1-3-0-new"}
+{"event": "ann_visible", "time": 1796442763.9145586, "token": "c3-1-3-0-new"}
+{"event": "C3_sample", "time": 1796442763.9145648, "token": "c3-1-3-0-new", "size": 1, "run": 3, "commit_start": 1796442763.905691, "commit_ack": 1796442763.907227, "request_id": "53861A67F05F11F19CB57FFE6A007141", "mock_start": 1796442763.909542, "mock_return": 1796442763.9095964, "write_visible": 1796442763.9142976, "ann_visible": 1796442763.9145586}
+{"event": "commit_start", "time": 1796442763.9166055, "size": 1, "run": 4}
+{"event": "commit_ack", "time": 1796442763.917837, "size": 1, "run": 4}
+{"event": "mock_start", "time": 1796442763.9206412, "token": "c3-1-4-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.920695, "token": "c3-1-4-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9243784, "token": "c3-1-4-0-new"}
+{"event": "ann_visible", "time": 1796442763.924691, "token": "c3-1-4-0-new"}
+{"event": "C3_sample", "time": 1796442763.924702, "token": "c3-1-4-0-new", "size": 1, "run": 4, "commit_start": 1796442763.9166055, "commit_ack": 1796442763.917837, "request_id": "5387C5E9F05F11F19CBA7FFE6A007141", "mock_start": 1796442763.9206412, "mock_return": 1796442763.920695, "write_visible": 1796442763.9243784, "ann_visible": 1796442763.924691}
+{"event": "commit_start", "time": 1796442763.926636, "size": 1, "run": 5}
+{"event": "commit_ack", "time": 1796442763.9289541, "size": 1, "run": 5}
+{"event": "mock_start", "time": 1796442763.9316707, "token": "c3-1-5-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.931713, "token": "c3-1-5-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.93524, "token": "c3-1-5-0-new"}
+{"event": "ann_visible", "time": 1796442763.935529, "token": "c3-1-5-0-new"}
+{"event": "C3_sample", "time": 1796442763.9355364, "token": "c3-1-5-0-new", "size": 1, "run": 5, "commit_start": 1796442763.926636, "commit_ack": 1796442763.9289541, "request_id": "53894BE8F05F11F19CBF7FFE6A007141", "mock_start": 1796442763.9316707, "mock_return": 1796442763.931713, "write_visible": 1796442763.93524, "ann_visible": 1796442763.935529}
+{"event": "commit_start", "time": 1796442763.9376996, "size": 1, "run": 6}
+{"event": "commit_ack", "time": 1796442763.9388149, "size": 1, "run": 6}
+{"event": "mock_start", "time": 1796442763.9414163, "token": "c3-1-6-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.9415605, "token": "c3-1-6-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9449058, "token": "c3-1-6-0-new"}
+{"event": "ann_visible", "time": 1796442763.9451299, "token": "c3-1-6-0-new"}
+{"event": "C3_sample", "time": 1796442763.9451356, "token": "c3-1-6-0-new", "size": 1, "run": 6, "commit_start": 1796442763.9376996, "commit_ack": 1796442763.9388149, "request_id": "538AF911F05F11F19CC47FFE6A007141", "mock_start": 1796442763.9414163, "mock_return": 1796442763.9415605, "write_visible": 1796442763.9449058, "ann_visible": 1796442763.9451299}
+{"event": "commit_start", "time": 1796442763.9472146, "size": 1, "run": 7}
+{"event": "commit_ack", "time": 1796442763.948439, "size": 1, "run": 7}
+{"event": "mock_start", "time": 1796442763.9516222, "token": "c3-1-7-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.9516633, "token": "c3-1-7-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9550564, "token": "c3-1-7-0-new"}
+{"event": "ann_visible", "time": 1796442763.9552717, "token": "c3-1-7-0-new"}
+{"event": "C3_sample", "time": 1796442763.9552784, "token": "c3-1-7-0-new", "size": 1, "run": 7, "commit_start": 1796442763.9472146, "commit_ack": 1796442763.948439, "request_id": "538C6ACDF05F11F19CC97FFE6A007141", "mock_start": 1796442763.9516222, "mock_return": 1796442763.9516633, "write_visible": 1796442763.9550564, "ann_visible": 1796442763.9552717}
+{"event": "commit_start", "time": 1796442763.956966, "size": 1, "run": 8}
+{"event": "commit_ack", "time": 1796442763.9582167, "size": 1, "run": 8}
+{"event": "mock_start", "time": 1796442763.961152, "token": "c3-1-8-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.9611926, "token": "c3-1-8-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9637072, "token": "c3-1-8-0-new"}
+{"event": "ann_visible", "time": 1796442763.963999, "token": "c3-1-8-0-new"}
+{"event": "C3_sample", "time": 1796442763.9640057, "token": "c3-1-8-0-new", "size": 1, "run": 8, "commit_start": 1796442763.956966, "commit_ack": 1796442763.9582167, "request_id": "538DE9F0F05F11F19CCE7FFE6A007141", "mock_start": 1796442763.961152, "mock_return": 1796442763.9611926, "write_visible": 1796442763.9637072, "ann_visible": 1796442763.963999}
+{"event": "commit_start", "time": 1796442763.9659963, "size": 1, "run": 9}
+{"event": "commit_ack", "time": 1796442763.967611, "size": 1, "run": 9}
+{"event": "mock_start", "time": 1796442763.971315, "token": "c3-1-9-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.9713566, "token": "c3-1-9-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.974332, "token": "c3-1-9-0-new"}
+{"event": "ann_visible", "time": 1796442763.9745471, "token": "c3-1-9-0-new"}
+{"event": "C3_sample", "time": 1796442763.974554, "token": "c3-1-9-0-new", "size": 1, "run": 9, "commit_start": 1796442763.9659963, "commit_ack": 1796442763.967611, "request_id": "538F4E3BF05F11F19CD27FFE6A007141", "mock_start": 1796442763.971315, "mock_return": 1796442763.9713566, "write_visible": 1796442763.974332, "ann_visible": 1796442763.9745471}
+{"event": "commit_start", "time": 1796442763.9767156, "size": 1, "run": 10}
+{"event": "commit_ack", "time": 1796442763.9777782, "size": 1, "run": 10}
+{"event": "mock_start", "time": 1796442763.9803288, "token": "c3-1-10-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.980372, "token": "c3-1-10-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9832323, "token": "c3-1-10-0-new"}
+{"event": "ann_visible", "time": 1796442763.9834545, "token": "c3-1-10-0-new"}
+{"event": "C3_sample", "time": 1796442763.9834623, "token": "c3-1-10-0-new", "size": 1, "run": 10, "commit_start": 1796442763.9767156, "commit_ack": 1796442763.9777782, "request_id": "5390F025F05F11F19CD97FFE6A007141", "mock_start": 1796442763.9803288, "mock_return": 1796442763.980372, "write_visible": 1796442763.9832323, "ann_visible": 1796442763.9834545}
+{"event": "commit_start", "time": 1796442763.9856842, "size": 1, "run": 11}
+{"event": "commit_ack", "time": 1796442763.9874146, "size": 1, "run": 11}
+{"event": "mock_start", "time": 1796442763.9910753, "token": "c3-1-11-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442763.99112, "token": "c3-1-11-0-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442763.9945717, "token": "c3-1-11-0-new"}
+{"event": "ann_visible", "time": 1796442763.994791, "token": "c3-1-11-0-new"}
+{"event": "C3_sample", "time": 1796442763.994797, "token": "c3-1-11-0-new", "size": 1, "run": 11, "commit_start": 1796442763.9856842, "commit_ack": 1796442763.9874146, "request_id": "53924A69F05F11F19CDD7FFE6A007141", "mock_start": 1796442763.9910753, "mock_return": 1796442763.99112, "write_visible": 1796442763.9945717, "ann_visible": 1796442763.994791}
+{"event": "commit_start", "time": 1796442764.0007083, "size": 64, "run": 0}
+{"event": "commit_ack", "time": 1796442764.0022638, "size": 64, "run": 0}
+{"event": "mock_start", "time": 1796442764.011173, "token": "c3-64-0-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.011219, "token": "c3-64-0-0-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0138607, "token": "c3-64-0-1-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0139115, "token": "c3-64-0-1-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.0173585, "token": "c3-64-0-0-new"}
+{"event": "point_visible", "time": 1796442764.0173695, "token": "c3-64-0-1-new"}
+{"event": "mock_start", "time": 1796442764.0175078, "token": "c3-64-0-2-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.017543, "token": "c3-64-0-2-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.0177488, "token": "c3-64-0-0-new"}
+{"event": "ann_visible", "time": 1796442764.0177555, "token": "c3-64-0-1-new"}
+{"event": "mock_start", "time": 1796442764.0200088, "token": "c3-64-0-3-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0201137, "token": "c3-64-0-3-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0233471, "token": "c3-64-0-4-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0233905, "token": "c3-64-0-4-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.0235898, "token": "c3-64-0-2-new"}
+{"event": "point_visible", "time": 1796442764.0235984, "token": "c3-64-0-3-new"}
+{"event": "ann_visible", "time": 1796442764.0242772, "token": "c3-64-0-2-new"}
+{"event": "ann_visible", "time": 1796442764.024285, "token": "c3-64-0-3-new"}
+{"event": "mock_start", "time": 1796442764.025785, "token": "c3-64-0-5-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.026138, "token": "c3-64-0-5-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0284889, "token": "c3-64-0-6-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0285532, "token": "c3-64-0-6-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0303187, "token": "c3-64-0-7-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.030355, "token": "c3-64-0-7-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.0316143, "token": "c3-64-0-4-new"}
+{"event": "point_visible", "time": 1796442764.0317044, "token": "c3-64-0-5-new"}
+{"event": "point_visible", "time": 1796442764.03171, "token": "c3-64-0-6-new"}
+{"event": "mock_start", "time": 1796442764.032901, "token": "c3-64-0-8-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0333085, "token": "c3-64-0-8-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.0333998, "token": "c3-64-0-4-new"}
+{"event": "ann_visible", "time": 1796442764.0334072, "token": "c3-64-0-5-new"}
+{"event": "ann_visible", "time": 1796442764.0334113, "token": "c3-64-0-6-new"}
+{"event": "mock_start", "time": 1796442764.0346956, "token": "c3-64-0-9-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.034851, "token": "c3-64-0-9-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0373313, "token": "c3-64-0-10-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0373712, "token": "c3-64-0-10-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0389135, "token": "c3-64-0-11-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.039, "token": "c3-64-0-11-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.04021, "token": "c3-64-0-7-new"}
+{"event": "point_visible", "time": 1796442764.0402844, "token": "c3-64-0-8-new"}
+{"event": "point_visible", "time": 1796442764.040292, "token": "c3-64-0-9-new"}
+{"event": "point_visible", "time": 1796442764.040296, "token": "c3-64-0-10-new"}
+{"event": "mock_start", "time": 1796442764.042448, "token": "c3-64-0-12-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0426269, "token": "c3-64-0-12-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.0428405, "token": "c3-64-0-7-new"}
+{"event": "ann_visible", "time": 1796442764.0428472, "token": "c3-64-0-8-new"}
+{"event": "ann_visible", "time": 1796442764.0428507, "token": "c3-64-0-9-new"}
+{"event": "ann_visible", "time": 1796442764.0428543, "token": "c3-64-0-10-new"}
+{"event": "mock_start", "time": 1796442764.0444841, "token": "c3-64-0-13-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0445256, "token": "c3-64-0-13-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.046807, "token": "c3-64-0-14-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0468602, "token": "c3-64-0-14-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.049366, "token": "c3-64-0-11-new"}
+{"event": "point_visible", "time": 1796442764.0493748, "token": "c3-64-0-12-new"}
+{"event": "point_visible", "time": 1796442764.049379, "token": "c3-64-0-13-new"}
+{"event": "point_visible", "time": 1796442764.0493827, "token": "c3-64-0-14-new"}
+{"event": "ann_visible", "time": 1796442764.049894, "token": "c3-64-0-11-new"}
+{"event": "ann_visible", "time": 1796442764.049934, "token": "c3-64-0-12-new"}
+{"event": "ann_visible", "time": 1796442764.0499413, "token": "c3-64-0-13-new"}
+{"event": "ann_visible", "time": 1796442764.0499454, "token": "c3-64-0-14-new"}
+{"event": "mock_start", "time": 1796442764.0501835, "token": "c3-64-0-15-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0503037, "token": "c3-64-0-15-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0510056, "token": "c3-64-0-16-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.051183, "token": "c3-64-0-16-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0535684, "token": "c3-64-0-17-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0536416, "token": "c3-64-0-17-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0549734, "token": "c3-64-0-18-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.055004, "token": "c3-64-0-18-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.0562093, "token": "c3-64-0-15-new"}
+{"event": "point_visible", "time": 1796442764.0562167, "token": "c3-64-0-16-new"}
+{"event": "point_visible", "time": 1796442764.0562212, "token": "c3-64-0-17-new"}
+{"event": "mock_start", "time": 1796442764.0578713, "token": "c3-64-0-19-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0579264, "token": "c3-64-0-19-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.0579915, "token": "c3-64-0-15-new"}
+{"event": "ann_visible", "time": 1796442764.0583813, "token": "c3-64-0-16-new"}
+{"event": "ann_visible", "time": 1796442764.0583894, "token": "c3-64-0-17-new"}
+{"event": "mock_start", "time": 1796442764.0595944, "token": "c3-64-0-20-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0598087, "token": "c3-64-0-20-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0619812, "token": "c3-64-0-21-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0620668, "token": "c3-64-0-21-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.063703, "token": "c3-64-0-22-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0637562, "token": "c3-64-0-22-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.0652182, "token": "c3-64-0-18-new"}
+{"event": "point_visible", "time": 1796442764.0654254, "token": "c3-64-0-19-new"}
+{"event": "point_visible", "time": 1796442764.0654337, "token": "c3-64-0-20-new"}
+{"event": "point_visible", "time": 1796442764.0654378, "token": "c3-64-0-21-new"}
+{"event": "mock_start", "time": 1796442764.066388, "token": "c3-64-0-23-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0664353, "token": "c3-64-0-23-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.0666018, "token": "c3-64-0-18-new"}
+{"event": "ann_visible", "time": 1796442764.0666091, "token": "c3-64-0-19-new"}
+{"event": "ann_visible", "time": 1796442764.066613, "token": "c3-64-0-20-new"}
+{"event": "ann_visible", "time": 1796442764.0666163, "token": "c3-64-0-21-new"}
+{"event": "mock_start", "time": 1796442764.0683389, "token": "c3-64-0-24-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.068374, "token": "c3-64-0-24-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0713348, "token": "c3-64-0-25-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0713768, "token": "c3-64-0-25-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0732293, "token": "c3-64-0-26-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0732625, "token": "c3-64-0-26-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.07475, "token": "c3-64-0-22-new"}
+{"event": "point_visible", "time": 1796442764.074961, "token": "c3-64-0-23-new"}
+{"event": "point_visible", "time": 1796442764.0749686, "token": "c3-64-0-24-new"}
+{"event": "point_visible", "time": 1796442764.0749724, "token": "c3-64-0-25-new"}
+{"event": "mock_start", "time": 1796442764.0763946, "token": "c3-64-0-27-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.076632, "token": "c3-64-0-27-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.0768201, "token": "c3-64-0-22-new"}
+{"event": "ann_visible", "time": 1796442764.076828, "token": "c3-64-0-23-new"}
+{"event": "ann_visible", "time": 1796442764.076832, "token": "c3-64-0-24-new"}
+{"event": "ann_visible", "time": 1796442764.0768354, "token": "c3-64-0-25-new"}
+{"event": "mock_start", "time": 1796442764.0781908, "token": "c3-64-0-28-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0782757, "token": "c3-64-0-28-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0804243, "token": "c3-64-0-29-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0804539, "token": "c3-64-0-29-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0820172, "token": "c3-64-0-30-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0821335, "token": "c3-64-0-30-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.0843499, "token": "c3-64-0-26-new"}
+{"event": "point_visible", "time": 1796442764.084366, "token": "c3-64-0-27-new"}
+{"event": "point_visible", "time": 1796442764.0843716, "token": "c3-64-0-28-new"}
+{"event": "point_visible", "time": 1796442764.0843751, "token": "c3-64-0-29-new"}
+{"event": "point_visible", "time": 1796442764.084378, "token": "c3-64-0-30-new"}
+{"event": "mock_start", "time": 1796442764.0845609, "token": "c3-64-0-31-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0845926, "token": "c3-64-0-31-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.0849462, "token": "c3-64-0-26-new"}
+{"event": "ann_visible", "time": 1796442764.0849533, "token": "c3-64-0-27-new"}
+{"event": "ann_visible", "time": 1796442764.0849574, "token": "c3-64-0-28-new"}
+{"event": "ann_visible", "time": 1796442764.0849607, "token": "c3-64-0-29-new"}
+{"event": "ann_visible", "time": 1796442764.0849643, "token": "c3-64-0-30-new"}
+{"event": "mock_start", "time": 1796442764.085993, "token": "c3-64-0-32-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0861804, "token": "c3-64-0-32-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0884902, "token": "c3-64-0-33-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0885534, "token": "c3-64-0-33-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0901666, "token": "c3-64-0-34-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0902052, "token": "c3-64-0-34-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.091788, "token": "c3-64-0-31-new"}
+{"event": "point_visible", "time": 1796442764.0919764, "token": "c3-64-0-32-new"}
+{"event": "point_visible", "time": 1796442764.0919843, "token": "c3-64-0-33-new"}
+{"event": "ann_visible", "time": 1796442764.0933654, "token": "c3-64-0-31-new"}
+{"event": "ann_visible", "time": 1796442764.0933735, "token": "c3-64-0-32-new"}
+{"event": "ann_visible", "time": 1796442764.0933774, "token": "c3-64-0-33-new"}
+{"event": "mock_start", "time": 1796442764.0945997, "token": "c3-64-0-35-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0948794, "token": "c3-64-0-35-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.0963156, "token": "c3-64-0-36-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0963526, "token": "c3-64-0-36-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.099214, "token": "c3-64-0-34-new"}
+{"event": "point_visible", "time": 1796442764.0992472, "token": "c3-64-0-35-new"}
+{"event": "point_visible", "time": 1796442764.0992517, "token": "c3-64-0-36-new"}
+{"event": "mock_start", "time": 1796442764.0993705, "token": "c3-64-0-37-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.0994253, "token": "c3-64-0-37-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.100144, "token": "c3-64-0-34-new"}
+{"event": "ann_visible", "time": 1796442764.100151, "token": "c3-64-0-35-new"}
+{"event": "ann_visible", "time": 1796442764.1001549, "token": "c3-64-0-36-new"}
+{"event": "mock_start", "time": 1796442764.1011963, "token": "c3-64-0-38-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.101233, "token": "c3-64-0-38-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1039732, "token": "c3-64-0-39-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1040072, "token": "c3-64-0-39-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.105914, "token": "c3-64-0-40-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1059518, "token": "c3-64-0-40-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.1074748, "token": "c3-64-0-37-new"}
+{"event": "point_visible", "time": 1796442764.1076536, "token": "c3-64-0-38-new"}
+{"event": "point_visible", "time": 1796442764.107661, "token": "c3-64-0-39-new"}
+{"event": "ann_visible", "time": 1796442764.1087685, "token": "c3-64-0-37-new"}
+{"event": "ann_visible", "time": 1796442764.1087852, "token": "c3-64-0-38-new"}
+{"event": "ann_visible", "time": 1796442764.1087894, "token": "c3-64-0-39-new"}
+{"event": "mock_start", "time": 1796442764.1091874, "token": "c3-64-0-41-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1093843, "token": "c3-64-0-41-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.110943, "token": "c3-64-0-42-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.111102, "token": "c3-64-0-42-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1133192, "token": "c3-64-0-43-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.11335, "token": "c3-64-0-43-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1152554, "token": "c3-64-0-44-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1153255, "token": "c3-64-0-44-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.1164424, "token": "c3-64-0-40-new"}
+{"event": "point_visible", "time": 1796442764.116723, "token": "c3-64-0-41-new"}
+{"event": "point_visible", "time": 1796442764.11673, "token": "c3-64-0-42-new"}
+{"event": "point_visible", "time": 1796442764.1167347, "token": "c3-64-0-43-new"}
+{"event": "mock_start", "time": 1796442764.1178699, "token": "c3-64-0-45-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.118022, "token": "c3-64-0-40-new"}
+{"event": "ann_visible", "time": 1796442764.1180923, "token": "c3-64-0-41-new"}
+{"event": "ann_visible", "time": 1796442764.1180968, "token": "c3-64-0-42-new"}
+{"event": "ann_visible", "time": 1796442764.118101, "token": "c3-64-0-43-new"}
+{"event": "mock_return", "time": 1796442764.1181533, "token": "c3-64-0-45-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1197753, "token": "c3-64-0-46-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1198137, "token": "c3-64-0-46-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1221743, "token": "c3-64-0-47-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1222124, "token": "c3-64-0-47-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1235976, "token": "c3-64-0-48-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1238317, "token": "c3-64-0-48-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.125146, "token": "c3-64-0-44-new"}
+{"event": "point_visible", "time": 1796442764.1251767, "token": "c3-64-0-45-new"}
+{"event": "point_visible", "time": 1796442764.125181, "token": "c3-64-0-46-new"}
+{"event": "point_visible", "time": 1796442764.1251845, "token": "c3-64-0-47-new"}
+{"event": "mock_start", "time": 1796442764.1270976, "token": "c3-64-0-49-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1271718, "token": "c3-64-0-49-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.1273, "token": "c3-64-0-44-new"}
+{"event": "ann_visible", "time": 1796442764.1273258, "token": "c3-64-0-45-new"}
+{"event": "ann_visible", "time": 1796442764.1273303, "token": "c3-64-0-46-new"}
+{"event": "ann_visible", "time": 1796442764.127334, "token": "c3-64-0-47-new"}
+{"event": "mock_start", "time": 1796442764.1288798, "token": "c3-64-0-50-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1289089, "token": "c3-64-0-50-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1319687, "token": "c3-64-0-51-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1319993, "token": "c3-64-0-51-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1338937, "token": "c3-64-0-52-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1341708, "token": "c3-64-0-52-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.1355016, "token": "c3-64-0-48-new"}
+{"event": "point_visible", "time": 1796442764.1356072, "token": "c3-64-0-49-new"}
+{"event": "point_visible", "time": 1796442764.1356142, "token": "c3-64-0-50-new"}
+{"event": "point_visible", "time": 1796442764.135618, "token": "c3-64-0-51-new"}
+{"event": "mock_start", "time": 1796442764.136593, "token": "c3-64-0-53-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1366189, "token": "c3-64-0-53-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.1369777, "token": "c3-64-0-48-new"}
+{"event": "ann_visible", "time": 1796442764.1369877, "token": "c3-64-0-49-new"}
+{"event": "ann_visible", "time": 1796442764.136992, "token": "c3-64-0-50-new"}
+{"event": "ann_visible", "time": 1796442764.1369956, "token": "c3-64-0-51-new"}
+{"event": "mock_start", "time": 1796442764.138383, "token": "c3-64-0-54-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1384807, "token": "c3-64-0-54-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.140697, "token": "c3-64-0-55-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1407623, "token": "c3-64-0-55-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1436017, "token": "c3-64-0-56-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.14364, "token": "c3-64-0-56-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.1447592, "token": "c3-64-0-52-new"}
+{"event": "point_visible", "time": 1796442764.1447685, "token": "c3-64-0-53-new"}
+{"event": "point_visible", "time": 1796442764.1447728, "token": "c3-64-0-54-new"}
+{"event": "point_visible", "time": 1796442764.144776, "token": "c3-64-0-55-new"}
+{"event": "mock_start", "time": 1796442764.1459694, "token": "c3-64-0-57-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.145997, "token": "c3-64-0-57-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.1462493, "token": "c3-64-0-52-new"}
+{"event": "ann_visible", "time": 1796442764.1463718, "token": "c3-64-0-53-new"}
+{"event": "ann_visible", "time": 1796442764.1463797, "token": "c3-64-0-54-new"}
+{"event": "ann_visible", "time": 1796442764.1463835, "token": "c3-64-0-55-new"}
+{"event": "mock_start", "time": 1796442764.1478124, "token": "c3-64-0-58-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.147985, "token": "c3-64-0-58-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1513565, "token": "c3-64-0-59-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1514478, "token": "c3-64-0-59-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.1522944, "token": "c3-64-0-56-new"}
+{"event": "point_visible", "time": 1796442764.152304, "token": "c3-64-0-57-new"}
+{"event": "point_visible", "time": 1796442764.1523082, "token": "c3-64-0-58-new"}
+{"event": "mock_start", "time": 1796442764.1530223, "token": "c3-64-0-60-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1533296, "token": "c3-64-0-60-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.1547327, "token": "c3-64-0-56-new"}
+{"event": "ann_visible", "time": 1796442764.154743, "token": "c3-64-0-57-new"}
+{"event": "ann_visible", "time": 1796442764.1547477, "token": "c3-64-0-58-new"}
+{"event": "mock_start", "time": 1796442764.1560137, "token": "c3-64-0-61-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1562693, "token": "c3-64-0-61-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1579993, "token": "c3-64-0-62-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.15813, "token": "c3-64-0-62-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.160469, "token": "c3-64-0-63-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.160545, "token": "c3-64-0-63-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.1618454, "token": "c3-64-0-59-new"}
+{"event": "point_visible", "time": 1796442764.1621947, "token": "c3-64-0-60-new"}
+{"event": "point_visible", "time": 1796442764.1622016, "token": "c3-64-0-61-new"}
+{"event": "point_visible", "time": 1796442764.1622071, "token": "c3-64-0-62-new"}
+{"event": "ann_visible", "time": 1796442764.1632998, "token": "c3-64-0-59-new"}
+{"event": "ann_visible", "time": 1796442764.1633067, "token": "c3-64-0-60-new"}
+{"event": "ann_visible", "time": 1796442764.1633105, "token": "c3-64-0-61-new"}
+{"event": "ann_visible", "time": 1796442764.163314, "token": "c3-64-0-62-new"}
+{"event": "point_visible", "time": 1796442764.1697724, "token": "c3-64-0-63-new"}
+{"event": "ann_visible", "time": 1796442764.1703224, "token": "c3-64-0-63-new"}
+{"event": "C3_sample", "time": 1796442764.1703348, "token": "c3-64-0-0-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E2DF05F11F19CE37FFE6A007141", "mock_start": 1796442764.011173, "mock_return": 1796442764.011219, "write_visible": 1796442764.0173585, "ann_visible": 1796442764.0177488}
+{"event": "C3_sample", "time": 1796442764.1703496, "token": "c3-64-0-1-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E6BF05F11F19CE47FFE6A007141", "mock_start": 1796442764.0138607, "mock_return": 1796442764.0139115, "write_visible": 1796442764.0173695, "ann_visible": 1796442764.0177555}
+{"event": "C3_sample", "time": 1796442764.170356, "token": "c3-64-0-2-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E75F05F11F19CE57FFE6A007141", "mock_start": 1796442764.0175078, "mock_return": 1796442764.017543, "write_visible": 1796442764.0235898, "ann_visible": 1796442764.0242772}
+{"event": "C3_sample", "time": 1796442764.1703613, "token": "c3-64-0-3-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E7CF05F11F19CE67FFE6A007141", "mock_start": 1796442764.0200088, "mock_return": 1796442764.0201137, "write_visible": 1796442764.0235984, "ann_visible": 1796442764.024285}
+{"event": "C3_sample", "time": 1796442764.1703668, "token": "c3-64-0-4-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E82F05F11F19CE77FFE6A007141", "mock_start": 1796442764.0233471, "mock_return": 1796442764.0233905, "write_visible": 1796442764.0316143, "ann_visible": 1796442764.0333998}
+{"event": "C3_sample", "time": 1796442764.1703718, "token": "c3-64-0-5-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E88F05F11F19CE87FFE6A007141", "mock_start": 1796442764.025785, "mock_return": 1796442764.026138, "write_visible": 1796442764.0317044, "ann_visible": 1796442764.0334072}
+{"event": "C3_sample", "time": 1796442764.170377, "token": "c3-64-0-6-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E8DF05F11F19CE97FFE6A007141", "mock_start": 1796442764.0284889, "mock_return": 1796442764.0285532, "write_visible": 1796442764.03171, "ann_visible": 1796442764.0334113}
+{"event": "C3_sample", "time": 1796442764.1703818, "token": "c3-64-0-7-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E92F05F11F19CEA7FFE6A007141", "mock_start": 1796442764.0303187, "mock_return": 1796442764.030355, "write_visible": 1796442764.04021, "ann_visible": 1796442764.0428405}
+{"event": "C3_sample", "time": 1796442764.1703868, "token": "c3-64-0-8-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E98F05F11F19CEB7FFE6A007141", "mock_start": 1796442764.032901, "mock_return": 1796442764.0333085, "write_visible": 1796442764.0402844, "ann_visible": 1796442764.0428472}
+{"event": "C3_sample", "time": 1796442764.1703916, "token": "c3-64-0-9-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941E9DF05F11F19CEC7FFE6A007141", "mock_start": 1796442764.0346956, "mock_return": 1796442764.034851, "write_visible": 1796442764.040292, "ann_visible": 1796442764.0428507}
+{"event": "C3_sample", "time": 1796442764.170397, "token": "c3-64-0-10-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EA2F05F11F19CED7FFE6A007141", "mock_start": 1796442764.0373313, "mock_return": 1796442764.0373712, "write_visible": 1796442764.040296, "ann_visible": 1796442764.0428543}
+{"event": "C3_sample", "time": 1796442764.1704018, "token": "c3-64-0-11-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EA7F05F11F19CEE7FFE6A007141", "mock_start": 1796442764.0389135, "mock_return": 1796442764.039, "write_visible": 1796442764.049366, "ann_visible": 1796442764.049894}
+{"event": "C3_sample", "time": 1796442764.1704082, "token": "c3-64-0-12-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EACF05F11F19CEF7FFE6A007141", "mock_start": 1796442764.042448, "mock_return": 1796442764.0426269, "write_visible": 1796442764.0493748, "ann_visible": 1796442764.049934}
+{"event": "C3_sample", "time": 1796442764.1704133, "token": "c3-64-0-13-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EB2F05F11F19CF07FFE6A007141", "mock_start": 1796442764.0444841, "mock_return": 1796442764.0445256, "write_visible": 1796442764.049379, "ann_visible": 1796442764.0499413}
+{"event": "C3_sample", "time": 1796442764.1704183, "token": "c3-64-0-14-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EB7F05F11F19CF17FFE6A007141", "mock_start": 1796442764.046807, "mock_return": 1796442764.0468602, "write_visible": 1796442764.0493827, "ann_visible": 1796442764.0499454}
+{"event": "C3_sample", "time": 1796442764.1704233, "token": "c3-64-0-15-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EBCF05F11F19CF27FFE6A007141", "mock_start": 1796442764.0501835, "mock_return": 1796442764.0503037, "write_visible": 1796442764.0562093, "ann_visible": 1796442764.0579915}
+{"event": "C3_sample", "time": 1796442764.1704283, "token": "c3-64-0-16-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EC1F05F11F19CF37FFE6A007141", "mock_start": 1796442764.0510056, "mock_return": 1796442764.051183, "write_visible": 1796442764.0562167, "ann_visible": 1796442764.0583813}
+{"event": "C3_sample", "time": 1796442764.1704333, "token": "c3-64-0-17-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EC6F05F11F19CF47FFE6A007141", "mock_start": 1796442764.0535684, "mock_return": 1796442764.0536416, "write_visible": 1796442764.0562212, "ann_visible": 1796442764.0583894}
+{"event": "C3_sample", "time": 1796442764.170438, "token": "c3-64-0-18-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941ECBF05F11F19CF57FFE6A007141", "mock_start": 1796442764.0549734, "mock_return": 1796442764.055004, "write_visible": 1796442764.0652182, "ann_visible": 1796442764.0666018}
+{"event": "C3_sample", "time": 1796442764.170443, "token": "c3-64-0-19-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941ED0F05F11F19CF67FFE6A007141", "mock_start": 1796442764.0578713, "mock_return": 1796442764.0579264, "write_visible": 1796442764.0654254, "ann_visible": 1796442764.0666091}
+{"event": "C3_sample", "time": 1796442764.1704478, "token": "c3-64-0-20-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941ED6F05F11F19CF77FFE6A007141", "mock_start": 1796442764.0595944, "mock_return": 1796442764.0598087, "write_visible": 1796442764.0654337, "ann_visible": 1796442764.066613}
+{"event": "C3_sample", "time": 1796442764.1704528, "token": "c3-64-0-21-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EDBF05F11F19CF87FFE6A007141", "mock_start": 1796442764.0619812, "mock_return": 1796442764.0620668, "write_visible": 1796442764.0654378, "ann_visible": 1796442764.0666163}
+{"event": "C3_sample", "time": 1796442764.1704578, "token": "c3-64-0-22-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EE0F05F11F19CF97FFE6A007141", "mock_start": 1796442764.063703, "mock_return": 1796442764.0637562, "write_visible": 1796442764.07475, "ann_visible": 1796442764.0768201}
+{"event": "C3_sample", "time": 1796442764.1704655, "token": "c3-64-0-23-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EE5F05F11F19CFA7FFE6A007141", "mock_start": 1796442764.066388, "mock_return": 1796442764.0664353, "write_visible": 1796442764.074961, "ann_visible": 1796442764.076828}
+{"event": "C3_sample", "time": 1796442764.170473, "token": "c3-64-0-24-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EEAF05F11F19CFB7FFE6A007141", "mock_start": 1796442764.0683389, "mock_return": 1796442764.068374, "write_visible": 1796442764.0749686, "ann_visible": 1796442764.076832}
+{"event": "C3_sample", "time": 1796442764.170478, "token": "c3-64-0-25-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EEFF05F11F19CFC7FFE6A007141", "mock_start": 1796442764.0713348, "mock_return": 1796442764.0713768, "write_visible": 1796442764.0749724, "ann_visible": 1796442764.0768354}
+{"event": "C3_sample", "time": 1796442764.1704829, "token": "c3-64-0-26-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EF4F05F11F19CFD7FFE6A007141", "mock_start": 1796442764.0732293, "mock_return": 1796442764.0732625, "write_visible": 1796442764.0843499, "ann_visible": 1796442764.0849462}
+{"event": "C3_sample", "time": 1796442764.1704879, "token": "c3-64-0-27-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EF9F05F11F19CFE7FFE6A007141", "mock_start": 1796442764.0763946, "mock_return": 1796442764.076632, "write_visible": 1796442764.084366, "ann_visible": 1796442764.0849533}
+{"event": "C3_sample", "time": 1796442764.1704924, "token": "c3-64-0-28-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941EFEF05F11F19CFF7FFE6A007141", "mock_start": 1796442764.0781908, "mock_return": 1796442764.0782757, "write_visible": 1796442764.0843716, "ann_visible": 1796442764.0849574}
+{"event": "C3_sample", "time": 1796442764.1704972, "token": "c3-64-0-29-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F03F05F11F19D007FFE6A007141", "mock_start": 1796442764.0804243, "mock_return": 1796442764.0804539, "write_visible": 1796442764.0843751, "ann_visible": 1796442764.0849607}
+{"event": "C3_sample", "time": 1796442764.1705022, "token": "c3-64-0-30-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F09F05F11F19D017FFE6A007141", "mock_start": 1796442764.0820172, "mock_return": 1796442764.0821335, "write_visible": 1796442764.084378, "ann_visible": 1796442764.0849643}
+{"event": "C3_sample", "time": 1796442764.170507, "token": "c3-64-0-31-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F0EF05F11F19D027FFE6A007141", "mock_start": 1796442764.0845609, "mock_return": 1796442764.0845926, "write_visible": 1796442764.091788, "ann_visible": 1796442764.0933654}
+{"event": "C3_sample", "time": 1796442764.1705117, "token": "c3-64-0-32-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F14F05F11F19D037FFE6A007141", "mock_start": 1796442764.085993, "mock_return": 1796442764.0861804, "write_visible": 1796442764.0919764, "ann_visible": 1796442764.0933735}
+{"event": "C3_sample", "time": 1796442764.1705167, "token": "c3-64-0-33-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F19F05F11F19D047FFE6A007141", "mock_start": 1796442764.0884902, "mock_return": 1796442764.0885534, "write_visible": 1796442764.0919843, "ann_visible": 1796442764.0933774}
+{"event": "C3_sample", "time": 1796442764.1705215, "token": "c3-64-0-34-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F1FF05F11F19D057FFE6A007141", "mock_start": 1796442764.0901666, "mock_return": 1796442764.0902052, "write_visible": 1796442764.099214, "ann_visible": 1796442764.100144}
+{"event": "C3_sample", "time": 1796442764.1705272, "token": "c3-64-0-35-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F24F05F11F19D067FFE6A007141", "mock_start": 1796442764.0945997, "mock_return": 1796442764.0948794, "write_visible": 1796442764.0992472, "ann_visible": 1796442764.100151}
+{"event": "C3_sample", "time": 1796442764.170532, "token": "c3-64-0-36-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F29F05F11F19D077FFE6A007141", "mock_start": 1796442764.0963156, "mock_return": 1796442764.0963526, "write_visible": 1796442764.0992517, "ann_visible": 1796442764.1001549}
+{"event": "C3_sample", "time": 1796442764.170537, "token": "c3-64-0-37-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F2EF05F11F19D087FFE6A007141", "mock_start": 1796442764.0993705, "mock_return": 1796442764.0994253, "write_visible": 1796442764.1074748, "ann_visible": 1796442764.1087685}
+{"event": "C3_sample", "time": 1796442764.1705418, "token": "c3-64-0-38-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F33F05F11F19D097FFE6A007141", "mock_start": 1796442764.1011963, "mock_return": 1796442764.101233, "write_visible": 1796442764.1076536, "ann_visible": 1796442764.1087852}
+{"event": "C3_sample", "time": 1796442764.1705468, "token": "c3-64-0-39-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F38F05F11F19D0A7FFE6A007141", "mock_start": 1796442764.1039732, "mock_return": 1796442764.1040072, "write_visible": 1796442764.107661, "ann_visible": 1796442764.1087894}
+{"event": "C3_sample", "time": 1796442764.1705515, "token": "c3-64-0-40-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F3DF05F11F19D0B7FFE6A007141", "mock_start": 1796442764.105914, "mock_return": 1796442764.1059518, "write_visible": 1796442764.1164424, "ann_visible": 1796442764.118022}
+{"event": "C3_sample", "time": 1796442764.1705568, "token": "c3-64-0-41-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F42F05F11F19D0C7FFE6A007141", "mock_start": 1796442764.1091874, "mock_return": 1796442764.1093843, "write_visible": 1796442764.116723, "ann_visible": 1796442764.1180923}
+{"event": "C3_sample", "time": 1796442764.1705616, "token": "c3-64-0-42-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F47F05F11F19D0D7FFE6A007141", "mock_start": 1796442764.110943, "mock_return": 1796442764.111102, "write_visible": 1796442764.11673, "ann_visible": 1796442764.1180968}
+{"event": "C3_sample", "time": 1796442764.170566, "token": "c3-64-0-43-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F4CF05F11F19D0E7FFE6A007141", "mock_start": 1796442764.1133192, "mock_return": 1796442764.11335, "write_visible": 1796442764.1167347, "ann_visible": 1796442764.118101}
+{"event": "C3_sample", "time": 1796442764.170571, "token": "c3-64-0-44-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F51F05F11F19D0F7FFE6A007141", "mock_start": 1796442764.1152554, "mock_return": 1796442764.1153255, "write_visible": 1796442764.125146, "ann_visible": 1796442764.1273}
+{"event": "C3_sample", "time": 1796442764.170576, "token": "c3-64-0-45-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F56F05F11F19D107FFE6A007141", "mock_start": 1796442764.1178699, "mock_return": 1796442764.1181533, "write_visible": 1796442764.1251767, "ann_visible": 1796442764.1273258}
+{"event": "C3_sample", "time": 1796442764.1705816, "token": "c3-64-0-46-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F5BF05F11F19D117FFE6A007141", "mock_start": 1796442764.1197753, "mock_return": 1796442764.1198137, "write_visible": 1796442764.125181, "ann_visible": 1796442764.1273303}
+{"event": "C3_sample", "time": 1796442764.1705863, "token": "c3-64-0-47-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F60F05F11F19D127FFE6A007141", "mock_start": 1796442764.1221743, "mock_return": 1796442764.1222124, "write_visible": 1796442764.1251845, "ann_visible": 1796442764.127334}
+{"event": "C3_sample", "time": 1796442764.1705918, "token": "c3-64-0-48-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F66F05F11F19D137FFE6A007141", "mock_start": 1796442764.1235976, "mock_return": 1796442764.1238317, "write_visible": 1796442764.1355016, "ann_visible": 1796442764.1369777}
+{"event": "C3_sample", "time": 1796442764.170597, "token": "c3-64-0-49-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F6BF05F11F19D147FFE6A007141", "mock_start": 1796442764.1270976, "mock_return": 1796442764.1271718, "write_visible": 1796442764.1356072, "ann_visible": 1796442764.1369877}
+{"event": "C3_sample", "time": 1796442764.1706028, "token": "c3-64-0-50-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F70F05F11F19D157FFE6A007141", "mock_start": 1796442764.1288798, "mock_return": 1796442764.1289089, "write_visible": 1796442764.1356142, "ann_visible": 1796442764.136992}
+{"event": "C3_sample", "time": 1796442764.1706078, "token": "c3-64-0-51-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F75F05F11F19D167FFE6A007141", "mock_start": 1796442764.1319687, "mock_return": 1796442764.1319993, "write_visible": 1796442764.135618, "ann_visible": 1796442764.1369956}
+{"event": "C3_sample", "time": 1796442764.1706128, "token": "c3-64-0-52-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F7AF05F11F19D177FFE6A007141", "mock_start": 1796442764.1338937, "mock_return": 1796442764.1341708, "write_visible": 1796442764.1447592, "ann_visible": 1796442764.1462493}
+{"event": "C3_sample", "time": 1796442764.1706176, "token": "c3-64-0-53-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F7FF05F11F19D187FFE6A007141", "mock_start": 1796442764.136593, "mock_return": 1796442764.1366189, "write_visible": 1796442764.1447685, "ann_visible": 1796442764.1463718}
+{"event": "C3_sample", "time": 1796442764.1706223, "token": "c3-64-0-54-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F85F05F11F19D197FFE6A007141", "mock_start": 1796442764.138383, "mock_return": 1796442764.1384807, "write_visible": 1796442764.1447728, "ann_visible": 1796442764.1463797}
+{"event": "C3_sample", "time": 1796442764.1706274, "token": "c3-64-0-55-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F8AF05F11F19D1A7FFE6A007141", "mock_start": 1796442764.140697, "mock_return": 1796442764.1407623, "write_visible": 1796442764.144776, "ann_visible": 1796442764.1463835}
+{"event": "C3_sample", "time": 1796442764.170632, "token": "c3-64-0-56-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F8FF05F11F19D1B7FFE6A007141", "mock_start": 1796442764.1436017, "mock_return": 1796442764.14364, "write_visible": 1796442764.1522944, "ann_visible": 1796442764.1547327}
+{"event": "C3_sample", "time": 1796442764.170637, "token": "c3-64-0-57-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F94F05F11F19D1C7FFE6A007141", "mock_start": 1796442764.1459694, "mock_return": 1796442764.145997, "write_visible": 1796442764.152304, "ann_visible": 1796442764.154743}
+{"event": "C3_sample", "time": 1796442764.1706424, "token": "c3-64-0-58-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F99F05F11F19D1D7FFE6A007141", "mock_start": 1796442764.1478124, "mock_return": 1796442764.147985, "write_visible": 1796442764.1523082, "ann_visible": 1796442764.1547477}
+{"event": "C3_sample", "time": 1796442764.1706474, "token": "c3-64-0-59-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941F9EF05F11F19D1E7FFE6A007141", "mock_start": 1796442764.1513565, "mock_return": 1796442764.1514478, "write_visible": 1796442764.1618454, "ann_visible": 1796442764.1632998}
+{"event": "C3_sample", "time": 1796442764.1706522, "token": "c3-64-0-60-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941FA3F05F11F19D1F7FFE6A007141", "mock_start": 1796442764.1530223, "mock_return": 1796442764.1533296, "write_visible": 1796442764.1621947, "ann_visible": 1796442764.1633067}
+{"event": "C3_sample", "time": 1796442764.170657, "token": "c3-64-0-61-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941FA8F05F11F19D207FFE6A007141", "mock_start": 1796442764.1560137, "mock_return": 1796442764.1562693, "write_visible": 1796442764.1622016, "ann_visible": 1796442764.1633105}
+{"event": "C3_sample", "time": 1796442764.170662, "token": "c3-64-0-62-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941FADF05F11F19D217FFE6A007141", "mock_start": 1796442764.1579993, "mock_return": 1796442764.15813, "write_visible": 1796442764.1622071, "ann_visible": 1796442764.163314}
+{"event": "C3_sample", "time": 1796442764.1706665, "token": "c3-64-0-63-new", "size": 64, "run": 0, "commit_start": 1796442764.0007083, "commit_ack": 1796442764.0022638, "request_id": "53941FB2F05F11F19D227FFE6A007141", "mock_start": 1796442764.160469, "mock_return": 1796442764.160545, "write_visible": 1796442764.1697724, "ann_visible": 1796442764.1703224}
+{"event": "commit_start", "time": 1796442764.1796396, "size": 64, "run": 1}
+{"event": "commit_ack", "time": 1796442764.1818492, "size": 64, "run": 1}
+{"event": "mock_start", "time": 1796442764.185715, "token": "c3-64-1-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1857603, "token": "c3-64-1-0-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.188286, "token": "c3-64-1-1-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1883862, "token": "c3-64-1-1-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1934373, "token": "c3-64-1-2-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1934922, "token": "c3-64-1-2-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.193789, "token": "c3-64-1-0-new"}
+{"event": "point_visible", "time": 1796442764.1937973, "token": "c3-64-1-1-new"}
+{"event": "ann_visible", "time": 1796442764.1946936, "token": "c3-64-1-0-new"}
+{"event": "ann_visible", "time": 1796442764.194704, "token": "c3-64-1-1-new"}
+{"event": "mock_start", "time": 1796442764.1953058, "token": "c3-64-1-3-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1956072, "token": "c3-64-1-3-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.1991696, "token": "c3-64-1-4-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.1992044, "token": "c3-64-1-4-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2006228, "token": "c3-64-1-5-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2008307, "token": "c3-64-1-5-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2025182, "token": "c3-64-1-2-new"}
+{"event": "point_visible", "time": 1796442764.2025292, "token": "c3-64-1-3-new"}
+{"event": "point_visible", "time": 1796442764.202534, "token": "c3-64-1-4-new"}
+{"event": "ann_visible", "time": 1796442764.2045417, "token": "c3-64-1-2-new"}
+{"event": "ann_visible", "time": 1796442764.2045588, "token": "c3-64-1-3-new"}
+{"event": "ann_visible", "time": 1796442764.2045634, "token": "c3-64-1-4-new"}
+{"event": "mock_start", "time": 1796442764.2047951, "token": "c3-64-1-6-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2048643, "token": "c3-64-1-6-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2067852, "token": "c3-64-1-7-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2068362, "token": "c3-64-1-7-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2099733, "token": "c3-64-1-8-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.210296, "token": "c3-64-1-8-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2114599, "token": "c3-64-1-5-new"}
+{"event": "point_visible", "time": 1796442764.21147, "token": "c3-64-1-6-new"}
+{"event": "point_visible", "time": 1796442764.2114744, "token": "c3-64-1-7-new"}
+{"event": "mock_start", "time": 1796442764.212925, "token": "c3-64-1-9-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.212965, "token": "c3-64-1-9-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.2139854, "token": "c3-64-1-5-new"}
+{"event": "ann_visible", "time": 1796442764.2140012, "token": "c3-64-1-6-new"}
+{"event": "ann_visible", "time": 1796442764.2140055, "token": "c3-64-1-7-new"}
+{"event": "mock_start", "time": 1796442764.2155614, "token": "c3-64-1-10-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2156224, "token": "c3-64-1-10-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2169795, "token": "c3-64-1-11-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.218257, "token": "c3-64-1-11-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2210264, "token": "c3-64-1-12-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2211695, "token": "c3-64-1-12-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.222346, "token": "c3-64-1-8-new"}
+{"event": "point_visible", "time": 1796442764.2227836, "token": "c3-64-1-9-new"}
+{"event": "point_visible", "time": 1796442764.2227907, "token": "c3-64-1-10-new"}
+{"event": "point_visible", "time": 1796442764.222795, "token": "c3-64-1-11-new"}
+{"event": "ann_visible", "time": 1796442764.2238297, "token": "c3-64-1-8-new"}
+{"event": "ann_visible", "time": 1796442764.22385, "token": "c3-64-1-9-new"}
+{"event": "ann_visible", "time": 1796442764.2238553, "token": "c3-64-1-10-new"}
+{"event": "ann_visible", "time": 1796442764.2238598, "token": "c3-64-1-11-new"}
+{"event": "mock_start", "time": 1796442764.224148, "token": "c3-64-1-13-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2241907, "token": "c3-64-1-13-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2263691, "token": "c3-64-1-14-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2264147, "token": "c3-64-1-14-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2288382, "token": "c3-64-1-15-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2288752, "token": "c3-64-1-15-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2326078, "token": "c3-64-1-16-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2326446, "token": "c3-64-1-16-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2328415, "token": "c3-64-1-12-new"}
+{"event": "point_visible", "time": 1796442764.23285, "token": "c3-64-1-13-new"}
+{"event": "point_visible", "time": 1796442764.2328548, "token": "c3-64-1-14-new"}
+{"event": "point_visible", "time": 1796442764.2328587, "token": "c3-64-1-15-new"}
+{"event": "mock_start", "time": 1796442764.2352295, "token": "c3-64-1-17-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2352633, "token": "c3-64-1-17-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.2368166, "token": "c3-64-1-12-new"}
+{"event": "ann_visible", "time": 1796442764.236826, "token": "c3-64-1-13-new"}
+{"event": "ann_visible", "time": 1796442764.2368305, "token": "c3-64-1-14-new"}
+{"event": "ann_visible", "time": 1796442764.2368343, "token": "c3-64-1-15-new"}
+{"event": "mock_start", "time": 1796442764.238184, "token": "c3-64-1-18-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2382984, "token": "c3-64-1-18-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.239896, "token": "c3-64-1-19-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2399347, "token": "c3-64-1-19-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2431598, "token": "c3-64-1-16-new"}
+{"event": "point_visible", "time": 1796442764.24318, "token": "c3-64-1-17-new"}
+{"event": "point_visible", "time": 1796442764.243185, "token": "c3-64-1-18-new"}
+{"event": "point_visible", "time": 1796442764.2431893, "token": "c3-64-1-19-new"}
+{"event": "mock_start", "time": 1796442764.2435417, "token": "c3-64-1-20-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2435765, "token": "c3-64-1-20-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.2438219, "token": "c3-64-1-16-new"}
+{"event": "ann_visible", "time": 1796442764.24383, "token": "c3-64-1-17-new"}
+{"event": "ann_visible", "time": 1796442764.243834, "token": "c3-64-1-18-new"}
+{"event": "ann_visible", "time": 1796442764.2438378, "token": "c3-64-1-19-new"}
+{"event": "mock_start", "time": 1796442764.2454271, "token": "c3-64-1-21-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2455394, "token": "c3-64-1-21-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.24851, "token": "c3-64-1-22-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2485528, "token": "c3-64-1-22-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.250492, "token": "c3-64-1-23-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2505822, "token": "c3-64-1-23-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2522528, "token": "c3-64-1-20-new"}
+{"event": "point_visible", "time": 1796442764.252364, "token": "c3-64-1-21-new"}
+{"event": "point_visible", "time": 1796442764.2523723, "token": "c3-64-1-22-new"}
+{"event": "mock_start", "time": 1796442764.2538366, "token": "c3-64-1-24-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2538927, "token": "c3-64-1-24-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.25425, "token": "c3-64-1-20-new"}
+{"event": "ann_visible", "time": 1796442764.2542593, "token": "c3-64-1-21-new"}
+{"event": "ann_visible", "time": 1796442764.2542644, "token": "c3-64-1-22-new"}
+{"event": "mock_start", "time": 1796442764.2558448, "token": "c3-64-1-25-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2559137, "token": "c3-64-1-25-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.258558, "token": "c3-64-1-26-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2586899, "token": "c3-64-1-26-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.261767, "token": "c3-64-1-23-new"}
+{"event": "point_visible", "time": 1796442764.2617855, "token": "c3-64-1-24-new"}
+{"event": "point_visible", "time": 1796442764.2617908, "token": "c3-64-1-25-new"}
+{"event": "point_visible", "time": 1796442764.2617946, "token": "c3-64-1-26-new"}
+{"event": "mock_start", "time": 1796442764.261925, "token": "c3-64-1-27-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.261987, "token": "c3-64-1-27-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.2628407, "token": "c3-64-1-23-new"}
+{"event": "ann_visible", "time": 1796442764.2628496, "token": "c3-64-1-24-new"}
+{"event": "ann_visible", "time": 1796442764.2628539, "token": "c3-64-1-25-new"}
+{"event": "ann_visible", "time": 1796442764.2628577, "token": "c3-64-1-26-new"}
+{"event": "mock_start", "time": 1796442764.2634723, "token": "c3-64-1-28-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2638643, "token": "c3-64-1-28-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2665303, "token": "c3-64-1-29-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.266572, "token": "c3-64-1-29-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2682567, "token": "c3-64-1-30-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.268293, "token": "c3-64-1-30-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2695644, "token": "c3-64-1-27-new"}
+{"event": "point_visible", "time": 1796442764.2698064, "token": "c3-64-1-28-new"}
+{"event": "point_visible", "time": 1796442764.269812, "token": "c3-64-1-29-new"}
+{"event": "mock_start", "time": 1796442764.2710774, "token": "c3-64-1-31-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2711024, "token": "c3-64-1-31-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.271266, "token": "c3-64-1-27-new"}
+{"event": "ann_visible", "time": 1796442764.2712724, "token": "c3-64-1-28-new"}
+{"event": "ann_visible", "time": 1796442764.2712762, "token": "c3-64-1-29-new"}
+{"event": "mock_start", "time": 1796442764.2732856, "token": "c3-64-1-32-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.273327, "token": "c3-64-1-32-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2757964, "token": "c3-64-1-33-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2758317, "token": "c3-64-1-33-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2788079, "token": "c3-64-1-34-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2788792, "token": "c3-64-1-34-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2805932, "token": "c3-64-1-30-new"}
+{"event": "point_visible", "time": 1796442764.2806983, "token": "c3-64-1-31-new"}
+{"event": "point_visible", "time": 1796442764.2807055, "token": "c3-64-1-32-new"}
+{"event": "point_visible", "time": 1796442764.28071, "token": "c3-64-1-33-new"}
+{"event": "ann_visible", "time": 1796442764.2824712, "token": "c3-64-1-30-new"}
+{"event": "ann_visible", "time": 1796442764.2825208, "token": "c3-64-1-31-new"}
+{"event": "ann_visible", "time": 1796442764.2825282, "token": "c3-64-1-32-new"}
+{"event": "ann_visible", "time": 1796442764.2825325, "token": "c3-64-1-33-new"}
+{"event": "mock_start", "time": 1796442764.2826717, "token": "c3-64-1-35-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.282711, "token": "c3-64-1-35-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2844603, "token": "c3-64-1-36-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2845047, "token": "c3-64-1-36-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2878754, "token": "c3-64-1-37-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2883272, "token": "c3-64-1-37-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.2886937, "token": "c3-64-1-34-new"}
+{"event": "point_visible", "time": 1796442764.2887013, "token": "c3-64-1-35-new"}
+{"event": "point_visible", "time": 1796442764.2887056, "token": "c3-64-1-36-new"}
+{"event": "mock_start", "time": 1796442764.2899551, "token": "c3-64-1-38-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2904835, "token": "c3-64-1-38-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.2924185, "token": "c3-64-1-34-new"}
+{"event": "ann_visible", "time": 1796442764.2924287, "token": "c3-64-1-35-new"}
+{"event": "ann_visible", "time": 1796442764.2924337, "token": "c3-64-1-36-new"}
+{"event": "mock_start", "time": 1796442764.2943819, "token": "c3-64-1-39-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2946332, "token": "c3-64-1-39-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.2968352, "token": "c3-64-1-40-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.2968771, "token": "c3-64-1-40-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.299931, "token": "c3-64-1-37-new"}
+{"event": "point_visible", "time": 1796442764.2999413, "token": "c3-64-1-38-new"}
+{"event": "point_visible", "time": 1796442764.2999506, "token": "c3-64-1-39-new"}
+{"event": "point_visible", "time": 1796442764.2999568, "token": "c3-64-1-40-new"}
+{"event": "mock_start", "time": 1796442764.3003578, "token": "c3-64-1-41-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.300632, "token": "c3-64-1-41-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.3012931, "token": "c3-64-1-37-new"}
+{"event": "ann_visible", "time": 1796442764.3013012, "token": "c3-64-1-38-new"}
+{"event": "ann_visible", "time": 1796442764.3013053, "token": "c3-64-1-39-new"}
+{"event": "ann_visible", "time": 1796442764.3013093, "token": "c3-64-1-40-new"}
+{"event": "mock_start", "time": 1796442764.3023627, "token": "c3-64-1-42-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3024082, "token": "c3-64-1-42-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3054252, "token": "c3-64-1-43-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.305489, "token": "c3-64-1-43-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.3085, "token": "c3-64-1-41-new"}
+{"event": "point_visible", "time": 1796442764.3085635, "token": "c3-64-1-42-new"}
+{"event": "point_visible", "time": 1796442764.3085725, "token": "c3-64-1-43-new"}
+{"event": "mock_start", "time": 1796442764.308743, "token": "c3-64-1-44-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.308803, "token": "c3-64-1-44-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.309612, "token": "c3-64-1-41-new"}
+{"event": "ann_visible", "time": 1796442764.3096228, "token": "c3-64-1-42-new"}
+{"event": "ann_visible", "time": 1796442764.309629, "token": "c3-64-1-43-new"}
+{"event": "mock_start", "time": 1796442764.3104846, "token": "c3-64-1-45-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3107133, "token": "c3-64-1-45-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3138812, "token": "c3-64-1-46-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3139307, "token": "c3-64-1-46-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.317298, "token": "c3-64-1-47-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3173287, "token": "c3-64-1-47-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.318925, "token": "c3-64-1-44-new"}
+{"event": "point_visible", "time": 1796442764.319331, "token": "c3-64-1-45-new"}
+{"event": "point_visible", "time": 1796442764.3193395, "token": "c3-64-1-46-new"}
+{"event": "ann_visible", "time": 1796442764.3213801, "token": "c3-64-1-44-new"}
+{"event": "ann_visible", "time": 1796442764.3216817, "token": "c3-64-1-45-new"}
+{"event": "ann_visible", "time": 1796442764.321689, "token": "c3-64-1-46-new"}
+{"event": "mock_start", "time": 1796442764.3217554, "token": "c3-64-1-48-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3217945, "token": "c3-64-1-48-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3238032, "token": "c3-64-1-49-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.324386, "token": "c3-64-1-49-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3284836, "token": "c3-64-1-50-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.3286965, "token": "c3-64-1-47-new"}
+{"event": "point_visible", "time": 1796442764.3287137, "token": "c3-64-1-48-new"}
+{"event": "point_visible", "time": 1796442764.3287337, "token": "c3-64-1-49-new"}
+{"event": "mock_return", "time": 1796442764.3291888, "token": "c3-64-1-50-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.3296394, "token": "c3-64-1-47-new"}
+{"event": "ann_visible", "time": 1796442764.3296485, "token": "c3-64-1-48-new"}
+{"event": "ann_visible", "time": 1796442764.329653, "token": "c3-64-1-49-new"}
+{"event": "mock_start", "time": 1796442764.3309116, "token": "c3-64-1-51-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3309479, "token": "c3-64-1-51-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3346734, "token": "c3-64-1-52-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3347282, "token": "c3-64-1-52-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3365245, "token": "c3-64-1-53-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3365643, "token": "c3-64-1-53-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.3394206, "token": "c3-64-1-50-new"}
+{"event": "point_visible", "time": 1796442764.3394306, "token": "c3-64-1-51-new"}
+{"event": "point_visible", "time": 1796442764.3394356, "token": "c3-64-1-52-new"}
+{"event": "mock_start", "time": 1796442764.3412778, "token": "c3-64-1-54-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3413808, "token": "c3-64-1-54-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.3419075, "token": "c3-64-1-50-new"}
+{"event": "ann_visible", "time": 1796442764.3419154, "token": "c3-64-1-51-new"}
+{"event": "ann_visible", "time": 1796442764.3419201, "token": "c3-64-1-52-new"}
+{"event": "mock_start", "time": 1796442764.3435218, "token": "c3-64-1-55-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.343569, "token": "c3-64-1-55-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.3477309, "token": "c3-64-1-53-new"}
+{"event": "point_visible", "time": 1796442764.3477528, "token": "c3-64-1-54-new"}
+{"event": "point_visible", "time": 1796442764.347758, "token": "c3-64-1-55-new"}
+{"event": "mock_start", "time": 1796442764.3480191, "token": "c3-64-1-56-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3481925, "token": "c3-64-1-56-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.3489347, "token": "c3-64-1-53-new"}
+{"event": "ann_visible", "time": 1796442764.348942, "token": "c3-64-1-54-new"}
+{"event": "ann_visible", "time": 1796442764.3489466, "token": "c3-64-1-55-new"}
+{"event": "mock_start", "time": 1796442764.3502536, "token": "c3-64-1-57-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.350289, "token": "c3-64-1-57-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.353282, "token": "c3-64-1-58-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3533323, "token": "c3-64-1-58-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3555558, "token": "c3-64-1-59-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3555925, "token": "c3-64-1-59-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.35744, "token": "c3-64-1-56-new"}
+{"event": "point_visible", "time": 1796442764.3576176, "token": "c3-64-1-57-new"}
+{"event": "point_visible", "time": 1796442764.3576276, "token": "c3-64-1-58-new"}
+{"event": "mock_start", "time": 1796442764.3592083, "token": "c3-64-1-60-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3594162, "token": "c3-64-1-60-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.3596401, "token": "c3-64-1-56-new"}
+{"event": "ann_visible", "time": 1796442764.3596509, "token": "c3-64-1-57-new"}
+{"event": "ann_visible", "time": 1796442764.3596554, "token": "c3-64-1-58-new"}
+{"event": "mock_start", "time": 1796442764.3616507, "token": "c3-64-1-61-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3617244, "token": "c3-64-1-61-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.3653371, "token": "c3-64-1-62-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3654974, "token": "c3-64-1-62-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.365774, "token": "c3-64-1-59-new"}
+{"event": "point_visible", "time": 1796442764.3657827, "token": "c3-64-1-60-new"}
+{"event": "point_visible", "time": 1796442764.3657877, "token": "c3-64-1-61-new"}
+{"event": "mock_start", "time": 1796442764.3681977, "token": "c3-64-1-63-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3682303, "token": "c3-64-1-63-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.3705368, "token": "c3-64-1-59-new"}
+{"event": "ann_visible", "time": 1796442764.370548, "token": "c3-64-1-60-new"}
+{"event": "ann_visible", "time": 1796442764.370553, "token": "c3-64-1-61-new"}
+{"event": "point_visible", "time": 1796442764.3759947, "token": "c3-64-1-62-new"}
+{"event": "point_visible", "time": 1796442764.3760064, "token": "c3-64-1-63-new"}
+{"event": "ann_visible", "time": 1796442764.3766713, "token": "c3-64-1-62-new"}
+{"event": "ann_visible", "time": 1796442764.376679, "token": "c3-64-1-63-new"}
+{"event": "C3_sample", "time": 1796442764.376686, "token": "c3-64-1-0-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9F4FF05F11F19DB17FFE6A007141", "mock_start": 1796442764.185715, "mock_return": 1796442764.1857603, "write_visible": 1796442764.193789, "ann_visible": 1796442764.1946936}
+{"event": "C3_sample", "time": 1796442764.3766956, "token": "c3-64-1-1-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FBFF05F11F19DB27FFE6A007141", "mock_start": 1796442764.188286, "mock_return": 1796442764.1883862, "write_visible": 1796442764.1937973, "ann_visible": 1796442764.194704}
+{"event": "C3_sample", "time": 1796442764.3767028, "token": "c3-64-1-2-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FCCF05F11F19DB37FFE6A007141", "mock_start": 1796442764.1934373, "mock_return": 1796442764.1934922, "write_visible": 1796442764.2025182, "ann_visible": 1796442764.2045417}
+{"event": "C3_sample", "time": 1796442764.3767097, "token": "c3-64-1-3-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FD4F05F11F19DB47FFE6A007141", "mock_start": 1796442764.1953058, "mock_return": 1796442764.1956072, "write_visible": 1796442764.2025292, "ann_visible": 1796442764.2045588}
+{"event": "C3_sample", "time": 1796442764.3767164, "token": "c3-64-1-4-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FDBF05F11F19DB57FFE6A007141", "mock_start": 1796442764.1991696, "mock_return": 1796442764.1992044, "write_visible": 1796442764.202534, "ann_visible": 1796442764.2045634}
+{"event": "C3_sample", "time": 1796442764.3767226, "token": "c3-64-1-5-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FE1F05F11F19DB67FFE6A007141", "mock_start": 1796442764.2006228, "mock_return": 1796442764.2008307, "write_visible": 1796442764.2114599, "ann_visible": 1796442764.2139854}
+{"event": "C3_sample", "time": 1796442764.376729, "token": "c3-64-1-6-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FE7F05F11F19DB77FFE6A007141", "mock_start": 1796442764.2047951, "mock_return": 1796442764.2048643, "write_visible": 1796442764.21147, "ann_visible": 1796442764.2140012}
+{"event": "C3_sample", "time": 1796442764.3767357, "token": "c3-64-1-7-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FEDF05F11F19DB87FFE6A007141", "mock_start": 1796442764.2067852, "mock_return": 1796442764.2068362, "write_visible": 1796442764.2114744, "ann_visible": 1796442764.2140055}
+{"event": "C3_sample", "time": 1796442764.3767424, "token": "c3-64-1-8-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FF3F05F11F19DB97FFE6A007141", "mock_start": 1796442764.2099733, "mock_return": 1796442764.210296, "write_visible": 1796442764.222346, "ann_visible": 1796442764.2238297}
+{"event": "C3_sample", "time": 1796442764.3767486, "token": "c3-64-1-9-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AF9FF9F05F11F19DBA7FFE6A007141", "mock_start": 1796442764.212925, "mock_return": 1796442764.212965, "write_visible": 1796442764.2227836, "ann_visible": 1796442764.22385}
+{"event": "C3_sample", "time": 1796442764.376755, "token": "c3-64-1-10-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA000F05F11F19DBB7FFE6A007141", "mock_start": 1796442764.2155614, "mock_return": 1796442764.2156224, "write_visible": 1796442764.2227907, "ann_visible": 1796442764.2238553}
+{"event": "C3_sample", "time": 1796442764.3767626, "token": "c3-64-1-11-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA006F05F11F19DBC7FFE6A007141", "mock_start": 1796442764.2169795, "mock_return": 1796442764.218257, "write_visible": 1796442764.222795, "ann_visible": 1796442764.2238598}
+{"event": "C3_sample", "time": 1796442764.3767693, "token": "c3-64-1-12-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA00DF05F11F19DBD7FFE6A007141", "mock_start": 1796442764.2210264, "mock_return": 1796442764.2211695, "write_visible": 1796442764.2328415, "ann_visible": 1796442764.2368166}
+{"event": "C3_sample", "time": 1796442764.3767755, "token": "c3-64-1-13-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA012F05F11F19DBE7FFE6A007141", "mock_start": 1796442764.224148, "mock_return": 1796442764.2241907, "write_visible": 1796442764.23285, "ann_visible": 1796442764.236826}
+{"event": "C3_sample", "time": 1796442764.3767815, "token": "c3-64-1-14-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA019F05F11F19DBF7FFE6A007141", "mock_start": 1796442764.2263691, "mock_return": 1796442764.2264147, "write_visible": 1796442764.2328548, "ann_visible": 1796442764.2368305}
+{"event": "C3_sample", "time": 1796442764.3767881, "token": "c3-64-1-15-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA01EF05F11F19DC07FFE6A007141", "mock_start": 1796442764.2288382, "mock_return": 1796442764.2288752, "write_visible": 1796442764.2328587, "ann_visible": 1796442764.2368343}
+{"event": "C3_sample", "time": 1796442764.376794, "token": "c3-64-1-16-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA024F05F11F19DC17FFE6A007141", "mock_start": 1796442764.2326078, "mock_return": 1796442764.2326446, "write_visible": 1796442764.2431598, "ann_visible": 1796442764.2438219}
+{"event": "C3_sample", "time": 1796442764.3768, "token": "c3-64-1-17-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA02BF05F11F19DC27FFE6A007141", "mock_start": 1796442764.2352295, "mock_return": 1796442764.2352633, "write_visible": 1796442764.24318, "ann_visible": 1796442764.24383}
+{"event": "C3_sample", "time": 1796442764.3768067, "token": "c3-64-1-18-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA030F05F11F19DC37FFE6A007141", "mock_start": 1796442764.238184, "mock_return": 1796442764.2382984, "write_visible": 1796442764.243185, "ann_visible": 1796442764.243834}
+{"event": "C3_sample", "time": 1796442764.3768132, "token": "c3-64-1-19-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA037F05F11F19DC47FFE6A007141", "mock_start": 1796442764.239896, "mock_return": 1796442764.2399347, "write_visible": 1796442764.2431893, "ann_visible": 1796442764.2438378}
+{"event": "C3_sample", "time": 1796442764.3768191, "token": "c3-64-1-20-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA03EF05F11F19DC57FFE6A007141", "mock_start": 1796442764.2435417, "mock_return": 1796442764.2435765, "write_visible": 1796442764.2522528, "ann_visible": 1796442764.25425}
+{"event": "C3_sample", "time": 1796442764.376825, "token": "c3-64-1-21-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA044F05F11F19DC67FFE6A007141", "mock_start": 1796442764.2454271, "mock_return": 1796442764.2455394, "write_visible": 1796442764.252364, "ann_visible": 1796442764.2542593}
+{"event": "C3_sample", "time": 1796442764.3768313, "token": "c3-64-1-22-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA04AF05F11F19DC77FFE6A007141", "mock_start": 1796442764.24851, "mock_return": 1796442764.2485528, "write_visible": 1796442764.2523723, "ann_visible": 1796442764.2542644}
+{"event": "C3_sample", "time": 1796442764.3768384, "token": "c3-64-1-23-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA050F05F11F19DC87FFE6A007141", "mock_start": 1796442764.250492, "mock_return": 1796442764.2505822, "write_visible": 1796442764.261767, "ann_visible": 1796442764.2628407}
+{"event": "C3_sample", "time": 1796442764.3768446, "token": "c3-64-1-24-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA057F05F11F19DC97FFE6A007141", "mock_start": 1796442764.2538366, "mock_return": 1796442764.2538927, "write_visible": 1796442764.2617855, "ann_visible": 1796442764.2628496}
+{"event": "C3_sample", "time": 1796442764.3768506, "token": "c3-64-1-25-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA05CF05F11F19DCA7FFE6A007141", "mock_start": 1796442764.2558448, "mock_return": 1796442764.2559137, "write_visible": 1796442764.2617908, "ann_visible": 1796442764.2628539}
+{"event": "C3_sample", "time": 1796442764.3768568, "token": "c3-64-1-26-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA062F05F11F19DCB7FFE6A007141", "mock_start": 1796442764.258558, "mock_return": 1796442764.2586899, "write_visible": 1796442764.2617946, "ann_visible": 1796442764.2628577}
+{"event": "C3_sample", "time": 1796442764.376863, "token": "c3-64-1-27-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA068F05F11F19DCC7FFE6A007141", "mock_start": 1796442764.261925, "mock_return": 1796442764.261987, "write_visible": 1796442764.2695644, "ann_visible": 1796442764.271266}
+{"event": "C3_sample", "time": 1796442764.3768692, "token": "c3-64-1-28-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA06EF05F11F19DCD7FFE6A007141", "mock_start": 1796442764.2634723, "mock_return": 1796442764.2638643, "write_visible": 1796442764.2698064, "ann_visible": 1796442764.2712724}
+{"event": "C3_sample", "time": 1796442764.3768752, "token": "c3-64-1-29-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA074F05F11F19DCE7FFE6A007141", "mock_start": 1796442764.2665303, "mock_return": 1796442764.266572, "write_visible": 1796442764.269812, "ann_visible": 1796442764.2712762}
+{"event": "C3_sample", "time": 1796442764.3768814, "token": "c3-64-1-30-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA079F05F11F19DCF7FFE6A007141", "mock_start": 1796442764.2682567, "mock_return": 1796442764.268293, "write_visible": 1796442764.2805932, "ann_visible": 1796442764.2824712}
+{"event": "C3_sample", "time": 1796442764.3768878, "token": "c3-64-1-31-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA07FF05F11F19DD07FFE6A007141", "mock_start": 1796442764.2710774, "mock_return": 1796442764.2711024, "write_visible": 1796442764.2806983, "ann_visible": 1796442764.2825208}
+{"event": "C3_sample", "time": 1796442764.376894, "token": "c3-64-1-32-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA085F05F11F19DD17FFE6A007141", "mock_start": 1796442764.2732856, "mock_return": 1796442764.273327, "write_visible": 1796442764.2807055, "ann_visible": 1796442764.2825282}
+{"event": "C3_sample", "time": 1796442764.3769, "token": "c3-64-1-33-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA08BF05F11F19DD27FFE6A007141", "mock_start": 1796442764.2757964, "mock_return": 1796442764.2758317, "write_visible": 1796442764.28071, "ann_visible": 1796442764.2825325}
+{"event": "C3_sample", "time": 1796442764.3769066, "token": "c3-64-1-34-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA091F05F11F19DD37FFE6A007141", "mock_start": 1796442764.2788079, "mock_return": 1796442764.2788792, "write_visible": 1796442764.2886937, "ann_visible": 1796442764.2924185}
+{"event": "C3_sample", "time": 1796442764.3769128, "token": "c3-64-1-35-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA096F05F11F19DD47FFE6A007141", "mock_start": 1796442764.2826717, "mock_return": 1796442764.282711, "write_visible": 1796442764.2887013, "ann_visible": 1796442764.2924287}
+{"event": "C3_sample", "time": 1796442764.376919, "token": "c3-64-1-36-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA09CF05F11F19DD57FFE6A007141", "mock_start": 1796442764.2844603, "mock_return": 1796442764.2845047, "write_visible": 1796442764.2887056, "ann_visible": 1796442764.2924337}
+{"event": "C3_sample", "time": 1796442764.376925, "token": "c3-64-1-37-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0A2F05F11F19DD67FFE6A007141", "mock_start": 1796442764.2878754, "mock_return": 1796442764.2883272, "write_visible": 1796442764.299931, "ann_visible": 1796442764.3012931}
+{"event": "C3_sample", "time": 1796442764.3769312, "token": "c3-64-1-38-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0A8F05F11F19DD77FFE6A007141", "mock_start": 1796442764.2899551, "mock_return": 1796442764.2904835, "write_visible": 1796442764.2999413, "ann_visible": 1796442764.3013012}
+{"event": "C3_sample", "time": 1796442764.3769374, "token": "c3-64-1-39-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0AEF05F11F19DD87FFE6A007141", "mock_start": 1796442764.2943819, "mock_return": 1796442764.2946332, "write_visible": 1796442764.2999506, "ann_visible": 1796442764.3013053}
+{"event": "C3_sample", "time": 1796442764.3769436, "token": "c3-64-1-40-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0B4F05F11F19DD97FFE6A007141", "mock_start": 1796442764.2968352, "mock_return": 1796442764.2968771, "write_visible": 1796442764.2999568, "ann_visible": 1796442764.3013093}
+{"event": "C3_sample", "time": 1796442764.3769495, "token": "c3-64-1-41-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0B9F05F11F19DDA7FFE6A007141", "mock_start": 1796442764.3003578, "mock_return": 1796442764.300632, "write_visible": 1796442764.3085, "ann_visible": 1796442764.309612}
+{"event": "C3_sample", "time": 1796442764.3769555, "token": "c3-64-1-42-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0BFF05F11F19DDB7FFE6A007141", "mock_start": 1796442764.3023627, "mock_return": 1796442764.3024082, "write_visible": 1796442764.3085635, "ann_visible": 1796442764.3096228}
+{"event": "C3_sample", "time": 1796442764.3769612, "token": "c3-64-1-43-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0C5F05F11F19DDC7FFE6A007141", "mock_start": 1796442764.3054252, "mock_return": 1796442764.305489, "write_visible": 1796442764.3085725, "ann_visible": 1796442764.309629}
+{"event": "C3_sample", "time": 1796442764.3769674, "token": "c3-64-1-44-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0CBF05F11F19DDD7FFE6A007141", "mock_start": 1796442764.308743, "mock_return": 1796442764.308803, "write_visible": 1796442764.318925, "ann_visible": 1796442764.3213801}
+{"event": "C3_sample", "time": 1796442764.376978, "token": "c3-64-1-45-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0D1F05F11F19DDE7FFE6A007141", "mock_start": 1796442764.3104846, "mock_return": 1796442764.3107133, "write_visible": 1796442764.319331, "ann_visible": 1796442764.3216817}
+{"event": "C3_sample", "time": 1796442764.3769841, "token": "c3-64-1-46-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0D7F05F11F19DDF7FFE6A007141", "mock_start": 1796442764.3138812, "mock_return": 1796442764.3139307, "write_visible": 1796442764.3193395, "ann_visible": 1796442764.321689}
+{"event": "C3_sample", "time": 1796442764.3769906, "token": "c3-64-1-47-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0DCF05F11F19DE07FFE6A007141", "mock_start": 1796442764.317298, "mock_return": 1796442764.3173287, "write_visible": 1796442764.3286965, "ann_visible": 1796442764.3296394}
+{"event": "C3_sample", "time": 1796442764.3769965, "token": "c3-64-1-48-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0E2F05F11F19DE17FFE6A007141", "mock_start": 1796442764.3217554, "mock_return": 1796442764.3217945, "write_visible": 1796442764.3287137, "ann_visible": 1796442764.3296485}
+{"event": "C3_sample", "time": 1796442764.3770025, "token": "c3-64-1-49-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0E8F05F11F19DE27FFE6A007141", "mock_start": 1796442764.3238032, "mock_return": 1796442764.324386, "write_visible": 1796442764.3287337, "ann_visible": 1796442764.329653}
+{"event": "C3_sample", "time": 1796442764.377009, "token": "c3-64-1-50-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0EDF05F11F19DE37FFE6A007141", "mock_start": 1796442764.3284836, "mock_return": 1796442764.3291888, "write_visible": 1796442764.3394206, "ann_visible": 1796442764.3419075}
+{"event": "C3_sample", "time": 1796442764.3770149, "token": "c3-64-1-51-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0F3F05F11F19DE47FFE6A007141", "mock_start": 1796442764.3309116, "mock_return": 1796442764.3309479, "write_visible": 1796442764.3394306, "ann_visible": 1796442764.3419154}
+{"event": "C3_sample", "time": 1796442764.377021, "token": "c3-64-1-52-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0F9F05F11F19DE57FFE6A007141", "mock_start": 1796442764.3346734, "mock_return": 1796442764.3347282, "write_visible": 1796442764.3394356, "ann_visible": 1796442764.3419201}
+{"event": "C3_sample", "time": 1796442764.377027, "token": "c3-64-1-53-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA0FFF05F11F19DE67FFE6A007141", "mock_start": 1796442764.3365245, "mock_return": 1796442764.3365643, "write_visible": 1796442764.3477309, "ann_visible": 1796442764.3489347}
+{"event": "C3_sample", "time": 1796442764.3771322, "token": "c3-64-1-54-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA104F05F11F19DE77FFE6A007141", "mock_start": 1796442764.3412778, "mock_return": 1796442764.3413808, "write_visible": 1796442764.3477528, "ann_visible": 1796442764.348942}
+{"event": "C3_sample", "time": 1796442764.3771389, "token": "c3-64-1-55-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA10AF05F11F19DE87FFE6A007141", "mock_start": 1796442764.3435218, "mock_return": 1796442764.343569, "write_visible": 1796442764.347758, "ann_visible": 1796442764.3489466}
+{"event": "C3_sample", "time": 1796442764.3771448, "token": "c3-64-1-56-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA110F05F11F19DE97FFE6A007141", "mock_start": 1796442764.3480191, "mock_return": 1796442764.3481925, "write_visible": 1796442764.35744, "ann_visible": 1796442764.3596401}
+{"event": "C3_sample", "time": 1796442764.377152, "token": "c3-64-1-57-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA115F05F11F19DEA7FFE6A007141", "mock_start": 1796442764.3502536, "mock_return": 1796442764.350289, "write_visible": 1796442764.3576176, "ann_visible": 1796442764.3596509}
+{"event": "C3_sample", "time": 1796442764.3771586, "token": "c3-64-1-58-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA11BF05F11F19DEB7FFE6A007141", "mock_start": 1796442764.353282, "mock_return": 1796442764.3533323, "write_visible": 1796442764.3576276, "ann_visible": 1796442764.3596554}
+{"event": "C3_sample", "time": 1796442764.3771646, "token": "c3-64-1-59-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA121F05F11F19DEC7FFE6A007141", "mock_start": 1796442764.3555558, "mock_return": 1796442764.3555925, "write_visible": 1796442764.365774, "ann_visible": 1796442764.3705368}
+{"event": "C3_sample", "time": 1796442764.3771703, "token": "c3-64-1-60-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA127F05F11F19DED7FFE6A007141", "mock_start": 1796442764.3592083, "mock_return": 1796442764.3594162, "write_visible": 1796442764.3657827, "ann_visible": 1796442764.370548}
+{"event": "C3_sample", "time": 1796442764.3771763, "token": "c3-64-1-61-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA12CF05F11F19DEE7FFE6A007141", "mock_start": 1796442764.3616507, "mock_return": 1796442764.3617244, "write_visible": 1796442764.3657877, "ann_visible": 1796442764.370553}
+{"event": "C3_sample", "time": 1796442764.3771822, "token": "c3-64-1-62-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA132F05F11F19DEF7FFE6A007141", "mock_start": 1796442764.3653371, "mock_return": 1796442764.3654974, "write_visible": 1796442764.3759947, "ann_visible": 1796442764.3766713}
+{"event": "C3_sample", "time": 1796442764.3771882, "token": "c3-64-1-63-new", "size": 64, "run": 1, "commit_start": 1796442764.1796396, "commit_ack": 1796442764.1818492, "request_id": "53AFA138F05F11F19DF07FFE6A007141", "mock_start": 1796442764.3681977, "mock_return": 1796442764.3682303, "write_visible": 1796442764.3760064, "ann_visible": 1796442764.376679}
+{"event": "commit_start", "time": 1796442764.382827, "size": 64, "run": 2}
+{"event": "commit_ack", "time": 1796442764.3855422, "size": 64, "run": 2}
+{"event": "mock_start", "time": 1796442764.3898602, "token": "c3-64-2-0-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3899086, "token": "c3-64-2-0-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.392894, "token": "c3-64-2-1-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3929346, "token": "c3-64-2-1-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.3958318, "token": "c3-64-2-0-new"}
+{"event": "mock_start", "time": 1796442764.397836, "token": "c3-64-2-2-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.3978689, "token": "c3-64-2-2-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.3980258, "token": "c3-64-2-0-new"}
+{"event": "mock_start", "time": 1796442764.40099, "token": "c3-64-2-3-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.401026, "token": "c3-64-2-3-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.404915, "token": "c3-64-2-4-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4052107, "token": "c3-64-2-4-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.405387, "token": "c3-64-2-1-new"}
+{"event": "point_visible", "time": 1796442764.405625, "token": "c3-64-2-2-new"}
+{"event": "point_visible", "time": 1796442764.4056327, "token": "c3-64-2-3-new"}
+{"event": "mock_start", "time": 1796442764.4077017, "token": "c3-64-2-5-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.407741, "token": "c3-64-2-5-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.4107397, "token": "c3-64-2-1-new"}
+{"event": "ann_visible", "time": 1796442764.4107509, "token": "c3-64-2-2-new"}
+{"event": "ann_visible", "time": 1796442764.410756, "token": "c3-64-2-3-new"}
+{"event": "mock_start", "time": 1796442764.4128737, "token": "c3-64-2-6-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4138083, "token": "c3-64-2-6-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.4161823, "token": "c3-64-2-7-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.416459, "token": "c3-64-2-7-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.4184914, "token": "c3-64-2-4-new"}
+{"event": "point_visible", "time": 1796442764.4186625, "token": "c3-64-2-5-new"}
+{"event": "point_visible", "time": 1796442764.4186695, "token": "c3-64-2-6-new"}
+{"event": "ann_visible", "time": 1796442764.4203947, "token": "c3-64-2-4-new"}
+{"event": "ann_visible", "time": 1796442764.4204054, "token": "c3-64-2-5-new"}
+{"event": "ann_visible", "time": 1796442764.420411, "token": "c3-64-2-6-new"}
+{"event": "mock_start", "time": 1796442764.421385, "token": "c3-64-2-8-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.421419, "token": "c3-64-2-8-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.4242349, "token": "c3-64-2-9-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4246356, "token": "c3-64-2-9-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.4299858, "token": "c3-64-2-7-new"}
+{"event": "point_visible", "time": 1796442764.4300015, "token": "c3-64-2-8-new"}
+{"event": "point_visible", "time": 1796442764.4300072, "token": "c3-64-2-9-new"}
+{"event": "mock_start", "time": 1796442764.4309337, "token": "c3-64-2-10-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4311907, "token": "c3-64-2-10-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.4315612, "token": "c3-64-2-7-new"}
+{"event": "ann_visible", "time": 1796442764.4315732, "token": "c3-64-2-8-new"}
+{"event": "ann_visible", "time": 1796442764.4315786, "token": "c3-64-2-9-new"}
+{"event": "mock_start", "time": 1796442764.4343061, "token": "c3-64-2-11-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4345536, "token": "c3-64-2-11-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.440271, "token": "c3-64-2-12-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.440396, "token": "c3-64-2-12-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.4419653, "token": "c3-64-2-10-new"}
+{"event": "point_visible", "time": 1796442764.4419794, "token": "c3-64-2-11-new"}
+{"event": "mock_start", "time": 1796442764.445717, "token": "c3-64-2-13-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4457722, "token": "c3-64-2-13-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.4471884, "token": "c3-64-2-10-new"}
+{"event": "ann_visible", "time": 1796442764.4472046, "token": "c3-64-2-11-new"}
+{"event": "mock_start", "time": 1796442764.4498854, "token": "c3-64-2-14-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4499662, "token": "c3-64-2-14-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.455305, "token": "c3-64-2-12-new"}
+{"event": "point_visible", "time": 1796442764.4553237, "token": "c3-64-2-13-new"}
+{"event": "point_visible", "time": 1796442764.4553301, "token": "c3-64-2-14-new"}
+{"event": "mock_start", "time": 1796442764.455665, "token": "c3-64-2-15-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.455807, "token": "c3-64-2-15-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.4565291, "token": "c3-64-2-12-new"}
+{"event": "ann_visible", "time": 1796442764.4565399, "token": "c3-64-2-13-new"}
+{"event": "ann_visible", "time": 1796442764.4565482, "token": "c3-64-2-14-new"}
+{"event": "mock_start", "time": 1796442764.4584427, "token": "c3-64-2-16-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.458738, "token": "c3-64-2-16-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.463405, "token": "c3-64-2-15-new"}
+{"event": "point_visible", "time": 1796442764.4634202, "token": "c3-64-2-16-new"}
+{"event": "mock_start", "time": 1796442764.4638135, "token": "c3-64-2-17-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4638755, "token": "c3-64-2-17-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.4643981, "token": "c3-64-2-15-new"}
+{"event": "ann_visible", "time": 1796442764.4648905, "token": "c3-64-2-16-new"}
+{"event": "mock_start", "time": 1796442764.466771, "token": "c3-64-2-18-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.466821, "token": "c3-64-2-18-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.4717076, "token": "c3-64-2-17-new"}
+{"event": "point_visible", "time": 1796442764.4717314, "token": "c3-64-2-18-new"}
+{"event": "mock_start", "time": 1796442764.4719734, "token": "c3-64-2-19-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.472019, "token": "c3-64-2-19-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.4727566, "token": "c3-64-2-17-new"}
+{"event": "ann_visible", "time": 1796442764.472769, "token": "c3-64-2-18-new"}
+{"event": "mock_start", "time": 1796442764.4747198, "token": "c3-64-2-20-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4752488, "token": "c3-64-2-20-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.478644, "token": "c3-64-2-19-new"}
+{"event": "point_visible", "time": 1796442764.478659, "token": "c3-64-2-20-new"}
+{"event": "mock_start", "time": 1796442764.478882, "token": "c3-64-2-21-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4789174, "token": "c3-64-2-21-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.479674, "token": "c3-64-2-19-new"}
+{"event": "ann_visible", "time": 1796442764.4796855, "token": "c3-64-2-20-new"}
+{"event": "mock_start", "time": 1796442764.481667, "token": "c3-64-2-22-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4823327, "token": "c3-64-2-22-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.4864132, "token": "c3-64-2-21-new"}
+{"event": "point_visible", "time": 1796442764.486429, "token": "c3-64-2-22-new"}
+{"event": "mock_start", "time": 1796442764.4867427, "token": "c3-64-2-23-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.486783, "token": "c3-64-2-23-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.487281, "token": "c3-64-2-21-new"}
+{"event": "ann_visible", "time": 1796442764.487294, "token": "c3-64-2-22-new"}
+{"event": "mock_start", "time": 1796442764.4897928, "token": "c3-64-2-24-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4903038, "token": "c3-64-2-24-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.4952822, "token": "c3-64-2-23-new"}
+{"event": "point_visible", "time": 1796442764.495351, "token": "c3-64-2-24-new"}
+{"event": "mock_start", "time": 1796442764.4956396, "token": "c3-64-2-25-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4958065, "token": "c3-64-2-25-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.4969587, "token": "c3-64-2-23-new"}
+{"event": "ann_visible", "time": 1796442764.4969702, "token": "c3-64-2-24-new"}
+{"event": "mock_start", "time": 1796442764.498998, "token": "c3-64-2-26-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.4992416, "token": "c3-64-2-26-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5028405, "token": "c3-64-2-25-new"}
+{"event": "point_visible", "time": 1796442764.5028534, "token": "c3-64-2-26-new"}
+{"event": "mock_start", "time": 1796442764.5039477, "token": "c3-64-2-27-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5047226, "token": "c3-64-2-27-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.504351, "token": "c3-64-2-25-new"}
+{"event": "ann_visible", "time": 1796442764.5051737, "token": "c3-64-2-26-new"}
+{"event": "mock_start", "time": 1796442764.5073292, "token": "c3-64-2-28-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5073965, "token": "c3-64-2-28-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5124147, "token": "c3-64-2-27-new"}
+{"event": "point_visible", "time": 1796442764.5124362, "token": "c3-64-2-28-new"}
+{"event": "mock_start", "time": 1796442764.512606, "token": "c3-64-2-29-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5126576, "token": "c3-64-2-29-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5139384, "token": "c3-64-2-27-new"}
+{"event": "ann_visible", "time": 1796442764.51395, "token": "c3-64-2-28-new"}
+{"event": "mock_start", "time": 1796442764.5151289, "token": "c3-64-2-30-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5154464, "token": "c3-64-2-30-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.518838, "token": "c3-64-2-31-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5191193, "token": "c3-64-2-31-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.520276, "token": "c3-64-2-29-new"}
+{"event": "point_visible", "time": 1796442764.5202892, "token": "c3-64-2-30-new"}
+{"event": "mock_start", "time": 1796442764.5219429, "token": "c3-64-2-32-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5222907, "token": "c3-64-2-32-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5249672, "token": "c3-64-2-29-new"}
+{"event": "ann_visible", "time": 1796442764.5249786, "token": "c3-64-2-30-new"}
+{"event": "mock_start", "time": 1796442764.5268059, "token": "c3-64-2-33-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5268502, "token": "c3-64-2-33-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.5298579, "token": "c3-64-2-34-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5299044, "token": "c3-64-2-34-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.534697, "token": "c3-64-2-31-new"}
+{"event": "point_visible", "time": 1796442764.5347288, "token": "c3-64-2-32-new"}
+{"event": "point_visible", "time": 1796442764.5347352, "token": "c3-64-2-33-new"}
+{"event": "point_visible", "time": 1796442764.5347402, "token": "c3-64-2-34-new"}
+{"event": "mock_start", "time": 1796442764.5349767, "token": "c3-64-2-35-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5350177, "token": "c3-64-2-35-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5359879, "token": "c3-64-2-31-new"}
+{"event": "ann_visible", "time": 1796442764.5359995, "token": "c3-64-2-32-new"}
+{"event": "ann_visible", "time": 1796442764.5360048, "token": "c3-64-2-33-new"}
+{"event": "ann_visible", "time": 1796442764.5360098, "token": "c3-64-2-34-new"}
+{"event": "mock_start", "time": 1796442764.5384426, "token": "c3-64-2-36-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5385857, "token": "c3-64-2-36-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5438747, "token": "c3-64-2-35-new"}
+{"event": "point_visible", "time": 1796442764.543897, "token": "c3-64-2-36-new"}
+{"event": "mock_start", "time": 1796442764.544021, "token": "c3-64-2-37-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5441966, "token": "c3-64-2-37-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5451066, "token": "c3-64-2-35-new"}
+{"event": "ann_visible", "time": 1796442764.5451179, "token": "c3-64-2-36-new"}
+{"event": "mock_start", "time": 1796442764.5473657, "token": "c3-64-2-38-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5475702, "token": "c3-64-2-38-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5517933, "token": "c3-64-2-37-new"}
+{"event": "point_visible", "time": 1796442764.5518181, "token": "c3-64-2-38-new"}
+{"event": "mock_start", "time": 1796442764.5521884, "token": "c3-64-2-39-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5522342, "token": "c3-64-2-39-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5528085, "token": "c3-64-2-37-new"}
+{"event": "ann_visible", "time": 1796442764.5528193, "token": "c3-64-2-38-new"}
+{"event": "mock_start", "time": 1796442764.5549233, "token": "c3-64-2-40-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5553434, "token": "c3-64-2-40-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.559214, "token": "c3-64-2-39-new"}
+{"event": "point_visible", "time": 1796442764.559228, "token": "c3-64-2-40-new"}
+{"event": "mock_start", "time": 1796442764.5595007, "token": "c3-64-2-41-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5595503, "token": "c3-64-2-41-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5607274, "token": "c3-64-2-39-new"}
+{"event": "ann_visible", "time": 1796442764.5607393, "token": "c3-64-2-40-new"}
+{"event": "mock_start", "time": 1796442764.5628564, "token": "c3-64-2-42-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5629044, "token": "c3-64-2-42-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5671716, "token": "c3-64-2-41-new"}
+{"event": "point_visible", "time": 1796442764.5671859, "token": "c3-64-2-42-new"}
+{"event": "mock_start", "time": 1796442764.567442, "token": "c3-64-2-43-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5674767, "token": "c3-64-2-43-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5683033, "token": "c3-64-2-41-new"}
+{"event": "ann_visible", "time": 1796442764.568316, "token": "c3-64-2-42-new"}
+{"event": "mock_start", "time": 1796442764.5708468, "token": "c3-64-2-44-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5709682, "token": "c3-64-2-44-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.5752552, "token": "c3-64-2-45-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.575395, "token": "c3-64-2-45-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5756137, "token": "c3-64-2-43-new"}
+{"event": "point_visible", "time": 1796442764.5756357, "token": "c3-64-2-44-new"}
+{"event": "ann_visible", "time": 1796442764.5767446, "token": "c3-64-2-43-new"}
+{"event": "ann_visible", "time": 1796442764.5767562, "token": "c3-64-2-44-new"}
+{"event": "mock_start", "time": 1796442764.5779, "token": "c3-64-2-46-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5781934, "token": "c3-64-2-46-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.582291, "token": "c3-64-2-47-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5823362, "token": "c3-64-2-47-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.5853424, "token": "c3-64-2-48-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.585388, "token": "c3-64-2-48-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5877209, "token": "c3-64-2-45-new"}
+{"event": "point_visible", "time": 1796442764.5878677, "token": "c3-64-2-46-new"}
+{"event": "point_visible", "time": 1796442764.5878768, "token": "c3-64-2-47-new"}
+{"event": "mock_start", "time": 1796442764.5896707, "token": "c3-64-2-49-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.589752, "token": "c3-64-2-49-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.5912714, "token": "c3-64-2-45-new"}
+{"event": "ann_visible", "time": 1796442764.5912852, "token": "c3-64-2-46-new"}
+{"event": "ann_visible", "time": 1796442764.5912917, "token": "c3-64-2-47-new"}
+{"event": "mock_start", "time": 1796442764.5938096, "token": "c3-64-2-50-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5939252, "token": "c3-64-2-50-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.5985541, "token": "c3-64-2-51-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.5986032, "token": "c3-64-2-51-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.5993292, "token": "c3-64-2-48-new"}
+{"event": "point_visible", "time": 1796442764.5993433, "token": "c3-64-2-49-new"}
+{"event": "point_visible", "time": 1796442764.599353, "token": "c3-64-2-50-new"}
+{"event": "mock_start", "time": 1796442764.6024506, "token": "c3-64-2-52-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6025083, "token": "c3-64-2-52-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.6069894, "token": "c3-64-2-48-new"}
+{"event": "ann_visible", "time": 1796442764.607003, "token": "c3-64-2-49-new"}
+{"event": "ann_visible", "time": 1796442764.6070087, "token": "c3-64-2-50-new"}
+{"event": "mock_start", "time": 1796442764.6085098, "token": "c3-64-2-53-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.608567, "token": "c3-64-2-53-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.6118789, "token": "c3-64-2-54-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6119292, "token": "c3-64-2-54-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.6149848, "token": "c3-64-2-51-new"}
+{"event": "point_visible", "time": 1796442764.6149993, "token": "c3-64-2-52-new"}
+{"event": "point_visible", "time": 1796442764.615006, "token": "c3-64-2-53-new"}
+{"event": "mock_start", "time": 1796442764.6180115, "token": "c3-64-2-55-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.618527, "token": "c3-64-2-51-new"}
+{"event": "ann_visible", "time": 1796442764.618978, "token": "c3-64-2-52-new"}
+{"event": "ann_visible", "time": 1796442764.6189888, "token": "c3-64-2-53-new"}
+{"event": "mock_return", "time": 1796442764.6186128, "token": "c3-64-2-55-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.6213186, "token": "c3-64-2-56-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6213756, "token": "c3-64-2-56-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.6276157, "token": "c3-64-2-54-new"}
+{"event": "point_visible", "time": 1796442764.62763, "token": "c3-64-2-55-new"}
+{"event": "point_visible", "time": 1796442764.6276362, "token": "c3-64-2-56-new"}
+{"event": "mock_start", "time": 1796442764.6282148, "token": "c3-64-2-57-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6282523, "token": "c3-64-2-57-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.6292052, "token": "c3-64-2-54-new"}
+{"event": "ann_visible", "time": 1796442764.6292186, "token": "c3-64-2-55-new"}
+{"event": "ann_visible", "time": 1796442764.6292245, "token": "c3-64-2-56-new"}
+{"event": "mock_start", "time": 1796442764.6308331, "token": "c3-64-2-58-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6308737, "token": "c3-64-2-58-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.637447, "token": "c3-64-2-59-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6376128, "token": "c3-64-2-59-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.6378686, "token": "c3-64-2-57-new"}
+{"event": "point_visible", "time": 1796442764.637881, "token": "c3-64-2-58-new"}
+{"event": "mock_start", "time": 1796442764.639628, "token": "c3-64-2-60-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.639964, "token": "c3-64-2-60-new", "attempt": 1}
+{"event": "ann_visible", "time": 1796442764.640211, "token": "c3-64-2-57-new"}
+{"event": "ann_visible", "time": 1796442764.6407456, "token": "c3-64-2-58-new"}
+{"event": "mock_start", "time": 1796442764.6452684, "token": "c3-64-2-61-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6453202, "token": "c3-64-2-61-new", "attempt": 1}
+{"event": "mock_start", "time": 1796442764.6485162, "token": "c3-64-2-62-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6485565, "token": "c3-64-2-62-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.6516476, "token": "c3-64-2-59-new"}
+{"event": "point_visible", "time": 1796442764.6516604, "token": "c3-64-2-60-new"}
+{"event": "point_visible", "time": 1796442764.651667, "token": "c3-64-2-61-new"}
+{"event": "ann_visible", "time": 1796442764.6535997, "token": "c3-64-2-59-new"}
+{"event": "ann_visible", "time": 1796442764.6536562, "token": "c3-64-2-60-new"}
+{"event": "ann_visible", "time": 1796442764.653668, "token": "c3-64-2-61-new"}
+{"event": "mock_start", "time": 1796442764.6539223, "token": "c3-64-2-63-new", "attempt": 1}
+{"event": "mock_return", "time": 1796442764.6539905, "token": "c3-64-2-63-new", "attempt": 1}
+{"event": "point_visible", "time": 1796442764.6598396, "token": "c3-64-2-62-new"}
+{"event": "point_visible", "time": 1796442764.6598516, "token": "c3-64-2-63-new"}
+{"event": "ann_visible", "time": 1796442764.6607242, "token": "c3-64-2-62-new"}
+{"event": "ann_visible", "time": 1796442764.6607363, "token": "c3-64-2-63-new"}
+{"event": "C3_sample", "time": 1796442764.6607456, "token": "c3-64-2-0-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE95E6F05F11F19EA57FFE6A007141", "mock_start": 1796442764.3898602, "mock_return": 1796442764.3899086, "write_visible": 1796442764.3958318, "ann_visible": 1796442764.3980258}
+{"event": "C3_sample", "time": 1796442764.6607583, "token": "c3-64-2-1-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE963EF05F11F19EA67FFE6A007141", "mock_start": 1796442764.392894, "mock_return": 1796442764.3929346, "write_visible": 1796442764.405387, "ann_visible": 1796442764.4107397}
+{"event": "C3_sample", "time": 1796442764.6607676, "token": "c3-64-2-2-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE964DF05F11F19EA77FFE6A007141", "mock_start": 1796442764.397836, "mock_return": 1796442764.3978689, "write_visible": 1796442764.405625, "ann_visible": 1796442764.4107509}
+{"event": "C3_sample", "time": 1796442764.6607761, "token": "c3-64-2-3-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9657F05F11F19EA87FFE6A007141", "mock_start": 1796442764.40099, "mock_return": 1796442764.401026, "write_visible": 1796442764.4056327, "ann_visible": 1796442764.410756}
+{"event": "C3_sample", "time": 1796442764.6607847, "token": "c3-64-2-4-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE965FF05F11F19EA97FFE6A007141", "mock_start": 1796442764.404915, "mock_return": 1796442764.4052107, "write_visible": 1796442764.4184914, "ann_visible": 1796442764.4203947}
+{"event": "C3_sample", "time": 1796442764.6607924, "token": "c3-64-2-5-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9667F05F11F19EAA7FFE6A007141", "mock_start": 1796442764.4077017, "mock_return": 1796442764.407741, "write_visible": 1796442764.4186625, "ann_visible": 1796442764.4204054}
+{"event": "C3_sample", "time": 1796442764.6607997, "token": "c3-64-2-6-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE966EF05F11F19EAB7FFE6A007141", "mock_start": 1796442764.4128737, "mock_return": 1796442764.4138083, "write_visible": 1796442764.4186695, "ann_visible": 1796442764.420411}
+{"event": "C3_sample", "time": 1796442764.6608076, "token": "c3-64-2-7-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9676F05F11F19EAC7FFE6A007141", "mock_start": 1796442764.4161823, "mock_return": 1796442764.416459, "write_visible": 1796442764.4299858, "ann_visible": 1796442764.4315612}
+{"event": "C3_sample", "time": 1796442764.6608155, "token": "c3-64-2-8-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE967DF05F11F19EAD7FFE6A007141", "mock_start": 1796442764.421385, "mock_return": 1796442764.421419, "write_visible": 1796442764.4300015, "ann_visible": 1796442764.4315732}
+{"event": "C3_sample", "time": 1796442764.660823, "token": "c3-64-2-9-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9684F05F11F19EAE7FFE6A007141", "mock_start": 1796442764.4242349, "mock_return": 1796442764.4246356, "write_visible": 1796442764.4300072, "ann_visible": 1796442764.4315786}
+{"event": "C3_sample", "time": 1796442764.6608336, "token": "c3-64-2-10-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE968BF05F11F19EAF7FFE6A007141", "mock_start": 1796442764.4309337, "mock_return": 1796442764.4311907, "write_visible": 1796442764.4419653, "ann_visible": 1796442764.4471884}
+{"event": "C3_sample", "time": 1796442764.6608417, "token": "c3-64-2-11-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9693F05F11F19EB07FFE6A007141", "mock_start": 1796442764.4343061, "mock_return": 1796442764.4345536, "write_visible": 1796442764.4419794, "ann_visible": 1796442764.4472046}
+{"event": "C3_sample", "time": 1796442764.6608493, "token": "c3-64-2-12-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE969AF05F11F19EB17FFE6A007141", "mock_start": 1796442764.440271, "mock_return": 1796442764.440396, "write_visible": 1796442764.455305, "ann_visible": 1796442764.4565291}
+{"event": "C3_sample", "time": 1796442764.6608574, "token": "c3-64-2-13-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96A1F05F11F19EB27FFE6A007141", "mock_start": 1796442764.445717, "mock_return": 1796442764.4457722, "write_visible": 1796442764.4553237, "ann_visible": 1796442764.4565399}
+{"event": "C3_sample", "time": 1796442764.6608648, "token": "c3-64-2-14-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96A9F05F11F19EB37FFE6A007141", "mock_start": 1796442764.4498854, "mock_return": 1796442764.4499662, "write_visible": 1796442764.4553301, "ann_visible": 1796442764.4565482}
+{"event": "C3_sample", "time": 1796442764.660872, "token": "c3-64-2-15-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96B0F05F11F19EB47FFE6A007141", "mock_start": 1796442764.455665, "mock_return": 1796442764.455807, "write_visible": 1796442764.463405, "ann_visible": 1796442764.4643981}
+{"event": "C3_sample", "time": 1796442764.6608796, "token": "c3-64-2-16-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96B7F05F11F19EB57FFE6A007141", "mock_start": 1796442764.4584427, "mock_return": 1796442764.458738, "write_visible": 1796442764.4634202, "ann_visible": 1796442764.4648905}
+{"event": "C3_sample", "time": 1796442764.660887, "token": "c3-64-2-17-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96BEF05F11F19EB67FFE6A007141", "mock_start": 1796442764.4638135, "mock_return": 1796442764.4638755, "write_visible": 1796442764.4717076, "ann_visible": 1796442764.4727566}
+{"event": "C3_sample", "time": 1796442764.6608942, "token": "c3-64-2-18-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96C5F05F11F19EB77FFE6A007141", "mock_start": 1796442764.466771, "mock_return": 1796442764.466821, "write_visible": 1796442764.4717314, "ann_visible": 1796442764.472769}
+{"event": "C3_sample", "time": 1796442764.6609018, "token": "c3-64-2-19-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96CCF05F11F19EB87FFE6A007141", "mock_start": 1796442764.4719734, "mock_return": 1796442764.472019, "write_visible": 1796442764.478644, "ann_visible": 1796442764.479674}
+{"event": "C3_sample", "time": 1796442764.66091, "token": "c3-64-2-20-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96D3F05F11F19EB97FFE6A007141", "mock_start": 1796442764.4747198, "mock_return": 1796442764.4752488, "write_visible": 1796442764.478659, "ann_visible": 1796442764.4796855}
+{"event": "C3_sample", "time": 1796442764.6609173, "token": "c3-64-2-21-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96DAF05F11F19EBA7FFE6A007141", "mock_start": 1796442764.478882, "mock_return": 1796442764.4789174, "write_visible": 1796442764.4864132, "ann_visible": 1796442764.487281}
+{"event": "C3_sample", "time": 1796442764.6609256, "token": "c3-64-2-22-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96E1F05F11F19EBB7FFE6A007141", "mock_start": 1796442764.481667, "mock_return": 1796442764.4823327, "write_visible": 1796442764.486429, "ann_visible": 1796442764.487294}
+{"event": "C3_sample", "time": 1796442764.660933, "token": "c3-64-2-23-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96E8F05F11F19EBC7FFE6A007141", "mock_start": 1796442764.4867427, "mock_return": 1796442764.486783, "write_visible": 1796442764.4952822, "ann_visible": 1796442764.4969587}
+{"event": "C3_sample", "time": 1796442764.660941, "token": "c3-64-2-24-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96EFF05F11F19EBD7FFE6A007141", "mock_start": 1796442764.4897928, "mock_return": 1796442764.4903038, "write_visible": 1796442764.495351, "ann_visible": 1796442764.4969702}
+{"event": "C3_sample", "time": 1796442764.6609483, "token": "c3-64-2-25-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96F6F05F11F19EBE7FFE6A007141", "mock_start": 1796442764.4956396, "mock_return": 1796442764.4958065, "write_visible": 1796442764.5028405, "ann_visible": 1796442764.504351}
+{"event": "C3_sample", "time": 1796442764.6609554, "token": "c3-64-2-26-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE96FDF05F11F19EBF7FFE6A007141", "mock_start": 1796442764.498998, "mock_return": 1796442764.4992416, "write_visible": 1796442764.5028534, "ann_visible": 1796442764.5051737}
+{"event": "C3_sample", "time": 1796442764.6609628, "token": "c3-64-2-27-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9704F05F11F19EC07FFE6A007141", "mock_start": 1796442764.5039477, "mock_return": 1796442764.5047226, "write_visible": 1796442764.5124147, "ann_visible": 1796442764.5139384}
+{"event": "C3_sample", "time": 1796442764.6609702, "token": "c3-64-2-28-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE970BF05F11F19EC17FFE6A007141", "mock_start": 1796442764.5073292, "mock_return": 1796442764.5073965, "write_visible": 1796442764.5124362, "ann_visible": 1796442764.51395}
+{"event": "C3_sample", "time": 1796442764.6609776, "token": "c3-64-2-29-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9712F05F11F19EC27FFE6A007141", "mock_start": 1796442764.512606, "mock_return": 1796442764.5126576, "write_visible": 1796442764.520276, "ann_visible": 1796442764.5249672}
+{"event": "C3_sample", "time": 1796442764.660985, "token": "c3-64-2-30-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE971AF05F11F19EC37FFE6A007141", "mock_start": 1796442764.5151289, "mock_return": 1796442764.5154464, "write_visible": 1796442764.5202892, "ann_visible": 1796442764.5249786}
+{"event": "C3_sample", "time": 1796442764.6609921, "token": "c3-64-2-31-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9720F05F11F19EC47FFE6A007141", "mock_start": 1796442764.518838, "mock_return": 1796442764.5191193, "write_visible": 1796442764.534697, "ann_visible": 1796442764.5359879}
+{"event": "C3_sample", "time": 1796442764.660999, "token": "c3-64-2-32-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9727F05F11F19EC57FFE6A007141", "mock_start": 1796442764.5219429, "mock_return": 1796442764.5222907, "write_visible": 1796442764.5347288, "ann_visible": 1796442764.5359995}
+{"event": "C3_sample", "time": 1796442764.6610074, "token": "c3-64-2-33-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE972EF05F11F19EC67FFE6A007141", "mock_start": 1796442764.5268059, "mock_return": 1796442764.5268502, "write_visible": 1796442764.5347352, "ann_visible": 1796442764.5360048}
+{"event": "C3_sample", "time": 1796442764.661015, "token": "c3-64-2-34-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9735F05F11F19EC77FFE6A007141", "mock_start": 1796442764.5298579, "mock_return": 1796442764.5299044, "write_visible": 1796442764.5347402, "ann_visible": 1796442764.5360098}
+{"event": "C3_sample", "time": 1796442764.6610222, "token": "c3-64-2-35-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE973CF05F11F19EC87FFE6A007141", "mock_start": 1796442764.5349767, "mock_return": 1796442764.5350177, "write_visible": 1796442764.5438747, "ann_visible": 1796442764.5451066}
+{"event": "C3_sample", "time": 1796442764.6610801, "token": "c3-64-2-36-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9743F05F11F19EC97FFE6A007141", "mock_start": 1796442764.5384426, "mock_return": 1796442764.5385857, "write_visible": 1796442764.543897, "ann_visible": 1796442764.5451179}
+{"event": "C3_sample", "time": 1796442764.6610882, "token": "c3-64-2-37-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE974AF05F11F19ECA7FFE6A007141", "mock_start": 1796442764.544021, "mock_return": 1796442764.5441966, "write_visible": 1796442764.5517933, "ann_visible": 1796442764.5528085}
+{"event": "C3_sample", "time": 1796442764.6610956, "token": "c3-64-2-38-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9751F05F11F19ECB7FFE6A007141", "mock_start": 1796442764.5473657, "mock_return": 1796442764.5475702, "write_visible": 1796442764.5518181, "ann_visible": 1796442764.5528193}
+{"event": "C3_sample", "time": 1796442764.661103, "token": "c3-64-2-39-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9758F05F11F19ECC7FFE6A007141", "mock_start": 1796442764.5521884, "mock_return": 1796442764.5522342, "write_visible": 1796442764.559214, "ann_visible": 1796442764.5607274}
+{"event": "C3_sample", "time": 1796442764.6611106, "token": "c3-64-2-40-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE975FF05F11F19ECD7FFE6A007141", "mock_start": 1796442764.5549233, "mock_return": 1796442764.5553434, "write_visible": 1796442764.559228, "ann_visible": 1796442764.5607393}
+{"event": "C3_sample", "time": 1796442764.6611178, "token": "c3-64-2-41-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9766F05F11F19ECE7FFE6A007141", "mock_start": 1796442764.5595007, "mock_return": 1796442764.5595503, "write_visible": 1796442764.5671716, "ann_visible": 1796442764.5683033}
+{"event": "C3_sample", "time": 1796442764.661126, "token": "c3-64-2-42-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE976CF05F11F19ECF7FFE6A007141", "mock_start": 1796442764.5628564, "mock_return": 1796442764.5629044, "write_visible": 1796442764.5671859, "ann_visible": 1796442764.568316}
+{"event": "C3_sample", "time": 1796442764.661133, "token": "c3-64-2-43-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9773F05F11F19ED07FFE6A007141", "mock_start": 1796442764.567442, "mock_return": 1796442764.5674767, "write_visible": 1796442764.5756137, "ann_visible": 1796442764.5767446}
+{"event": "C3_sample", "time": 1796442764.6611407, "token": "c3-64-2-44-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE977AF05F11F19ED17FFE6A007141", "mock_start": 1796442764.5708468, "mock_return": 1796442764.5709682, "write_visible": 1796442764.5756357, "ann_visible": 1796442764.5767562}
+{"event": "C3_sample", "time": 1796442764.6611514, "token": "c3-64-2-45-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9781F05F11F19ED27FFE6A007141", "mock_start": 1796442764.5752552, "mock_return": 1796442764.575395, "write_visible": 1796442764.5877209, "ann_visible": 1796442764.5912714}
+{"event": "C3_sample", "time": 1796442764.6611588, "token": "c3-64-2-46-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9788F05F11F19ED37FFE6A007141", "mock_start": 1796442764.5779, "mock_return": 1796442764.5781934, "write_visible": 1796442764.5878677, "ann_visible": 1796442764.5912852}
+{"event": "C3_sample", "time": 1796442764.6611662, "token": "c3-64-2-47-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE978FF05F11F19ED47FFE6A007141", "mock_start": 1796442764.582291, "mock_return": 1796442764.5823362, "write_visible": 1796442764.5878768, "ann_visible": 1796442764.5912917}
+{"event": "C3_sample", "time": 1796442764.661173, "token": "c3-64-2-48-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE9796F05F11F19ED57FFE6A007141", "mock_start": 1796442764.5853424, "mock_return": 1796442764.585388, "write_visible": 1796442764.5993292, "ann_visible": 1796442764.6069894}
+{"event": "C3_sample", "time": 1796442764.6611805, "token": "c3-64-2-49-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE979DF05F11F19ED67FFE6A007141", "mock_start": 1796442764.5896707, "mock_return": 1796442764.589752, "write_visible": 1796442764.5993433, "ann_visible": 1796442764.607003}
+{"event": "C3_sample", "time": 1796442764.661188, "token": "c3-64-2-50-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97A4F05F11F19ED77FFE6A007141", "mock_start": 1796442764.5938096, "mock_return": 1796442764.5939252, "write_visible": 1796442764.599353, "ann_visible": 1796442764.6070087}
+{"event": "C3_sample", "time": 1796442764.661195, "token": "c3-64-2-51-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97AAF05F11F19ED87FFE6A007141", "mock_start": 1796442764.5985541, "mock_return": 1796442764.5986032, "write_visible": 1796442764.6149848, "ann_visible": 1796442764.618527}
+{"event": "C3_sample", "time": 1796442764.661202, "token": "c3-64-2-52-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97B2F05F11F19ED97FFE6A007141", "mock_start": 1796442764.6024506, "mock_return": 1796442764.6025083, "write_visible": 1796442764.6149993, "ann_visible": 1796442764.618978}
+{"event": "C3_sample", "time": 1796442764.661209, "token": "c3-64-2-53-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97B9F05F11F19EDA7FFE6A007141", "mock_start": 1796442764.6085098, "mock_return": 1796442764.608567, "write_visible": 1796442764.615006, "ann_visible": 1796442764.6189888}
+{"event": "C3_sample", "time": 1796442764.6612165, "token": "c3-64-2-54-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97C0F05F11F19EDB7FFE6A007141", "mock_start": 1796442764.6118789, "mock_return": 1796442764.6119292, "write_visible": 1796442764.6276157, "ann_visible": 1796442764.6292052}
+{"event": "C3_sample", "time": 1796442764.6612236, "token": "c3-64-2-55-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97C6F05F11F19EDC7FFE6A007141", "mock_start": 1796442764.6180115, "mock_return": 1796442764.6186128, "write_visible": 1796442764.62763, "ann_visible": 1796442764.6292186}
+{"event": "C3_sample", "time": 1796442764.6612315, "token": "c3-64-2-56-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97CDF05F11F19EDD7FFE6A007141", "mock_start": 1796442764.6213186, "mock_return": 1796442764.6213756, "write_visible": 1796442764.6276362, "ann_visible": 1796442764.6292245}
+{"event": "C3_sample", "time": 1796442764.6612391, "token": "c3-64-2-57-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97D4F05F11F19EDE7FFE6A007141", "mock_start": 1796442764.6282148, "mock_return": 1796442764.6282523, "write_visible": 1796442764.6378686, "ann_visible": 1796442764.640211}
+{"event": "C3_sample", "time": 1796442764.6612463, "token": "c3-64-2-58-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97DBF05F11F19EDF7FFE6A007141", "mock_start": 1796442764.6308331, "mock_return": 1796442764.6308737, "write_visible": 1796442764.637881, "ann_visible": 1796442764.6407456}
+{"event": "C3_sample", "time": 1796442764.6612532, "token": "c3-64-2-59-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97E2F05F11F19EE07FFE6A007141", "mock_start": 1796442764.637447, "mock_return": 1796442764.6376128, "write_visible": 1796442764.6516476, "ann_visible": 1796442764.6535997}
+{"event": "C3_sample", "time": 1796442764.6612604, "token": "c3-64-2-60-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97E9F05F11F19EE17FFE6A007141", "mock_start": 1796442764.639628, "mock_return": 1796442764.639964, "write_visible": 1796442764.6516604, "ann_visible": 1796442764.6536562}
+{"event": "C3_sample", "time": 1796442764.6612678, "token": "c3-64-2-61-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97F0F05F11F19EE27FFE6A007141", "mock_start": 1796442764.6452684, "mock_return": 1796442764.6453202, "write_visible": 1796442764.651667, "ann_visible": 1796442764.653668}
+{"event": "C3_sample", "time": 1796442764.661275, "token": "c3-64-2-62-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97F6F05F11F19EE37FFE6A007141", "mock_start": 1796442764.6485162, "mock_return": 1796442764.6485565, "write_visible": 1796442764.6598396, "ann_visible": 1796442764.6607242}
+{"event": "C3_sample", "time": 1796442764.6612818, "token": "c3-64-2-63-new", "size": 64, "run": 2, "commit_start": 1796442764.382827, "commit_ack": 1796442764.3855422, "request_id": "53CE97FDF05F11F19EE47FFE6A007141", "mock_start": 1796442764.6539223, "mock_return": 1796442764.6539905, "write_visible": 1796442764.6598516, "ann_visible": 1796442764.6607363}
+{"event": "worker_claim", "time": 1796442764.7222252, "request_id": "530EA156F05F11F19C9E7FFE6A007141", "claimed_at": 1796442763.127709}
+{"event": "worker_claim", "time": 1796442764.7222528, "request_id": "537F0380F05F11F19CA47FFE6A007141", "claimed_at": 1796442763.872145}
+{"event": "worker_claim", "time": 1796442764.7222593, "request_id": "53827F94F05F11F19CAB7FFE6A007141", "claimed_at": 1796442763.885936}
+{"event": "worker_claim", "time": 1796442764.7222638, "request_id": "5384369FF05F11F19CB07FFE6A007141", "claimed_at": 1796442763.896962}
+{"event": "worker_claim", "time": 1796442764.722268, "request_id": "53861A67F05F11F19CB57FFE6A007141", "claimed_at": 1796442763.909024}
+{"event": "worker_claim", "time": 1796442764.7222724, "request_id": "5387C5E9F05F11F19CBA7FFE6A007141", "claimed_at": 1796442763.920313}
+{"event": "worker_claim", "time": 1796442764.7222767, "request_id": "53894BE8F05F11F19CBF7FFE6A007141", "claimed_at": 1796442763.931291}
+{"event": "worker_claim", "time": 1796442764.7222807, "request_id": "538AF911F05F11F19CC47FFE6A007141", "claimed_at": 1796442763.941095}
+{"event": "worker_claim", "time": 1796442764.7222908, "request_id": "538C6ACDF05F11F19CC97FFE6A007141", "claimed_at": 1796442763.951301}
+{"event": "worker_claim", "time": 1796442764.722295, "request_id": "538DE9F0F05F11F19CCE7FFE6A007141", "claimed_at": 1796442763.960742}
+{"event": "worker_claim", "time": 1796442764.722299, "request_id": "538F4E3BF05F11F19CD27FFE6A007141", "claimed_at": 1796442763.970915}
+{"event": "worker_claim", "time": 1796442764.722303, "request_id": "5390F025F05F11F19CD97FFE6A007141", "claimed_at": 1796442763.97998}
+{"event": "worker_claim", "time": 1796442764.7223067, "request_id": "53924A69F05F11F19CDD7FFE6A007141", "claimed_at": 1796442763.989724}
+{"event": "worker_claim", "time": 1796442764.7223105, "request_id": "53941E2DF05F11F19CE37FFE6A007141", "claimed_at": 1796442764.010446}
+{"event": "worker_claim", "time": 1796442764.7223148, "request_id": "53941E6BF05F11F19CE47FFE6A007141", "claimed_at": 1796442764.013245}
+{"event": "worker_claim", "time": 1796442764.7223186, "request_id": "53941E75F05F11F19CE57FFE6A007141", "claimed_at": 1796442764.017229}
+{"event": "worker_claim", "time": 1796442764.7223225, "request_id": "53941E7CF05F11F19CE67FFE6A007141", "claimed_at": 1796442764.019359}
+{"event": "worker_claim", "time": 1796442764.7223263, "request_id": "53941E82F05F11F19CE77FFE6A007141", "claimed_at": 1796442764.023081}
+{"event": "worker_claim", "time": 1796442764.72233, "request_id": "53941E88F05F11F19CE87FFE6A007141", "claimed_at": 1796442764.025264}
+{"event": "worker_claim", "time": 1796442764.722334, "request_id": "53941E8DF05F11F19CE97FFE6A007141", "claimed_at": 1796442764.027913}
+{"event": "worker_claim", "time": 1796442764.7223377, "request_id": "53941E92F05F11F19CEA7FFE6A007141", "claimed_at": 1796442764.029721}
+{"event": "worker_claim", "time": 1796442764.7223415, "request_id": "53941E98F05F11F19CEB7FFE6A007141", "claimed_at": 1796442764.03251}
+{"event": "worker_claim", "time": 1796442764.7223456, "request_id": "53941E9DF05F11F19CEC7FFE6A007141", "claimed_at": 1796442764.034261}
+{"event": "worker_claim", "time": 1796442764.7223494, "request_id": "53941EA2F05F11F19CED7FFE6A007141", "claimed_at": 1796442764.036792}
+{"event": "worker_claim", "time": 1796442764.722353, "request_id": "53941EA7F05F11F19CEE7FFE6A007141", "claimed_at": 1796442764.038332}
+{"event": "worker_claim", "time": 1796442764.7223568, "request_id": "53941EACF05F11F19CEF7FFE6A007141", "claimed_at": 1796442764.04196}
+{"event": "worker_claim", "time": 1796442764.7223606, "request_id": "53941EB2F05F11F19CF07FFE6A007141", "claimed_at": 1796442764.043897}
+{"event": "worker_claim", "time": 1796442764.7223644, "request_id": "53941EB7F05F11F19CF17FFE6A007141", "claimed_at": 1796442764.046525}
+{"event": "worker_claim", "time": 1796442764.7223682, "request_id": "53941EBCF05F11F19CF27FFE6A007141", "claimed_at": 1796442764.049257}
+{"event": "worker_claim", "time": 1796442764.7223718, "request_id": "53941EC1F05F11F19CF37FFE6A007141", "claimed_at": 1796442764.050668}
+{"event": "worker_claim", "time": 1796442764.7223756, "request_id": "53941EC6F05F11F19CF47FFE6A007141", "claimed_at": 1796442764.053199}
+{"event": "worker_claim", "time": 1796442764.7223792, "request_id": "53941ECBF05F11F19CF57FFE6A007141", "claimed_at": 1796442764.05467}
+{"event": "worker_claim", "time": 1796442764.7223835, "request_id": "53941ED0F05F11F19CF67FFE6A007141", "claimed_at": 1796442764.057365}
+{"event": "worker_claim", "time": 1796442764.7223873, "request_id": "53941ED6F05F11F19CF77FFE6A007141", "claimed_at": 1796442764.059217}
+{"event": "worker_claim", "time": 1796442764.7223911, "request_id": "53941EDBF05F11F19CF87FFE6A007141", "claimed_at": 1796442764.061675}
+{"event": "worker_claim", "time": 1796442764.7223947, "request_id": "53941EE0F05F11F19CF97FFE6A007141", "claimed_at": 1796442764.063288}
+{"event": "worker_claim", "time": 1796442764.7223985, "request_id": "53941EE5F05F11F19CFA7FFE6A007141", "claimed_at": 1796442764.065949}
+{"event": "worker_claim", "time": 1796442764.7224023, "request_id": "53941EEAF05F11F19CFB7FFE6A007141", "claimed_at": 1796442764.0678}
+{"event": "worker_claim", "time": 1796442764.7224073, "request_id": "53941EEFF05F11F19CFC7FFE6A007141", "claimed_at": 1796442764.070772}
+{"event": "worker_claim", "time": 1796442764.7224116, "request_id": "53941EF4F05F11F19CFD7FFE6A007141", "claimed_at": 1796442764.072811}
+{"event": "worker_claim", "time": 1796442764.7224154, "request_id": "53941EF9F05F11F19CFE7FFE6A007141", "claimed_at": 1796442764.075925}
+{"event": "worker_claim", "time": 1796442764.7224193, "request_id": "53941EFEF05F11F19CFF7FFE6A007141", "claimed_at": 1796442764.077569}
+{"event": "worker_claim", "time": 1796442764.7224228, "request_id": "53941F03F05F11F19D007FFE6A007141", "claimed_at": 1796442764.079979}
+{"event": "worker_claim", "time": 1796442764.7224267, "request_id": "53941F09F05F11F19D017FFE6A007141", "claimed_at": 1796442764.081633}
+{"event": "worker_claim", "time": 1796442764.7224302, "request_id": "53941F0EF05F11F19D027FFE6A007141", "claimed_at": 1796442764.08394}
+{"event": "worker_claim", "time": 1796442764.722434, "request_id": "53941F14F05F11F19D037FFE6A007141", "claimed_at": 1796442764.085631}
+{"event": "worker_claim", "time": 1796442764.7224379, "request_id": "53941F19F05F11F19D047FFE6A007141", "claimed_at": 1796442764.088136}
+{"event": "worker_claim", "time": 1796442764.7224417, "request_id": "53941F1FF05F11F19D057FFE6A007141", "claimed_at": 1796442764.089751}
+{"event": "worker_claim", "time": 1796442764.7224452, "request_id": "53941F24F05F11F19D067FFE6A007141", "claimed_at": 1796442764.09417}
+{"event": "worker_claim", "time": 1796442764.722449, "request_id": "53941F29F05F11F19D077FFE6A007141", "claimed_at": 1796442764.095888}
+{"event": "worker_claim", "time": 1796442764.7224529, "request_id": "53941F2EF05F11F19D087FFE6A007141", "claimed_at": 1796442764.0986}
+{"event": "worker_claim", "time": 1796442764.722457, "request_id": "53941F33F05F11F19D097FFE6A007141", "claimed_at": 1796442764.100755}
+{"event": "worker_claim", "time": 1796442764.7224607, "request_id": "53941F38F05F11F19D0A7FFE6A007141", "claimed_at": 1796442764.103586}
+{"event": "worker_claim", "time": 1796442764.7224646, "request_id": "53941F3DF05F11F19D0B7FFE6A007141", "claimed_at": 1796442764.105528}
+{"event": "worker_claim", "time": 1796442764.7224684, "request_id": "53941F42F05F11F19D0C7FFE6A007141", "claimed_at": 1796442764.108523}
+{"event": "worker_claim", "time": 1796442764.722472, "request_id": "53941F47F05F11F19D0D7FFE6A007141", "claimed_at": 1796442764.110445}
+{"event": "worker_claim", "time": 1796442764.7224758, "request_id": "53941F4CF05F11F19D0E7FFE6A007141", "claimed_at": 1796442764.112902}
+{"event": "worker_claim", "time": 1796442764.7224796, "request_id": "53941F51F05F11F19D0F7FFE6A007141", "claimed_at": 1796442764.114719}
+{"event": "worker_claim", "time": 1796442764.7224834, "request_id": "53941F56F05F11F19D107FFE6A007141", "claimed_at": 1796442764.117564}
+{"event": "worker_claim", "time": 1796442764.722487, "request_id": "53941F5BF05F11F19D117FFE6A007141", "claimed_at": 1796442764.119408}
+{"event": "worker_claim", "time": 1796442764.7224908, "request_id": "53941F60F05F11F19D127FFE6A007141", "claimed_at": 1796442764.121716}
+{"event": "worker_claim", "time": 1796442764.7224946, "request_id": "53941F66F05F11F19D137FFE6A007141", "claimed_at": 1796442764.123122}
+{"event": "worker_claim", "time": 1796442764.7224984, "request_id": "53941F6BF05F11F19D147FFE6A007141", "claimed_at": 1796442764.126659}
+{"event": "worker_claim", "time": 1796442764.7225022, "request_id": "53941F70F05F11F19D157FFE6A007141", "claimed_at": 1796442764.128503}
+{"event": "worker_claim", "time": 1796442764.7225058, "request_id": "53941F75F05F11F19D167FFE6A007141", "claimed_at": 1796442764.131529}
+{"event": "worker_claim", "time": 1796442764.7225096, "request_id": "53941F7AF05F11F19D177FFE6A007141", "claimed_at": 1796442764.133383}
+{"event": "worker_claim", "time": 1796442764.7225134, "request_id": "53941F7FF05F11F19D187FFE6A007141", "claimed_at": 1796442764.136366}
+{"event": "worker_claim", "time": 1796442764.722517, "request_id": "53941F85F05F11F19D197FFE6A007141", "claimed_at": 1796442764.13798}
+{"event": "worker_claim", "time": 1796442764.7225218, "request_id": "53941F8AF05F11F19D1A7FFE6A007141", "claimed_at": 1796442764.140331}
+{"event": "worker_claim", "time": 1796442764.7225256, "request_id": "53941F8FF05F11F19D1B7FFE6A007141", "claimed_at": 1796442764.142925}
+{"event": "worker_claim", "time": 1796442764.7225296, "request_id": "53941F94F05F11F19D1C7FFE6A007141", "claimed_at": 1796442764.145574}
+{"event": "worker_claim", "time": 1796442764.7225335, "request_id": "53941F99F05F11F19D1D7FFE6A007141", "claimed_at": 1796442764.147413}
+{"event": "worker_claim", "time": 1796442764.722537, "request_id": "53941F9EF05F11F19D1E7FFE6A007141", "claimed_at": 1796442764.15046}
+{"event": "worker_claim", "time": 1796442764.7225409, "request_id": "53941FA3F05F11F19D1F7FFE6A007141", "claimed_at": 1796442764.1526}
+{"event": "worker_claim", "time": 1796442764.7225444, "request_id": "53941FA8F05F11F19D207FFE6A007141", "claimed_at": 1796442764.155399}
+{"event": "worker_claim", "time": 1796442764.7225482, "request_id": "53941FADF05F11F19D217FFE6A007141", "claimed_at": 1796442764.157462}
+{"event": "worker_claim", "time": 1796442764.722552, "request_id": "53941FB2F05F11F19D227FFE6A007141", "claimed_at": 1796442764.159903}
+{"event": "worker_claim", "time": 1796442764.7225559, "request_id": "53AF9F4FF05F11F19DB17FFE6A007141", "claimed_at": 1796442764.18465}
+{"event": "worker_claim", "time": 1796442764.7225597, "request_id": "53AF9FBFF05F11F19DB27FFE6A007141", "claimed_at": 1796442764.187685}
+{"event": "worker_claim", "time": 1796442764.7225633, "request_id": "53AF9FCCF05F11F19DB37FFE6A007141", "claimed_at": 1796442764.192798}
+{"event": "worker_claim", "time": 1796442764.7225673, "request_id": "53AF9FD4F05F11F19DB47FFE6A007141", "claimed_at": 1796442764.194792}
+{"event": "worker_claim", "time": 1796442764.722571, "request_id": "53AF9FDBF05F11F19DB57FFE6A007141", "claimed_at": 1796442764.198559}
+{"event": "worker_claim", "time": 1796442764.722575, "request_id": "53AF9FE1F05F11F19DB67FFE6A007141", "claimed_at": 1796442764.200024}
+{"event": "worker_claim", "time": 1796442764.7225788, "request_id": "53AF9FE7F05F11F19DB77FFE6A007141", "claimed_at": 1796442764.204179}
+{"event": "worker_claim", "time": 1796442764.7225823, "request_id": "53AF9FEDF05F11F19DB87FFE6A007141", "claimed_at": 1796442764.206309}
+{"event": "worker_claim", "time": 1796442764.7225862, "request_id": "53AF9FF3F05F11F19DB97FFE6A007141", "claimed_at": 1796442764.209144}
+{"event": "worker_claim", "time": 1796442764.7225897, "request_id": "53AF9FF9F05F11F19DBA7FFE6A007141", "claimed_at": 1796442764.212491}
+{"event": "worker_claim", "time": 1796442764.7225935, "request_id": "53AFA000F05F11F19DBB7FFE6A007141", "claimed_at": 1796442764.215235}
+{"event": "worker_claim", "time": 1796442764.7225974, "request_id": "53AFA006F05F11F19DBC7FFE6A007141", "claimed_at": 1796442764.216602}
+{"event": "worker_claim", "time": 1796442764.722601, "request_id": "53AFA00DF05F11F19DBD7FFE6A007141", "claimed_at": 1796442764.220667}
+{"event": "worker_claim", "time": 1796442764.7226048, "request_id": "53AFA012F05F11F19DBE7FFE6A007141", "claimed_at": 1796442764.223578}
+{"event": "worker_claim", "time": 1796442764.7226086, "request_id": "53AFA019F05F11F19DBF7FFE6A007141", "claimed_at": 1796442764.225756}
+{"event": "worker_claim", "time": 1796442764.7226124, "request_id": "53AFA01EF05F11F19DC07FFE6A007141", "claimed_at": 1796442764.228468}
+{"event": "worker_claim", "time": 1796442764.722616, "request_id": "53AFA024F05F11F19DC17FFE6A007141", "claimed_at": 1796442764.232344}
+{"event": "worker_claim", "time": 1796442764.72262, "request_id": "53AFA02BF05F11F19DC27FFE6A007141", "claimed_at": 1796442764.234567}
+{"event": "worker_claim", "time": 1796442764.7226236, "request_id": "53AFA030F05F11F19DC37FFE6A007141", "claimed_at": 1796442764.23775}
+{"event": "worker_claim", "time": 1796442764.7226274, "request_id": "53AFA037F05F11F19DC47FFE6A007141", "claimed_at": 1796442764.239495}
+{"event": "worker_claim", "time": 1796442764.7226312, "request_id": "53AFA03EF05F11F19DC57FFE6A007141", "claimed_at": 1796442764.24281}
+{"event": "worker_claim", "time": 1796442764.722636, "request_id": "53AFA044F05F11F19DC67FFE6A007141", "claimed_at": 1796442764.24488}
+{"event": "worker_claim", "time": 1796442764.72264, "request_id": "53AFA04AF05F11F19DC77FFE6A007141", "claimed_at": 1796442764.247979}
+{"event": "worker_claim", "time": 1796442764.7226436, "request_id": "53AFA050F05F11F19DC87FFE6A007141", "claimed_at": 1796442764.249934}
+{"event": "worker_claim", "time": 1796442764.7226477, "request_id": "53AFA057F05F11F19DC97FFE6A007141", "claimed_at": 1796442764.253466}
+{"event": "worker_claim", "time": 1796442764.7226515, "request_id": "53AFA05CF05F11F19DCA7FFE6A007141", "claimed_at": 1796442764.255417}
+{"event": "worker_claim", "time": 1796442764.7226553, "request_id": "53AFA062F05F11F19DCB7FFE6A007141", "claimed_at": 1796442764.258079}
+{"event": "worker_claim", "time": 1796442764.722659, "request_id": "53AFA068F05F11F19DCC7FFE6A007141", "claimed_at": 1796442764.261311}
+{"event": "worker_claim", "time": 1796442764.7226627, "request_id": "53AFA06EF05F11F19DCD7FFE6A007141", "claimed_at": 1796442764.263198}
+{"event": "worker_claim", "time": 1796442764.7226665, "request_id": "53AFA074F05F11F19DCE7FFE6A007141", "claimed_at": 1796442764.265988}
+{"event": "worker_claim", "time": 1796442764.7226703, "request_id": "53AFA079F05F11F19DCF7FFE6A007141", "claimed_at": 1796442764.267679}
+{"event": "worker_claim", "time": 1796442764.7226741, "request_id": "53AFA07FF05F11F19DD07FFE6A007141", "claimed_at": 1796442764.270774}
+{"event": "worker_claim", "time": 1796442764.7226777, "request_id": "53AFA085F05F11F19DD17FFE6A007141", "claimed_at": 1796442764.272784}
+{"event": "worker_claim", "time": 1796442764.7226815, "request_id": "53AFA08BF05F11F19DD27FFE6A007141", "claimed_at": 1796442764.27543}
+{"event": "worker_claim", "time": 1796442764.7226853, "request_id": "53AFA091F05F11F19DD37FFE6A007141", "claimed_at": 1796442764.278296}
+{"event": "worker_claim", "time": 1796442764.7226894, "request_id": "53AFA096F05F11F19DD47FFE6A007141", "claimed_at": 1796442764.281762}
+{"event": "worker_claim", "time": 1796442764.722693, "request_id": "53AFA09CF05F11F19DD57FFE6A007141", "claimed_at": 1796442764.283987}
+{"event": "worker_claim", "time": 1796442764.7226968, "request_id": "53AFA0A2F05F11F19DD67FFE6A007141", "claimed_at": 1796442764.287064}
+{"event": "worker_claim", "time": 1796442764.7227004, "request_id": "53AFA0A8F05F11F19DD77FFE6A007141", "claimed_at": 1796442764.289582}
+{"event": "worker_claim", "time": 1796442764.7227042, "request_id": "53AFA0AEF05F11F19DD87FFE6A007141", "claimed_at": 1796442764.293448}
+{"event": "worker_claim", "time": 1796442764.722708, "request_id": "53AFA0B4F05F11F19DD97FFE6A007141", "claimed_at": 1796442764.296018}
+{"event": "worker_claim", "time": 1796442764.7227118, "request_id": "53AFA0B9F05F11F19DDA7FFE6A007141", "claimed_at": 1796442764.299631}
+{"event": "worker_claim", "time": 1796442764.7227154, "request_id": "53AFA0BFF05F11F19DDB7FFE6A007141", "claimed_at": 1796442764.30162}
+{"event": "worker_claim", "time": 1796442764.7227192, "request_id": "53AFA0C5F05F11F19DDC7FFE6A007141", "claimed_at": 1796442764.30473}
+{"event": "worker_claim", "time": 1796442764.722723, "request_id": "53AFA0CBF05F11F19DDD7FFE6A007141", "claimed_at": 1796442764.307834}
+{"event": "worker_claim", "time": 1796442764.7227266, "request_id": "53AFA0D1F05F11F19DDE7FFE6A007141", "claimed_at": 1796442764.310078}
+{"event": "worker_claim", "time": 1796442764.7227304, "request_id": "53AFA0D7F05F11F19DDF7FFE6A007141", "claimed_at": 1796442764.313537}
+{"event": "worker_claim", "time": 1796442764.722734, "request_id": "53AFA0DCF05F11F19DE07FFE6A007141", "claimed_at": 1796442764.316523}
+{"event": "worker_claim", "time": 1796442764.722738, "request_id": "53AFA0E2F05F11F19DE17FFE6A007141", "claimed_at": 1796442764.320742}
+{"event": "worker_claim", "time": 1796442764.7227418, "request_id": "53AFA0E8F05F11F19DE27FFE6A007141", "claimed_at": 1796442764.323229}
+{"event": "worker_claim", "time": 1796442764.7227457, "request_id": "53AFA0EDF05F11F19DE37FFE6A007141", "claimed_at": 1796442764.327929}
+{"event": "worker_claim", "time": 1796442764.7227507, "request_id": "53AFA0F3F05F11F19DE47FFE6A007141", "claimed_at": 1796442764.330494}
+{"event": "worker_claim", "time": 1796442764.7227545, "request_id": "53AFA0F9F05F11F19DE57FFE6A007141", "claimed_at": 1796442764.334004}
+{"event": "worker_claim", "time": 1796442764.7227583, "request_id": "53AFA0FFF05F11F19DE67FFE6A007141", "claimed_at": 1796442764.336204}
+{"event": "worker_claim", "time": 1796442764.7227619, "request_id": "53AFA104F05F11F19DE77FFE6A007141", "claimed_at": 1796442764.340892}
+{"event": "worker_claim", "time": 1796442764.722766, "request_id": "53AFA10AF05F11F19DE87FFE6A007141", "claimed_at": 1796442764.34295}
+{"event": "worker_claim", "time": 1796442764.7227697, "request_id": "53AFA110F05F11F19DE97FFE6A007141", "claimed_at": 1796442764.347324}
+{"event": "worker_claim", "time": 1796442764.7227736, "request_id": "53AFA115F05F11F19DEA7FFE6A007141", "claimed_at": 1796442764.349657}
+{"event": "worker_claim", "time": 1796442764.7227771, "request_id": "53AFA11BF05F11F19DEB7FFE6A007141", "claimed_at": 1796442764.352782}
+{"event": "worker_claim", "time": 1796442764.722781, "request_id": "53AFA121F05F11F19DEC7FFE6A007141", "claimed_at": 1796442764.354899}
+{"event": "worker_claim", "time": 1796442764.7227848, "request_id": "53AFA127F05F11F19DED7FFE6A007141", "claimed_at": 1796442764.358789}
+{"event": "worker_claim", "time": 1796442764.7227883, "request_id": "53AFA12CF05F11F19DEE7FFE6A007141", "claimed_at": 1796442764.361157}
+{"event": "worker_claim", "time": 1796442764.7227921, "request_id": "53AFA132F05F11F19DEF7FFE6A007141", "claimed_at": 1796442764.364887}
+{"event": "worker_claim", "time": 1796442764.7227957, "request_id": "53AFA138F05F11F19DF07FFE6A007141", "claimed_at": 1796442764.367588}
+{"event": "worker_claim", "time": 1796442764.7227995, "request_id": "53CE95E6F05F11F19EA57FFE6A007141", "claimed_at": 1796442764.389227}
+{"event": "worker_claim", "time": 1796442764.7228034, "request_id": "53CE963EF05F11F19EA67FFE6A007141", "claimed_at": 1796442764.392268}
+{"event": "worker_claim", "time": 1796442764.722807, "request_id": "53CE964DF05F11F19EA77FFE6A007141", "claimed_at": 1796442764.397372}
+{"event": "worker_claim", "time": 1796442764.722811, "request_id": "53CE9657F05F11F19EA87FFE6A007141", "claimed_at": 1796442764.400531}
+{"event": "worker_claim", "time": 1796442764.7228148, "request_id": "53CE965FF05F11F19EA97FFE6A007141", "claimed_at": 1796442764.404353}
+{"event": "worker_claim", "time": 1796442764.7228186, "request_id": "53CE9667F05F11F19EAA7FFE6A007141", "claimed_at": 1796442764.407361}
+{"event": "worker_claim", "time": 1796442764.7228222, "request_id": "53CE966EF05F11F19EAB7FFE6A007141", "claimed_at": 1796442764.412159}
+{"event": "worker_claim", "time": 1796442764.722826, "request_id": "53CE9676F05F11F19EAC7FFE6A007141", "claimed_at": 1796442764.415599}
+{"event": "worker_claim", "time": 1796442764.7228298, "request_id": "53CE967DF05F11F19EAD7FFE6A007141", "claimed_at": 1796442764.420273}
+{"event": "worker_claim", "time": 1796442764.7228336, "request_id": "53CE9684F05F11F19EAE7FFE6A007141", "claimed_at": 1796442764.423517}
+{"event": "worker_claim", "time": 1796442764.7228372, "request_id": "53CE968BF05F11F19EAF7FFE6A007141", "claimed_at": 1796442764.429667}
+{"event": "worker_claim", "time": 1796442764.722841, "request_id": "53CE9693F05F11F19EB07FFE6A007141", "claimed_at": 1796442764.432857}
+{"event": "worker_claim", "time": 1796442764.7228448, "request_id": "53CE969AF05F11F19EB17FFE6A007141", "claimed_at": 1796442764.438875}
+{"event": "worker_claim", "time": 1796442764.7228484, "request_id": "53CE96A1F05F11F19EB27FFE6A007141", "claimed_at": 1796442764.44502}
+{"event": "worker_claim", "time": 1796442764.7228525, "request_id": "53CE96A9F05F11F19EB37FFE6A007141", "claimed_at": 1796442764.449301}
+{"event": "worker_claim", "time": 1796442764.722856, "request_id": "53CE96B0F05F11F19EB47FFE6A007141", "claimed_at": 1796442764.454682}
+{"event": "worker_claim", "time": 1796442764.7228599, "request_id": "53CE96B7F05F11F19EB57FFE6A007141", "claimed_at": 1796442764.457488}
+{"event": "worker_claim", "time": 1796442764.7228665, "request_id": "53CE96BEF05F11F19EB67FFE6A007141", "claimed_at": 1796442764.463265}
+{"event": "worker_claim", "time": 1796442764.7228706, "request_id": "53CE96C5F05F11F19EB77FFE6A007141", "claimed_at": 1796442764.466102}
+{"event": "worker_claim", "time": 1796442764.7228744, "request_id": "53CE96CCF05F11F19EB87FFE6A007141", "claimed_at": 1796442764.471217}
+{"event": "worker_claim", "time": 1796442764.722878, "request_id": "53CE96D3F05F11F19EB97FFE6A007141", "claimed_at": 1796442764.474118}
+{"event": "worker_claim", "time": 1796442764.7228818, "request_id": "53CE96DAF05F11F19EBA7FFE6A007141", "claimed_at": 1796442764.478458}
+{"event": "worker_claim", "time": 1796442764.7228856, "request_id": "53CE96E1F05F11F19EBB7FFE6A007141", "claimed_at": 1796442764.480835}
+{"event": "worker_claim", "time": 1796442764.7228894, "request_id": "53CE96E8F05F11F19EBC7FFE6A007141", "claimed_at": 1796442764.485958}
+{"event": "worker_claim", "time": 1796442764.722893, "request_id": "53CE96EFF05F11F19EBD7FFE6A007141", "claimed_at": 1796442764.48915}
+{"event": "worker_claim", "time": 1796442764.7228968, "request_id": "53CE96F6F05F11F19EBE7FFE6A007141", "claimed_at": 1796442764.494749}
+{"event": "worker_claim", "time": 1796442764.7229006, "request_id": "53CE96FDF05F11F19EBF7FFE6A007141", "claimed_at": 1796442764.498166}
+{"event": "worker_claim", "time": 1796442764.7229047, "request_id": "53CE9704F05F11F19EC07FFE6A007141", "claimed_at": 1796442764.502703}
+{"event": "worker_claim", "time": 1796442764.7229085, "request_id": "53CE970BF05F11F19EC17FFE6A007141", "claimed_at": 1796442764.506591}
+{"event": "worker_claim", "time": 1796442764.722912, "request_id": "53CE9712F05F11F19EC27FFE6A007141", "claimed_at": 1796442764.511609}
+{"event": "worker_claim", "time": 1796442764.722916, "request_id": "53CE971AF05F11F19EC37FFE6A007141", "claimed_at": 1796442764.514583}
+{"event": "worker_claim", "time": 1796442764.7229197, "request_id": "53CE9720F05F11F19EC47FFE6A007141", "claimed_at": 1796442764.518096}
+{"event": "worker_claim", "time": 1796442764.7229233, "request_id": "53CE9727F05F11F19EC57FFE6A007141", "claimed_at": 1796442764.521263}
+{"event": "worker_claim", "time": 1796442764.722927, "request_id": "53CE972EF05F11F19EC67FFE6A007141", "claimed_at": 1796442764.526176}
+{"event": "worker_claim", "time": 1796442764.722931, "request_id": "53CE9735F05F11F19EC77FFE6A007141", "claimed_at": 1796442764.529376}
+{"event": "worker_claim", "time": 1796442764.722935, "request_id": "53CE973CF05F11F19EC87FFE6A007141", "claimed_at": 1796442764.534483}
+{"event": "worker_claim", "time": 1796442764.7229388, "request_id": "53CE9743F05F11F19EC97FFE6A007141", "claimed_at": 1796442764.537587}
+{"event": "worker_claim", "time": 1796442764.7229428, "request_id": "53CE974AF05F11F19ECA7FFE6A007141", "claimed_at": 1796442764.543305}
+{"event": "worker_claim", "time": 1796442764.7229464, "request_id": "53CE9751F05F11F19ECB7FFE6A007141", "claimed_at": 1796442764.546638}
+{"event": "worker_claim", "time": 1796442764.7229502, "request_id": "53CE9758F05F11F19ECC7FFE6A007141", "claimed_at": 1796442764.55115}
+{"event": "worker_claim", "time": 1796442764.722954, "request_id": "53CE975FF05F11F19ECD7FFE6A007141", "claimed_at": 1796442764.554453}
+{"event": "worker_claim", "time": 1796442764.7229576, "request_id": "53CE9766F05F11F19ECE7FFE6A007141", "claimed_at": 1796442764.55886}
+{"event": "worker_claim", "time": 1796442764.7229614, "request_id": "53CE976CF05F11F19ECF7FFE6A007141", "claimed_at": 1796442764.561935}
+{"event": "worker_claim", "time": 1796442764.7229652, "request_id": "53CE9773F05F11F19ED07FFE6A007141", "claimed_at": 1796442764.566842}
+{"event": "worker_claim", "time": 1796442764.722969, "request_id": "53CE977AF05F11F19ED17FFE6A007141", "claimed_at": 1796442764.57026}
+{"event": "worker_claim", "time": 1796442764.7229729, "request_id": "53CE9781F05F11F19ED27FFE6A007141", "claimed_at": 1796442764.5744}
+{"event": "worker_claim", "time": 1796442764.7229767, "request_id": "53CE9788F05F11F19ED37FFE6A007141", "claimed_at": 1796442764.577321}
+{"event": "worker_claim", "time": 1796442764.7229817, "request_id": "53CE978FF05F11F19ED47FFE6A007141", "claimed_at": 1796442764.58162}
+{"event": "worker_claim", "time": 1796442764.7229857, "request_id": "53CE9796F05F11F19ED57FFE6A007141", "claimed_at": 1796442764.584665}
+{"event": "worker_claim", "time": 1796442764.7229893, "request_id": "53CE979DF05F11F19ED67FFE6A007141", "claimed_at": 1796442764.589317}
+{"event": "worker_claim", "time": 1796442764.7229931, "request_id": "53CE97A4F05F11F19ED77FFE6A007141", "claimed_at": 1796442764.592997}
+{"event": "worker_claim", "time": 1796442764.722997, "request_id": "53CE97AAF05F11F19ED87FFE6A007141", "claimed_at": 1796442764.598221}
+{"event": "worker_claim", "time": 1796442764.7230008, "request_id": "53CE97B2F05F11F19ED97FFE6A007141", "claimed_at": 1796442764.601574}
+{"event": "worker_claim", "time": 1796442764.7230046, "request_id": "53CE97B9F05F11F19EDA7FFE6A007141", "claimed_at": 1796442764.607768}
+{"event": "worker_claim", "time": 1796442764.7230084, "request_id": "53CE97C0F05F11F19EDB7FFE6A007141", "claimed_at": 1796442764.611363}
+{"event": "worker_claim", "time": 1796442764.7230124, "request_id": "53CE97C6F05F11F19EDC7FFE6A007141", "claimed_at": 1796442764.617414}
+{"event": "worker_claim", "time": 1796442764.723016, "request_id": "53CE97CDF05F11F19EDD7FFE6A007141", "claimed_at": 1796442764.620769}
+{"event": "worker_claim", "time": 1796442764.7230198, "request_id": "53CE97D4F05F11F19EDE7FFE6A007141", "claimed_at": 1796442764.627449}
+{"event": "worker_claim", "time": 1796442764.7230237, "request_id": "53CE97DBF05F11F19EDF7FFE6A007141", "claimed_at": 1796442764.630375}
+{"event": "worker_claim", "time": 1796442764.7230275, "request_id": "53CE97E2F05F11F19EE07FFE6A007141", "claimed_at": 1796442764.636478}
+{"event": "worker_claim", "time": 1796442764.723047, "request_id": "53CE97E9F05F11F19EE17FFE6A007141", "claimed_at": 1796442764.639026}
+{"event": "worker_claim", "time": 1796442764.723051, "request_id": "53CE97F0F05F11F19EE27FFE6A007141", "claimed_at": 1796442764.64443}
+{"event": "worker_claim", "time": 1796442764.723055, "request_id": "53CE97F6F05F11F19EE37FFE6A007141", "claimed_at": 1796442764.647913}
+{"event": "worker_claim", "time": 1796442764.7230587, "request_id": "53CE97FDF05F11F19EE47FFE6A007141", "claimed_at": 1796442764.653015}
+{"event": "C3_pass", "time": 1796442764.7230628}
+{"event": "db_stopped", "time": 1796442764.7917073, "code": -9}
