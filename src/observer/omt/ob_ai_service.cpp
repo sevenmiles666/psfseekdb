@@ -43,7 +43,7 @@ namespace
 {
 
 static const int64_t AI_WORKER_RECOVERY_SCAN_US = 60 * 1000 * 1000;
-static const int64_t AI_WORKER_BUSY_US = 10 * 1000;
+static const int64_t AI_WORKER_BUSY_US = 2 * 1000;
 static const int64_t AI_WORKER_LEASE_SECONDS = 300;
 static const int64_t AI_WORKER_MIN_THREAD_COUNT = 1;
 static const int64_t AI_WORKER_MAX_THREAD_COUNT = 64;
