@@ -1,0 +1,33 @@
+Logs and results: /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-m2yls8ji
+Started seekdb (PID 333522)
+Started mock (PID 333523)
+Waiting for Mock AI...
+Mock AI ready (1s)
+Waiting for seekdb SQL...
+seekdb SQL ready (1s)
+Started adapter (PID 333632)
+Waiting for adapter...
+adapter ready (5s)
+Started throughput (PID 333743)
+Starting benchmark ... 10s elapsed
+Starting benchmark ... 20s elapsed
+Starting benchmark ... 30s elapsed
+Starting benchmark ... 40s elapsed
+Starting benchmark ... 50s elapsed
+Starting benchmark ... 60s elapsed
+Starting benchmark ... 70s elapsed
+Starting benchmark ... 80s elapsed
+Starting benchmark ... 90s elapsed
+Starting benchmark ... 100s elapsed
+Starting benchmark ... 110s elapsed
+Starting benchmark ... 120s elapsed
+Starting benchmark ... 130s elapsed
+Starting benchmark ... 140s elapsed
+Starting benchmark ... 150s elapsed
+Starting benchmark ... 160s elapsed
+Starting benchmark ... 170s elapsed
+[sql] {"concurrency": 1, "qps": 245.66666666666666, "query_p99_ms": 12.646850998862647, "sql_p99_ms": 11.688205999234924, "errors": 0, "seekdb_cores": 0.8862316804533583, "client_cores": 0.075064097}
+[sql] {"concurrency": 2, "qps": 373.5, "query_p99_ms": 15.543952998996247, "sql_p99_ms": 14.594557000236819, "errors": 0, "seekdb_cores": 1.7150932736586801, "client_cores": 0.15158258}
+[sql] {"concurrency": 4, "qps": 515.8333333333334, "query_p99_ms": 21.56170399939583, "sql_p99_ms": 20.051212999533163, "errors": 0, "seekdb_cores": 3.2560306104081342, "client_cores": 0.31897379783333335}
+[sql] {"concurrency": 8, "qps": 638.3333333333334, "query_p99_ms": 40.78027099967585, "sql_p99_ms": 38.72068599957856, "errors": 0, "seekdb_cores": 5.008726982752784, "client_cores": 0.43314001333333335}
+Benchmark exit 0; results in /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-m2yls8ji/benchmark

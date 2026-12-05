@@ -1,0 +1,6 @@
+{
+  "rounds": 1,
+  "aggregation": "single_round",
+  "scoring_mode": "qps_sum",
+  "query_load": "closed_loop"
+}

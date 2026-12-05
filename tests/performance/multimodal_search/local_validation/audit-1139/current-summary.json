@@ -1,0 +1,62 @@
+[
+  {
+    "run": "research/finals-self-test/audit-1139/current/original",
+    "dataset_checksum": "10cddcc72b724dece49000963b6aa607781364920c2b12a10ae87fd345a8d8bd",
+    "searches_checksum": "7626bb51c9459b8f789f927d3868de33b3449101604c4a59e311a94e45ce9730",
+    "load": "closed_loop",
+    "passed": true,
+    "score": 80.0,
+    "scenarios": {
+      "static": {
+        "query_qps": 44.85,
+        "query_p99_ms": 1539.3231739999464,
+        "request_errors": 0,
+        "query_error_rate": 0.0,
+        "queries_offered": 961,
+        "queries_completed_in_window": 897,
+        "query_unfinished_rate": 0.06659729448491156,
+        "writes_offered": 0,
+        "commits": 0,
+        "ready_probes": 0,
+        "commit_p99_ms": null,
+        "ready_p99_ms": null,
+        "min_recall": 1.0,
+        "min_ndcg": 1.0,
+        "qualified_quality_buckets": 48,
+        "audit_checked_queries": 1355,
+        "audit_violations": 0,
+        "backlog_peak": 0,
+        "mean_cores": {
+          "adapter": 2.714,
+          "seekdb": 0.261,
+          "throughput": 2.8
+        }
+      },
+      "update": {
+        "query_qps": 35.15,
+        "query_p99_ms": 1935.1961550000851,
+        "request_errors": 0,
+        "query_error_rate": 0.0,
+        "queries_offered": 767,
+        "queries_completed_in_window": 703,
+        "query_unfinished_rate": 0.08344198174706649,
+        "writes_offered": 20,
+        "commits": 20,
+        "ready_probes": 10,
+        "commit_p99_ms": 1438.9980380001361,
+        "ready_p99_ms": 962.5252440000622,
+        "min_recall": 1.0,
+        "min_ndcg": 1.0,
+        "qualified_quality_buckets": 48,
+        "audit_checked_queries": 1161,
+        "audit_violations": 0,
+        "backlog_peak": 2,
+        "mean_cores": {
+          "adapter": 2.899,
+          "seekdb": 0.483,
+          "throughput": 2.388
+        }
+      }
+    }
+  }
+]

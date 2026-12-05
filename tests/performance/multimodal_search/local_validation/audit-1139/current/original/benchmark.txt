@@ -1,0 +1,53 @@
+Logs and results: /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-ewqivb3z
+Started seekdb (PID 318119)
+Started mock (PID 318120)
+Waiting for Mock AI...
+Mock AI ready (1s)
+Waiting for seekdb SQL...
+seekdb SQL ready (1s)
+Started adapter (PID 318412)
+Waiting for adapter...
+adapter ready (5s)
+Started throughput (PID 318456)
+[static 1/1] Resetting dataset and waiting for AI/index readiness
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 10s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 20s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 30s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 40s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 50s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 60s elapsed
+[static 1/1] Resetting dataset and waiting for AI/index readiness ... 70s elapsed
+[static 1/1] Checkpoint 0/2: initial
+[static 1/1] Load window 1/2: 10.0s
+[static 1/1] Load window 1/2: 10.0s ... 10s elapsed
+  QPS=45.40, query P99=1519.3458659996395, commits=0/0
+[static 1/1] Checkpoint 1/2: static-1
+[static 1/1] Load window 2/2: 10.0s
+[static 1/1] Load window 2/2: 10.0s ... 10s elapsed
+  QPS=44.30, query P99=1541.3600629999564, commits=0/0
+[static 1/1] Checkpoint 2/2: static-2
+[static 1/1] Round finished: passed=True; reasons=[]
+[update 1/1] Resetting dataset and waiting for AI/index readiness
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 10s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 20s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 30s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 40s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 50s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 60s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 70s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 80s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 90s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 100s elapsed
+[update 1/1] Resetting dataset and waiting for AI/index readiness ... 110s elapsed
+[update 1/1] Checkpoint 0/2: initial
+[update 1/1] Load window 1/2: 10.0s
+[update 1/1] Load window 1/2: 10.0s ... 10s elapsed
+  QPS=33.30, query P99=1936.1229289988842, commits=10/10
+[update 1/1] Checkpoint 1/2: update-1
+[update 1/1] Load window 2/2: 10.0s
+[update 1/1] Load window 2/2: 10.0s ... 10s elapsed
+  QPS=37.00, query P99=1824.112510001214, commits=10/10
+[update 1/1] Checkpoint 2/2: update-2
+[update 1/1] Round finished: passed=True; reasons=[]
+{"rounds_requested": 1, "aggregation": "single_round", "scoring_mode": "qps_sum", "score": 80.0, "scenarios": {"static": {"passed": true, "rounds_completed": 1, "query_qps": 44.85, "p99_ms": 1539.3231739999464, "ready_p99_ms": null, "score": 44.85, "query_error_rate": 0.0, "unfinished_query_rate": 0.06659729448491156, "resource_peaks": {"rss_bytes": 465027072, "backlog": 0, "oldest_task_age_seconds": 0}, "reasons": []}, "update": {"passed": true, "rounds_completed": 1, "query_qps": 35.15, "p99_ms": 1935.1961550000851, "ready_p99_ms": 962.5252440000622, "score": 35.15, "query_error_rate": 0.0, "unfinished_query_rate": 0.08344198174706649, "resource_peaks": {"rss_bytes": 502718464, "backlog": 2, "oldest_task_age_seconds": 0.0754}, "reasons": []}}, "performance_passed": true, "contest_passed": false, "note": "Performance rank is static QPS + update QPS after both scenarios pass."}
+Benchmark exit 0; results in /data/seekdb-final-c41d1c5005/.local-tmp/mm-stack-ewqivb3z/benchmark

@@ -1,0 +1,1032 @@
+{
+  "passed": true,
+  "buckets": {
+    "image_image/0.01pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "image_image/0.1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "image_image/1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "image_image/all": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "joint/0.01pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "joint/0.1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "joint/1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "joint/all": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_image/0.01pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_image/0.1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_image/1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_image/all": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_text/0.01pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_text/0.1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_text/1pct": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    },
+    "text_text/all": {
+      "queries": 8,
+      "recall_samples": 8,
+      "ndcg_samples": 8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "passed": true
+    }
+  },
+  "queries": [
+    {
+      "query_id": "text_image/all/0",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/all/1",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/all/2",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/all/3",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/all/4",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/all/5",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/all/6",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/all/7",
+      "bucket": "text_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/0",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/1",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/2",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/3",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/4",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/5",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/6",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/1pct/7",
+      "bucket": "text_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/0",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/1",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/2",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/3",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/4",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/5",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/6",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.1pct/7",
+      "bucket": "text_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/0",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/1",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/2",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/3",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/4",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/5",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/6",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_image/0.01pct/7",
+      "bucket": "text_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/0",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/1",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/2",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/3",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/4",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/5",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/6",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/all/7",
+      "bucket": "image_image/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/0",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/1",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/2",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/3",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/4",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/5",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/6",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/1pct/7",
+      "bucket": "image_image/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/0",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/1",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/2",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/3",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/4",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/5",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/6",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.1pct/7",
+      "bucket": "image_image/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/0",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/1",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/2",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/3",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/4",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/5",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/6",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "image_image/0.01pct/7",
+      "bucket": "image_image/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/0",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/1",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/2",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/3",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/4",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/5",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/6",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/all/7",
+      "bucket": "joint/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/0",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/1",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/2",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/3",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/4",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/5",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/6",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/1pct/7",
+      "bucket": "joint/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/0",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/1",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/2",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/3",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/4",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/5",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/6",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.1pct/7",
+      "bucket": "joint/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/0",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/1",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/2",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/3",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/4",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/5",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/6",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "joint/0.01pct/7",
+      "bucket": "joint/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/0",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/1",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/2",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/3",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/4",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/5",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/6",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/all/7",
+      "bucket": "text_text/all",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/0",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/1",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/2",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/3",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/4",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/5",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/6",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/1pct/7",
+      "bucket": "text_text/1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/0",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/1",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/2",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/3",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/4",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/5",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/6",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.1pct/7",
+      "bucket": "text_text/0.1pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/0",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/1",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/2",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/3",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/4",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/5",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/6",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    },
+    {
+      "query_id": "text_text/0.01pct/7",
+      "bucket": "text_text/0.01pct",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "problems": []
+    }
+  ],
+  "checkpoint_deadline_passed": true
+}

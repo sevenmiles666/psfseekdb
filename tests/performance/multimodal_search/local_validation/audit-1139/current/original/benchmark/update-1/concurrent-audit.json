@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checked_queries": 1161,
+  "violations": 0,
+  "scope": "candidates_and_results",
+  "scenario": "update",
+  "round": 1,
+  "evidence_chain": "3210e1d95774c4faf7e612765527abe60b424be8989f34e6d864cebd42a3650a"
+}

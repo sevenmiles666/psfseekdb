@@ -1,0 +1,27 @@
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py destroy --base-dir /data/seekdb-final-c41d1c5005/build/mm-focus-recovery-mysqltest-instance
+destroyed
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py start --binary /data/seekdb-final-c41d1c5005/build/final-artifacts/ai-recovery-only/seekdb --base-dir /data/seekdb-final-c41d1c5005/build/mm-focus-recovery-mysqltest-instance --port 2881
+started pid=317953
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py wait-ready --client /data/seekdb-final-c41d1c5005/deps/3rd/u01/obclient/bin/obclient --base-dir /data/seekdb-final-c41d1c5005/build/mm-focus-recovery-mysqltest-instance --host 127.0.0.1 --port 2881 --user root --timeout 600
+ready
++ /data/seekdb-final-c41d1c5005/deps/3rd/u01/obclient/bin/obclient -h 127.0.0.1 -P 2881 -uroot -A -c -Doceanbase < /data/seekdb-final-c41d1c5005/tools/deploy/init.sql
++ /data/seekdb-final-c41d1c5005/deps/3rd/u01/obclient/bin/obclient -h 127.0.0.1 -P 2881 -uroot -A -c -Dtest < /data/seekdb-final-c41d1c5005/tools/deploy/init_user.sql
+[ RUN      ] multimodal_search.ai_dependency_rollback
+[       OK ] multimodal_search.ai_dependency_rollback (0.440s)
+[ RUN      ] multimodal_search.file_import_formats
+[       OK ] multimodal_search.file_import_formats (0.109s)
+[ RUN      ] multimodal_search.filter_boundaries
+[       OK ] multimodal_search.filter_boundaries (0.030s)
+[ RUN      ] multimodal_search.rrf_reference
+[       OK ] multimodal_search.rrf_reference (0.026s)
+[ RUN      ] multimodal_search.typed_embedding_input
+[       OK ] multimodal_search.typed_embedding_input (0.397s)
+[ RUN      ] multimodal_search.vector_ann
+[       OK ] multimodal_search.vector_ann (1.104s)
+[ RUN      ] multimodal_search.vector_routes
+[       OK ] multimodal_search.vector_routes (0.025s)
+[ RUN      ] multimodal_search.vector_transaction
+[       OK ] multimodal_search.vector_transaction (0.028s)
++ /usr/bin/python3 /data/seekdb-final-c41d1c5005/tools/deploy/sdb.py destroy --base-dir /data/seekdb-final-c41d1c5005/build/mm-focus-recovery-mysqltest-instance
+destroyed
+slice 0 finished: cases=8, failed=0, success=True
