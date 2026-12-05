@@ -85,8 +85,8 @@ int ObSMConnectionCallback::init(ObSqlSockSession& sess, ObSMConnection& conn)
   } else {
     conn.autocommit_snapshot_ = autocommit;
     sess.sql_session_id_ = conn.sessid_;
-    LOG_INFO("sm conn init succ", K(conn.sessid_), K(sess.client_addr_),
-             K(autocommit));
+    LOG_DEBUG("sm conn init succ", K(conn.sessid_), K(sess.client_addr_),
+              K(autocommit));
   }
   return ret;
 }
@@ -97,7 +97,7 @@ static void sm_conn_unlock_runtime(ObSMConnection& conn)
     conn.runtime_->unlock();
     conn.is_runtime_locked_ = false;
     conn.runtime_ = NULL;
-    LOG_INFO("unlock session of runtime", K(conn.sessid_));
+    LOG_DEBUG("unlock session of runtime", K(conn.sessid_));
   }
 }
 
@@ -177,7 +177,11 @@ int ObSMConnectionCallback::on_disconnect(observer::ObSMConnection& conn)
       sess_info->set_mark_killed(true);
     }
   }
-  LOG_INFO("kill and revert session", K(conn.sessid_), K(ret));
+  if (OB_SUCC(ret)) {
+    LOG_DEBUG("kill and revert session", K(conn.sessid_));
+  } else {
+    LOG_INFO("kill and revert session failed", K(conn.sessid_), K(ret));
+  }
   return ret;
 }
 

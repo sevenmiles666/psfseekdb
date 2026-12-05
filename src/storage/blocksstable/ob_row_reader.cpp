@@ -392,14 +392,16 @@ int ObRowReader::read_memtable_row(
     const ObRowHeader *&row_header)
 {
   int ret = OB_SUCCESS;
-  if (OB_UNLIKELY(!read_info.is_valid() || read_info.get_request_count() > datum_row.get_capacity() || read_finished)) {
+  const bool read_info_valid = read_info.is_valid();
+  const int64_t request_count = read_info_valid ? read_info.get_request_count() : 0;
+  if (OB_UNLIKELY(!read_info_valid || request_count > datum_row.get_capacity() || read_finished)) {
     ret = OB_INVALID_ARGUMENT;
   } else if (OB_FAIL(setup_row(row_buf, row_len))) {
   } else {
-    datum_row.count_ = read_info.get_request_count();
+    datum_row.count_ = request_count;
     int64_t store_idx = 0;
     const ObColumnIndexArray &cols_index = read_info.get_memtable_columns_index();
-    for (int i = 0; OB_SUCC(ret) && i < read_info.get_request_count(); ++i) {
+    for (int64_t i = 0; OB_SUCC(ret) && i < request_count; ++i) {
       if (!nop_bitmap.test(i)) { // is_nop, read current cell
       } else  {
         store_idx = cols_index.at(i);

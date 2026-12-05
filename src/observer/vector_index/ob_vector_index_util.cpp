@@ -1274,8 +1274,8 @@ int ObVectorIndexUtil::check_distance_algorithm_match(
           if (OB_FAIL(parser_params_from_string(index_schema->get_index_params(), index_type, index_param))) {
           } else {
             is_match = is_expr_type_and_distance_algorithm_match(type, index_param.dist_algorithm_);
-            LOG_INFO("has finish finding index according to column_name and check expr match",
-              K(is_match), K(type), K(index_param.dist_algorithm_));
+            LOG_DEBUG("has finish finding index according to column_name and check expr match",
+                      K(is_match), K(type), K(index_param.dist_algorithm_));
           }
         }
       }
@@ -6059,7 +6059,7 @@ int ObVectorIndexUtil::set_vector_index_param(const ObTableSchema *&vec_index_sc
         vec_extra_info.is_hnsw_vec_scan()
         && (! vec_extra_info.is_hnsw_bq_scan() || vec_extra_info.is_hybrid_index())
         &&!stmt->is_contain_vector_origin_distance_calc()) {
-      FLOG_INFO("distance needn't calc", K(ret));
+      LOG_DEBUG("distance needn't calc", K(ret));
       vector_expr->add_flag(IS_CUT_CALC_EXPR);
     }
   }

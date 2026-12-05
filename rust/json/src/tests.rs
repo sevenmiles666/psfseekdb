@@ -2176,11 +2176,13 @@ fn native_aggregate_preserves_signed_width_thresholds() {
 #[test]
 fn containment_rejects_binary_cycles() {
     let cyclic = BinaryDocument::new([7, 0, 1, 6, 0, 7]).unwrap();
-    let candidate = BinaryDocument::new(parse_binary(b"1", Default::default()).unwrap()).unwrap();
-    assert!(matches!(
-        crate::compare::contains(cyclic.root().unwrap(), candidate.root().unwrap()),
-        Err(crate::CompareError::Binary(error)) if error.kind == BinaryErrorKind::InvalidDepth
-    ));
+    for text in [b"1".as_slice(), br#""needle""#] {
+        let candidate = BinaryDocument::new(parse_binary(text, Default::default()).unwrap()).unwrap();
+        assert!(matches!(
+            crate::compare::contains(cyclic.root().unwrap(), candidate.root().unwrap()),
+            Err(crate::CompareError::Binary(error)) if error.kind == BinaryErrorKind::InvalidDepth
+        ));
+    }
 }
 
 #[test]
@@ -2214,6 +2216,23 @@ fn containment_preserves_nested_search_and_empty_object_semantics() {
         .contains(&query(r#"{"a":1,"b":{"x":2}}"#), None).unwrap().unwrap());
     assert!(!query(r#"{"b":{}}"#)
         .contains(&query(r#"{"b":{"x":2}}"#), None).unwrap().unwrap());
+}
+
+#[test]
+fn containment_matches_string_arrays_and_resumes_at_nested_values() {
+    let query = |text: &str| Query::from_text(text.as_bytes(), Default::default()).unwrap();
+    let needle = query(r#""部门:甲""#);
+    for (text, expected) in [
+        (r#""部门:甲""#, true),
+        (r#"["部门:乙","部门:甲",["部门:乙"]]"#, true),
+        (r#"[null,12,["部门:甲"]]"#, true),
+        (r#"["部门:乙",["部门:乙"],"部门:甲"]"#, true),
+        (r#"[{"group":"部门:甲"},"部门:乙"]"#, false),
+        (r#"["部门:乙","部门:丙"]"#, false),
+        ("[]", false),
+    ] {
+        assert_eq!(query(text).contains(&needle, None).unwrap(), Some(expected), "{text}");
+    }
 }
 
 #[test]

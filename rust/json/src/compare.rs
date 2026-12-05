@@ -186,7 +186,43 @@ fn contains_with_state<C: ScalarComparator>(
     }
     let mut active = std::collections::HashSet::new();
     let depth_bound = target.traversal_limit();
-    let mut tasks = vec![Task::Value(target, candidate, 0)];
+    let target_kind = target.json_type()?;
+    if !target_kind.is_container() {
+        *result = equal_with(target, candidate, scalar)?;
+        return Ok(());
+    }
+    let mut tasks = Vec::new();
+    if target_kind == JsonType::Array && candidate.json_type()? == JsonType::String {
+        let count = target.len()?;
+        let mut index = 0;
+        while index < count {
+            let child = target.value(index)?;
+            let child_kind = child.json_type()?;
+            if child_kind.is_container() {
+                break;
+            }
+            let matches = if child_kind == JsonType::String {
+                child.string_bytes()? == candidate.string_bytes()?
+            } else {
+                equal_with(child, candidate, scalar)?
+            };
+            if matches {
+                *result = true;
+                return Ok(());
+            }
+            index += 1;
+        }
+        if index == count {
+            return Ok(());
+        }
+        // Continue through the normal traversal once nested values require cycle checks.
+        let position = target.storage_offset();
+        active.insert(position);
+        tasks.push(Task::Leave(position));
+        tasks.push(Task::ArraySearch(target, candidate, 0, index, true, 0));
+    } else {
+        tasks.push(Task::Value(target, candidate, 0));
+    }
     while let Some(task) = tasks.pop() {
         match task {
             Task::Value(target, candidate, depth) => {

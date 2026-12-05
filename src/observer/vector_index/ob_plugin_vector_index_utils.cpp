@@ -1661,7 +1661,7 @@ int ObPluginVectorIndexUtils::get_vector_index_prefix_inner(const ObTableSchema 
                K(index_schema.get_index_type()), K(suffix_len));
     } else if (OB_SUCC(ret)) {
       prefix.assign_ptr(index_name.ptr(), table_name_len - suffix_len);
-      LOG_INFO("get_index_prefix", K(prefix), K(index_name));
+      LOG_DEBUG("get_index_prefix", K(prefix), K(index_name));
     }
   }
   return ret;
