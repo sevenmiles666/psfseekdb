@@ -13,6 +13,7 @@ import json
 import math
 import os
 from pathlib import Path
+from queue import Empty, Full, LifoQueue
 import re
 import threading
 import time
@@ -52,6 +53,16 @@ def identifier(value):
     if not re.fullmatch(r'[a-z][a-z0-9_]{0,40}', value):
         raise ValueError('invalid configured SQL identifier')
     return value
+
+
+class LocalConnection(pymysql.connections.Connection):
+    # Keep the driver's preferred TLS mode and reuse its default context.
+    default_tls_context = getattr(pymysql.connect(defer_connect=True), 'ctx', None)
+
+    def _create_ssl_ctx(self, options):
+        if options == {} and self.default_tls_context is not None:
+            return self.default_tls_context
+        return super()._create_ssl_ctx(options)
 
 
 class AdapterError(Exception):
@@ -113,6 +124,8 @@ class DatabaseAdapter:
         self.write_lock = threading.RLock()
         self.snapshot_lock = threading.Lock()
         self.audit_lock = threading.Lock()
+        # Retain at most one idle session per default benchmark query worker.
+        self.search_connections = LifoQueue(maxsize=32)
         self.lifecycle = threading.Condition()
         self.active = 0
         self.resetting = False
@@ -142,20 +155,54 @@ class DatabaseAdapter:
             raise AdapterError('registered file changed', 400)
         return path
 
-    @contextlib.contextmanager
-    def connection(self, database=True):
+    def open_connection(self, database=True):
         options = dict(self.dsn)
         if not database:
             options.pop('database')
-        conn = pymysql.connect(**options)
+        conn = LocalConnection(**options)
         try:
             self.sql(conn, "SET SESSION time_zone='+00:00'")
             self.sql(conn, "SET SESSION sql_mode='STRICT_ALL_TABLES'")
             self.sql(conn, 'SET SESSION ob_query_timeout=30000000')
             self.sql(conn, 'SET SESSION ob_trx_timeout=1800000000')
             self.sql(conn, 'SET SESSION TRANSACTION ISOLATION LEVEL REPEATABLE READ')
+        except BaseException:
+            conn.close()
+            raise
+        return conn
+
+    @contextlib.contextmanager
+    def connection(self, database=True):
+        conn = self.open_connection(database)
+        try:
             yield conn
         finally:
+            conn.close()
+
+    @contextlib.contextmanager
+    def search_connection(self):
+        try:
+            conn = self.search_connections.get_nowait()
+        except Empty:
+            conn = self.open_connection()
+        try:
+            yield conn
+        except BaseException:
+            if conn.open:
+                conn.close()
+            raise
+        else:
+            try:
+                self.search_connections.put_nowait(conn)
+            except Full:
+                conn.close()
+
+    def close_search_connections(self):
+        while True:
+            try:
+                conn = self.search_connections.get_nowait()
+            except Empty:
+                return
             conn.close()
 
     @staticmethod
@@ -264,11 +311,10 @@ class DatabaseAdapter:
                 rows = self.sql(saved['conn'], statement, args)
             snapshot_id = checkpoint
         else:
-            with self.connection() as conn:
-                self.snapshot(conn)
+            with self.search_connection() as conn:
+                # One read statement uses one snapshot across all routes and the legality check.
                 rows = self.sql(conn, statement, args)
                 snapshot_id = self.epoch + ':' + uuid.uuid4().hex
-                conn.rollback()
         violations = sum(row['legal'] != 1 for row in rows)
         with self.audit_lock:
             self.audit_queries += 1
@@ -938,6 +984,7 @@ class DatabaseAdapter:
                 self.resetting=True
             try:
                 with self.write_lock:
+                    self.close_search_connections()
                     return self.reset(body,identity)
             finally:
                 with self.lifecycle:
@@ -1031,8 +1078,10 @@ def main():
     print('Database adapter preflight PASSED',flush=True)
     if args.check:
         adapter.close_snapshots()
+        adapter.close_search_connections()
         return
     class Server(ThreadingHTTPServer):
+        request_queue_size = 128
         def service_actions(self):
             adapter.reap_snapshots()
 
@@ -1043,6 +1092,7 @@ def main():
     finally:
         server.server_close()
         adapter.close_snapshots()
+        adapter.close_search_connections()
 
 
 if __name__=='__main__':
