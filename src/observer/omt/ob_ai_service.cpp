@@ -49,6 +49,7 @@ static const int64_t AI_WORKER_MIN_THREAD_COUNT = 1;
 static const int64_t AI_WORKER_MAX_THREAD_COUNT = 64;
 static const int64_t AI_WORKER_MAX_RESULT_HEX_BYTES = 32 * 1024 * 1024;
 static const int64_t AI_WORKER_METADATA_QUERY_TIMEOUT_US = 1000 * 1000;
+static const int64_t AI_WORKER_STARTUP_RETRY_US = 1000 * 1000;
 
 static const char *AI_TASK_TABLE_ID = "table_id";
 static const char *AI_TASK_COLUMN_ID = "column_id";
@@ -204,6 +205,31 @@ int finish_ai_worker_transaction(observer::ObInnerSQLConnection &conn,
     if (OB_SUCCESS != rollback_ret) {
       LOG_WARN("failed to rollback AI worker transaction", K(rollback_ret),
                K(work_ret));
+    }
+  }
+  return ret;
+}
+
+int recover_ai_task_leases(observer::ObInnerSQLConnection &conn)
+{
+  int ret = OB_SUCCESS;
+  int64_t recovered = 0;
+  ObSqlString sql;
+  if (OB_FAIL(sql.append("UPDATE "))) {
+  } else if (OB_FAIL(append_ai_task_table(sql))) {
+  } else if (OB_FAIL(sql.append_fmt(
+                 " SET `%s` = %d, `%s` = NULL, `%s` = NOW(6), `%s` = NOW(6)"
+                 " WHERE `%s` = %d",
+                 AI_TASK_STATE, static_cast<int>(schema::AI_COLUMN_TASK_STATE_PENDING),
+                 AI_TASK_LEASE_TOKEN, AI_TASK_ELIGIBLE_TS, AI_TASK_GMT_MODIFIED,
+                 AI_TASK_STATE, static_cast<int>(schema::AI_COLUMN_TASK_STATE_RUNNING)))) {
+  } else if (OB_FAIL(conn.start_transaction())) {
+  } else {
+    conn.get_session().set_table_name_hidden(false);
+    const int work_ret = conn.execute_write(sql.string(), recovered);
+    ret = finish_ai_worker_transaction(conn, work_ret);
+    if (OB_SUCC(ret) && recovered > 0) {
+      LOG_INFO("AI worker recovered startup leases", K(recovered));
     }
   }
   return ret;
@@ -878,7 +904,9 @@ int writeback_ai_task_group(observer::ObInnerSQLConnection &conn,
   return ret;
 }
 
-int process_one_ai_task(bool &did_work,
+int process_one_ai_task(lib::ObMutex &lease_recovery_mutex,
+                        std::atomic<bool> &initial_leases_recovered,
+                        bool &did_work,
                         int64_t &next_wait_us)
 {
   int ret = OB_SUCCESS;
@@ -911,6 +939,20 @@ int process_one_ai_task(bool &did_work,
     conn->set_user_timeout(AI_WORKER_METADATA_QUERY_TIMEOUT_US);
   }
 
+  if (OB_SUCC(ret) && !initial_leases_recovered.load(std::memory_order_acquire)) {
+    // The instance owns its local task table. Recover leases from the
+    // preceding runtime before any worker can claim a group.
+    lib::ObMutexGuard recovery_guard(lease_recovery_mutex);
+    ret = recovery_guard.get_ret();
+    if (OB_SUCC(ret) && !initial_leases_recovered.load(std::memory_order_relaxed)) {
+      if (OB_FAIL(recover_ai_task_leases(*conn))) {
+        next_wait_us = AI_WORKER_STARTUP_RETRY_US;
+        LOG_WARN("failed to recover AI worker startup leases", K(ret));
+      } else {
+        initial_leases_recovered.store(true, std::memory_order_release);
+      }
+    }
+  }
   if (OB_SUCC(ret)
       && OB_FAIL(find_ai_task_candidate(
              *conn, allocator, found, table_id, rowkey_predicate,
@@ -1062,7 +1104,9 @@ ObAiService::ObAiService()
   : share::ObThreadPool(),
     is_inited_(false),
     worker_cond_(),
-    wakeup_pending_(false)
+    wakeup_pending_(false),
+    lease_recovery_mutex_(),
+    initial_leases_recovered_(false)
 {
 }
 
@@ -1105,6 +1149,7 @@ int ObAiService::init()
     worker_cond_.destroy();
   } else {
     is_inited_ = true;
+    initial_leases_recovered_.store(false, std::memory_order_relaxed);
     LOG_INFO("AI service initialized", K(worker_thread_count));
   }
   return ret;
@@ -1184,7 +1229,11 @@ int ObAiService::process_one_round_(bool &did_work, int64_t &next_wait_us)
   if (OB_ISNULL(GCTX.schema_service_)) {
     ret = OB_NOT_INIT;
     LOG_WARN("schema service is null for AI worker", K(ret));
-  } else if (OB_FAIL(process_one_ai_task(did_work, next_wait_us))) {
+  } else if (!initial_leases_recovered_.load(std::memory_order_acquire)
+             && !server_is_write_enabled()) {
+    next_wait_us = AI_WORKER_STARTUP_RETRY_US;
+  } else if (OB_FAIL(process_one_ai_task(lease_recovery_mutex_, initial_leases_recovered_,
+                                         did_work, next_wait_us))) {
     LOG_WARN("failed to process centralized AI task", K(ret));
   }
   return ret;
