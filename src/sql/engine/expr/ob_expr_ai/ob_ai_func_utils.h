@@ -66,7 +66,8 @@ public:
                          common::ObString &model, 
                          common::ObArray<ObString> &contents,
                          common::ObIJsonBase *&config,
-                         common::ObIJsonBase *&body) override;
+                         common::ObIJsonBase *&body,
+                         bool typed_input) override;
     virtual int parse_output(common::ObIAllocator &allocator,
                              common::ObIJsonBase *http_response,
                              common::ObIJsonBase *&result) override;
@@ -117,7 +118,8 @@ public:
                          common::ObString &model,
                          common::ObArray<ObString> &contents,
                          common::ObIJsonBase *&config,
-                         common::ObIJsonBase *&body) override;
+                         common::ObIJsonBase *&body,
+                         bool typed_input) override;
     virtual int parse_output(common::ObIAllocator &allocator,
                              common::ObIJsonBase *http_response,
                              common::ObIJsonBase *&result) override;
@@ -166,7 +168,8 @@ public:
                          common::ObString &model, 
                          common::ObArray<ObString> &contents,
                          common::ObIJsonBase *&config,
-                         common::ObIJsonBase *&body) override;
+                         common::ObIJsonBase *&body,
+                         bool typed_input) override;
     virtual int parse_output(common::ObIAllocator &allocator,
                              common::ObIJsonBase *http_response,
                              common::ObIJsonBase *&result) override;
@@ -367,9 +370,11 @@ public:
    int call_completion(ObString &prompt, ObIJsonBase *&config, ObString &result);
    int call_completion_vector(ObArray<ObString> &prompts, ObIJsonBase *&config, ObArray<ObString> &results);
    // dense_embedding
-   int call_dense_embedding(ObString &content, ObIJsonBase *&config, ObString &result);
+   int call_dense_embedding(ObString &content, ObIJsonBase *&config, ObString &result,
+                            bool typed_input = false);
    int call_dense_embedding_vector(ObArray<ObString> &contents, ObIJsonBase *&config, ObArray<ObString> &results);
-   int call_dense_embedding_vector_v2(ObArray<ObString> &contents, ObIJsonBase *&config, ObArray<ObString> &results);
+   int call_dense_embedding_vector_v2(ObArray<ObString> &contents, ObIJsonBase *&config,
+                                      ObArray<ObString> &results, bool typed_input = false);
    // rerank
    int call_rerank(ObString &query, ObIJsonBase *contents, ObIJsonBase *&results);
  private:
