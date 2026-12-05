@@ -26,7 +26,9 @@
 #include "share/ob_server_struct.h"
 #include "share/ob_thread_pool.h"
 #include "lib/worker.h"
+#include "lib/lock/ob_mutex.h"
 #include "lib/lock/ob_thread_cond.h"
+#include <atomic>
 
 namespace oceanbase
 {
@@ -69,6 +71,8 @@ private:
   bool is_inited_;
   common::ObThreadCond worker_cond_;
   bool wakeup_pending_;
+  lib::ObMutex lease_recovery_mutex_;
+  std::atomic<bool> initial_leases_recovered_;
   DISALLOW_COPY_AND_ASSIGN(ObAiService);
 };
 

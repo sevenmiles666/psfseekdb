@@ -23,6 +23,7 @@ parser.add_argument("binary", type=Path)
 parser.add_argument("out", type=Path)
 parser.add_argument("--db-port", type=int, default=2883)
 parser.add_argument("--mock-port", type=int, default=19132)
+parser.add_argument("--recovery-timeout", type=float, default=335)
 parser.add_argument("--only", choices=("routes", "c3"))
 parser.add_argument("--c3-only", action="store_const", const="c3", dest="only")
 args = parser.parse_args()
@@ -35,6 +36,7 @@ lock = Lock()
 counts = Counter()
 milestones = {}
 gates = {name: Event() for name in ("update-old", "reuse-old", "restart-old")}
+recovery_gate = Event()
 vectors = {"seed": [0, 1, 0, 0], "filler": [0, 0, 0, 1], "new": [1, 0, 0, 0],
            "old": [0, 0, 1, 0]}
 statement_log = (out / "sql.jsonl").open("w", buffering=1)
@@ -63,7 +65,10 @@ class Mock(BaseHTTPRequestHandler):
             counts[token] += 1
             attempt = counts[token]
         event("mock_start", token=token, attempt=attempt)
-        if token in gates and attempt == 1 and not gates[token].wait(30):
+        gate = gates.get(token) if attempt == 1 else None
+        if token == "restart-old" and attempt == 2:
+            gate = recovery_gate
+        if gate is not None and not gate.wait(30):
             event("mock_cancel", token=token, attempt=attempt)
             return
         vec = vectors[token.rsplit("-", 1)[-1]]
@@ -375,11 +380,16 @@ def b3(conn, process):
 
 
 def b3_after_restart(conn, claimed):
+    until(lambda: ("mock_start", "restart-old", 2) in milestones,
+          seconds=args.recovery_timeout, interval=.05)
     snapshot = tasks(conn, log=True)
     assert len(snapshot) == 1 and snapshot[0]["request_id"] == claimed[0]["request_id"], snapshot
+    assert snapshot[0]["lease"] and snapshot[0]["lease"] != claimed[0]["lease"], snapshot
+    assert snapshot[0]["retry_count"] == claimed[0]["retry_count"], snapshot
     assert not point(conn, 30, log=True)["vec"]
-    event("B3_restarted", persisted=snapshot)
-    until(lambda: same_vec(point(conn, 30), "old"), seconds=335, interval=.25)
+    event("B3_reclaimed", persisted=snapshot)
+    recovery_gate.set()
+    until(lambda: same_vec(point(conn, 30), "old"), interval=.02)
     until(lambda: ann(conn, "old")[0]["id"] == 30)
     assert counts["restart-old"] == 2 and not tasks(conn, log=True), counts
     actual = point(conn, 30, log=True)
