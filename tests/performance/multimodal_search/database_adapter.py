@@ -275,10 +275,9 @@ class DatabaseAdapter:
             snapshot_id = checkpoint
         else:
             with self.connection() as conn:
-                self.snapshot(conn)
+                # One read statement uses one snapshot across all routes and the legality check.
                 rows = self.sql(conn, statement, args)
                 snapshot_id = self.epoch + ':' + uuid.uuid4().hex
-                conn.rollback()
         violations = sum(row['legal'] != 1 for row in rows)
         with self.audit_lock:
             self.audit_queries += 1
