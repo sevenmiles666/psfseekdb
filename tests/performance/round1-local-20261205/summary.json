@@ -1,0 +1,36 @@
+{
+  "base_commit": "a88862f636efad179e6ec7252c96d3506e679fec",
+  "candidate_changes": [
+    "AI task state-wise minimum query",
+    "previous B2 rowkey literal correction"
+  ],
+  "build": {
+    "baseline": "passed",
+    "candidate": "passed",
+    "candidate_incremental_seconds": 43.413
+  },
+  "functional": {
+    "baseline": {
+      "passed": 5,
+      "total": 8
+    },
+    "candidate": {
+      "passed": 5,
+      "total": 8
+    },
+    "failed_cases": [
+      "ai_dependency_rollback",
+      "file_import_formats",
+      "typed_embedding_input"
+    ]
+  },
+  "performance": {
+    "baseline": "adapter schema creation failed: 1235 Not supported",
+    "candidate": "adapter schema creation failed: 1235 Not supported; see candidate-adapter.txt",
+    "static_qps": null,
+    "update_qps": null,
+    "score": null
+  },
+  "decision": "Revert scheduler query candidate. Diagnostic workload showed small-queue regressions and only a small large-queue improvement; official QPS did not run. Prioritize function gates and adapter DDL support.",
+  "scope": "One public benchmark attempt per build plus SQL microbenchmark. No formal submission."
+}

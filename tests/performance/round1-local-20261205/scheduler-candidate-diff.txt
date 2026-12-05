@@ -1,0 +1,49 @@
+diff --git a/src/observer/omt/ob_ai_service.cpp b/src/observer/omt/ob_ai_service.cpp
+index dd0847ebc..08b8c9726 100644
+--- a/src/observer/omt/ob_ai_service.cpp
++++ b/src/observer/omt/ob_ai_service.cpp
+@@ -231,17 +231,33 @@ int find_ai_task_candidate(observer::ObInnerSQLConnection &conn,
+           AI_TASK_TABLE_ID, AI_TASK_REQUEST_ID, AI_TASK_ROWKEY_PREDICATE,
+           AI_TASK_ELIGIBLE_TS))) {
+     LOG_WARN("failed to start AI task candidate SQL", K(ret));
+-  } else if (OB_FAIL(append_ai_task_table(sql))) {
+-    LOG_WARN("failed to append centralized AI task table", K(ret));
+-  } else if (OB_SUCC(ret)
+-             && OB_FAIL(sql.append_fmt(
+-                    " WHERE `%s` IN (%d, %d, %d)"
+-                    " ORDER BY `%s` LIMIT 1",
+-                    AI_TASK_STATE,
+-                    static_cast<int>(schema::AI_COLUMN_TASK_STATE_PENDING),
+-                    static_cast<int>(schema::AI_COLUMN_TASK_STATE_RETRY),
+-                    static_cast<int>(schema::AI_COLUMN_TASK_STATE_RUNNING),
+-                    AI_TASK_ELIGIBLE_TS))) {
++  } else if (OB_FAIL(sql.append("("))) {
++    LOG_WARN("failed to start AI task candidate ranges", K(ret));
++  }
++  // With (state, eligible_ts), each equality range is already time ordered.
++  // Merge only the earliest row from each state, including future lease expiry.
++  const int states[] = {
++      static_cast<int>(schema::AI_COLUMN_TASK_STATE_PENDING),
++      static_cast<int>(schema::AI_COLUMN_TASK_STATE_RETRY),
++      static_cast<int>(schema::AI_COLUMN_TASK_STATE_RUNNING)};
++  for (int64_t i = 0; OB_SUCC(ret) && i < 3; ++i) {
++    if (i > 0 && OB_FAIL(sql.append(" UNION ALL "))) {
++      LOG_WARN("failed to append AI candidate union", K(ret));
++    } else if (OB_FAIL(sql.append_fmt(
++                   "(SELECT `%s`, `%s`, `%s`, `%s` FROM ",
++                   AI_TASK_TABLE_ID, AI_TASK_REQUEST_ID,
++                   AI_TASK_ROWKEY_PREDICATE, AI_TASK_ELIGIBLE_TS))) {
++      LOG_WARN("failed to append AI candidate projection", K(ret));
++    } else if (OB_FAIL(append_ai_task_table(sql))) {
++      LOG_WARN("failed to append centralized AI task table", K(ret));
++    } else if (OB_FAIL(sql.append_fmt(
++                   " WHERE `%s` = %d ORDER BY `%s` LIMIT 1)",
++                   AI_TASK_STATE, states[i], AI_TASK_ELIGIBLE_TS))) {
++      LOG_WARN("failed to append AI candidate range", K(ret));
++    }
++  }
++  if (OB_SUCC(ret) && OB_FAIL(sql.append_fmt(
++          ") AS __ai_candidates ORDER BY `%s` LIMIT 1", AI_TASK_ELIGIBLE_TS))) {
+     LOG_WARN("failed to finish AI task candidate SQL", K(ret));
+   }
+ 

@@ -6,7 +6,7 @@
     {
       "id": "B2-01",
       "topic": "AI任务字符串主键跨SQL模式回写",
-      "status": "implemented_not_database_validated",
+      "status": "compiled_official_suite_attempted",
       "conversation": [
         {
           "role": "user",
@@ -31,8 +31,66 @@
           "普通主键"
         ]
       },
-      "limitations": "尚未编译候选并运行数据库回归。预期结果文件为手工编写；没有性能收益测量。学生的技术判断及结果复盘尚待后续真实对话补充。",
+      "limitations": "候选编译通过。官方功能套件5/8，通过情况与基线相同。字符串主键专项用例未运行。",
       "assistant_analysis": "第一轮检查 B2 旧任务回写。写入会话生成的主键条件随后按 AI 定义的 SQL 模式解析，字符串转义可能改变匹配的主键。复用现有字符十六进制输出以保持字节、字符集和排序规则。"
+    },
+    {
+      "id": "C3-01",
+      "topic": "AI任务最早候选的索引访问",
+      "status": "measured_and_rejected",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我的意思是第一轮性能优化，并且本地自测一次"
+        }
+      ],
+      "assistant_analysis": "调度器对状态列表使用 IN，再按 eligible_ts 取最早任务。现有索引为 (state, eligible_ts)。候选改成按每个状态取最早一条，再合并至多三条，保留未来重试与租约到期的唤醒时间。收益待 seekdb 对照测量。",
+      "checks": [
+        {
+          "kind": "diagnostic",
+          "engine": "Python sqlite3",
+          "passed_cases": 80,
+          "scope": "最早时间等价，覆盖空队列、并列、未来任务、排除的状态；未衡量seekdb性能"
+        }
+      ],
+      "database_validation": {
+        "base_commit": "a88862f636efad179e6ec7252c96d3506e679fec",
+        "candidate_changes": [
+          "AI task state-wise minimum query",
+          "previous B2 rowkey literal correction"
+        ],
+        "build": {
+          "baseline": "passed",
+          "candidate": "passed",
+          "candidate_incremental_seconds": 43.413
+        },
+        "functional": {
+          "baseline": {
+            "passed": 5,
+            "total": 8
+          },
+          "candidate": {
+            "passed": 5,
+            "total": 8
+          },
+          "failed_cases": [
+            "ai_dependency_rollback",
+            "file_import_formats",
+            "typed_embedding_input"
+          ]
+        },
+        "performance": {
+          "baseline": "adapter schema creation failed: 1235 Not supported",
+          "candidate": "adapter exited during preflight; see candidate-adapter.log",
+          "static_qps": null,
+          "update_qps": null,
+          "score": null
+        },
+        "decision": "Revert scheduler query candidate. Diagnostic workload showed small-queue regressions and only a small large-queue improvement; official QPS did not run. Prioritize function gates and adapter DDL support.",
+        "scope": "One public benchmark attempt per build plus SQL microbenchmark. No formal submission."
+      },
+      "limitations": "SQL微测是诊断，不能替代官方静态/持续更新压测。学生结果复盘尚待后续真实对话。",
+      "result_summary": "真实seekdb SQL微测，原查询/候选中位毫秒：3行0.3794/0.3814；1000行0.3579/0.3726；10000行0.4816/0.4576。按队列规模收益不一致，撤回性能改写。官方压测前置建表失败，无QPS。"
     }
   ]
 }

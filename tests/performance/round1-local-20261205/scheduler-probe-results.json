@@ -1,0 +1,795 @@
+{
+  "engine": "candidate seekdb",
+  "scope": "diagnostic SQL only; not official QPS",
+  "samples": [
+    {
+      "rows": 3,
+      "median_ms": {
+        "before": 0.3794234999077162,
+        "candidate": 0.3814499998497922
+      },
+      "raw_ms": {
+        "before": [
+          0.6162099998618942,
+          0.47248300006685895,
+          0.4781560000992613,
+          0.3323920000184444,
+          0.45346699971560156,
+          0.3409420000934915,
+          0.3273860002082074,
+          0.34486000004108064,
+          0.30408200018428033,
+          0.5840460003128101,
+          0.3853110001728055,
+          0.27809799985334394,
+          0.2944130001196754,
+          0.48459600020578364,
+          0.5494719998750952,
+          0.32803900012368103,
+          0.3011959997820668,
+          0.38392799979192205,
+          0.36615999988498515,
+          0.5925410000600095,
+          0.5940099999861559,
+          0.32494200013388763,
+          0.3100409999206022,
+          0.2861469997696986,
+          0.2809549996527494,
+          0.44747999982064357,
+          0.3749190000235103,
+          0.43159699998795986,
+          0.4790589996446215,
+          0.5302600002323743
+        ],
+        "candidate": [
+          0.5391099998632853,
+          0.4195020001134253,
+          0.3830059999927471,
+          0.35164200016879477,
+          0.4967739996573073,
+          0.5244890003268665,
+          0.31663700019635144,
+          0.3719460000866093,
+          0.556882000182668,
+          0.610649000009289,
+          0.38658899984511663,
+          0.2877369997804635,
+          0.3064970001105394,
+          0.2830849998645135,
+          0.5192859998714994,
+          0.3708240001287777,
+          0.2983099998346006,
+          0.3336639997542079,
+          0.35031800007345737,
+          0.4396019999148848,
+          0.37989399970683735,
+          0.3476649999356596,
+          0.3056519999518059,
+          0.297307999971963,
+          0.2978100001200801,
+          0.4982599998584192,
+          0.6164339997667412,
+          0.6037020002622739,
+          0.507123999796022,
+          0.5886209996788239
+        ]
+      },
+      "plans": {
+        "before": [
+          [
+            "================================================================="
+          ],
+          [
+            "|ID|OPERATOR              |NAME           |EST.ROWS|EST.TIME(us)|"
+          ],
+          [
+            "-----------------------------------------------------------------"
+          ],
+          [
+            "|0 |NESTED-LOOP JOIN      |               |1       |23          |"
+          ],
+          [
+            "|1 |\u251c\u2500SUBPLAN SCAN        |VIEW1          |1       |7           |"
+          ],
+          [
+            "|2 |\u2502 \u2514\u2500TOP-N SORT        |               |1       |7           |"
+          ],
+          [
+            "|3 |\u2502   \u2514\u2500TABLE RANGE SCAN|tasks(schedule)|3       |7           |"
+          ],
+          [
+            "|4 |\u2514\u2500TABLE GET           |tasks          |1       |16          |"
+          ],
+          [
+            "================================================================="
+          ],
+          [
+            "Outputs & filters:"
+          ],
+          [
+            "-------------------------------------"
+          ],
+          [
+            "  0 - output([VIEW1.tasks.id], [VIEW1.tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      conds(nil), nl_params_([VIEW1.tasks.id(:0)]), use_batch=true"
+          ],
+          [
+            "  1 - output([VIEW1.tasks.id], [VIEW1.tasks.eligible_ts]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([VIEW1.tasks.id], [VIEW1.tasks.eligible_ts])"
+          ],
+          [
+            "  2 - output([tasks.id], [tasks.eligible_ts]), filter(nil), rowset=16"
+          ],
+          [
+            "      sort_keys([tasks.eligible_ts, ASC]), topn(1)"
+          ],
+          [
+            "  3 - output([tasks.id], [tasks.eligible_ts]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts]), partitions(p0)"
+          ],
+          [
+            "      is_index_back=false, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(0,MIN,MIN ; 0,MAX,MAX), (1,MIN,MIN ; 1,MAX,MAX), (2,MIN,MIN ; 2,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state IN (0, 1, 2)])"
+          ],
+          [
+            "  4 - output([tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([GROUP_ID], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      is_index_back=false, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.id]), range(MIN ; MAX), "
+          ],
+          [
+            "      range_cond([tasks.id = :0])"
+          ]
+        ],
+        "candidate": [
+          [
+            "==============================================================="
+          ],
+          [
+            "|ID|OPERATOR            |NAME           |EST.ROWS|EST.TIME(us)|"
+          ],
+          [
+            "---------------------------------------------------------------"
+          ],
+          [
+            "|0 |TOP-N SORT          |               |1       |22          |"
+          ],
+          [
+            "|1 |\u2514\u2500UNION ALL         |               |3       |21          |"
+          ],
+          [
+            "|2 |  \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|3 |  \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|4 |  \u2514\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "==============================================================="
+          ],
+          [
+            "Outputs & filters:"
+          ],
+          [
+            "-------------------------------------"
+          ],
+          [
+            "  0 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      sort_keys([UNION([2]), ASC]), topn(1)"
+          ],
+          [
+            "  1 - output([UNION([2])], [UNION([1])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "  2 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(0,MIN,MIN ; 0,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 0])"
+          ],
+          [
+            "  3 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(1,MIN,MIN ; 1,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 1])"
+          ],
+          [
+            "  4 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(2,MIN,MIN ; 2,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 2])"
+          ]
+        ]
+      }
+    },
+    {
+      "rows": 1000,
+      "median_ms": {
+        "before": 0.3578979999474541,
+        "candidate": 0.3725624999333377
+      },
+      "raw_ms": {
+        "before": [
+          0.3045820003535482,
+          0.45361499996943166,
+          0.4234399998495064,
+          0.32489299974258756,
+          0.3609290001804766,
+          0.32267400001728674,
+          0.3588820000004489,
+          0.31420300001627766,
+          0.30684100011058035,
+          0.35691399989445927,
+          0.32481500011272146,
+          0.3459360000306333,
+          0.47750900012033526,
+          0.4668219999075518,
+          0.6276250001064909,
+          0.3989379997619835,
+          0.43525899991436745,
+          0.40780300014375825,
+          0.5445520000648685,
+          0.3401919998395897,
+          0.3508569998302846,
+          0.35432100003163214,
+          0.3061729998989904,
+          0.34978599978785496,
+          0.43274700010442757,
+          0.3441819999352447,
+          0.33019400007106015,
+          0.4486289999476867,
+          0.3763990002880746,
+          0.5600439999398077
+        ],
+        "candidate": [
+          0.2971029998661834,
+          0.4424340004334226,
+          0.5848300002071483,
+          0.4577479999170464,
+          0.33959300026253914,
+          0.3297719999864057,
+          0.3353570000399486,
+          0.32289000000673695,
+          0.39329800029008766,
+          0.3654490001281374,
+          0.32638499988024705,
+          0.3023639997081773,
+          0.4593970002133574,
+          0.4564129999380384,
+          0.6463599997914571,
+          0.47807600003579864,
+          0.48677299992050393,
+          0.4160769999543845,
+          0.4388229999676696,
+          0.3459250001469627,
+          0.30149999975037645,
+          0.29832000018359395,
+          0.29412799995043315,
+          0.3185919999850739,
+          0.32829900010256097,
+          0.37967599973853794,
+          0.31404599985762616,
+          0.49224199983655126,
+          0.4084600000169303,
+          0.44563500023286906
+        ]
+      },
+      "plans": {
+        "before": [
+          [
+            "==================================================================="
+          ],
+          [
+            "|ID|OPERATOR                |NAME           |EST.ROWS|EST.TIME(us)|"
+          ],
+          [
+            "-------------------------------------------------------------------"
+          ],
+          [
+            "|0 |LIMIT                   |               |1       |22          |"
+          ],
+          [
+            "|1 |\u2514\u2500MERGE DISTINCT        |               |1       |22          |"
+          ],
+          [
+            "|2 |  \u2514\u2500SORT                |               |1       |22          |"
+          ],
+          [
+            "|3 |    \u2514\u2500UNION ALL         |               |3       |21          |"
+          ],
+          [
+            "|4 |      \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|5 |      \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|6 |      \u2514\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "==================================================================="
+          ],
+          [
+            "Outputs & filters:"
+          ],
+          [
+            "-------------------------------------"
+          ],
+          [
+            "  0 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      limit(1), offset(nil)"
+          ],
+          [
+            "  1 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      distinct([UNION([2])], [UNION([1])], [UNION([3])])"
+          ],
+          [
+            "  2 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      sort_keys([UNION([2]), ASC], [UNION([1]), ASC], [UNION([3]), ASC])"
+          ],
+          [
+            "  3 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "  4 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(0,MIN,MIN ; 0,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 0])"
+          ],
+          [
+            "  5 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(1,MIN,MIN ; 1,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 1])"
+          ],
+          [
+            "  6 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(2,MIN,MIN ; 2,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 2])"
+          ]
+        ],
+        "candidate": [
+          [
+            "==============================================================="
+          ],
+          [
+            "|ID|OPERATOR            |NAME           |EST.ROWS|EST.TIME(us)|"
+          ],
+          [
+            "---------------------------------------------------------------"
+          ],
+          [
+            "|0 |TOP-N SORT          |               |1       |22          |"
+          ],
+          [
+            "|1 |\u2514\u2500UNION ALL         |               |3       |21          |"
+          ],
+          [
+            "|2 |  \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|3 |  \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|4 |  \u2514\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "==============================================================="
+          ],
+          [
+            "Outputs & filters:"
+          ],
+          [
+            "-------------------------------------"
+          ],
+          [
+            "  0 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      sort_keys([UNION([2]), ASC]), topn(1)"
+          ],
+          [
+            "  1 - output([UNION([2])], [UNION([1])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "  2 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(0,MIN,MIN ; 0,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 0])"
+          ],
+          [
+            "  3 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(1,MIN,MIN ; 1,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 1])"
+          ],
+          [
+            "  4 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(2,MIN,MIN ; 2,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 2])"
+          ]
+        ]
+      }
+    },
+    {
+      "rows": 10000,
+      "median_ms": {
+        "before": 0.48159850007323257,
+        "candidate": 0.4575764999117382
+      },
+      "raw_ms": {
+        "before": [
+          0.7142879999264551,
+          0.5680639997081016,
+          1.0454559997015167,
+          0.6752790000064124,
+          0.5543289998968248,
+          0.5366720001802605,
+          0.4676309999922523,
+          0.5315160001373442,
+          0.46302000009745825,
+          0.3878349998558406,
+          0.32366599998567835,
+          0.6811000002926448,
+          0.473668000267935,
+          0.5015100000491657,
+          0.4839849998461432,
+          0.45529399994848063,
+          0.5212010000832379,
+          0.3351999998812971,
+          0.3388119998817274,
+          0.3869119996124937,
+          0.3775270001824538,
+          0.3513460001158819,
+          0.4633439998542599,
+          0.4189430001133587,
+          0.3075280001212377,
+          0.47967099999368656,
+          0.5427149999377434,
+          0.4835260001527786,
+          0.5124929998601147,
+          0.5775949998678698
+        ],
+        "candidate": [
+          0.461075999737659,
+          0.4543109998849104,
+          0.5528289998437685,
+          0.4652669999813952,
+          0.6344129997160053,
+          0.465474000066024,
+          0.4702490000454418,
+          0.6195480000315001,
+          0.3903970000465051,
+          0.40375600019615376,
+          0.46318700015035574,
+          0.36210700000083307,
+          0.38912199988772045,
+          0.45185799990576925,
+          0.460841999938566,
+          0.40492600010111346,
+          0.42913099969155155,
+          0.354725999841321,
+          0.5479599999489437,
+          0.48915099978330545,
+          0.41561699981684797,
+          0.3779789999498462,
+          0.431391000347503,
+          0.479540000014822,
+          0.315890999900148,
+          0.3146939998259768,
+          0.4673480002566066,
+          0.5336560002433544,
+          0.4360830002951843,
+          0.504787999943801
+        ]
+      },
+      "plans": {
+        "before": [
+          [
+            "==================================================================="
+          ],
+          [
+            "|ID|OPERATOR                |NAME           |EST.ROWS|EST.TIME(us)|"
+          ],
+          [
+            "-------------------------------------------------------------------"
+          ],
+          [
+            "|0 |LIMIT                   |               |1       |22          |"
+          ],
+          [
+            "|1 |\u2514\u2500MERGE DISTINCT        |               |1       |22          |"
+          ],
+          [
+            "|2 |  \u2514\u2500SORT                |               |1       |22          |"
+          ],
+          [
+            "|3 |    \u2514\u2500UNION ALL         |               |3       |21          |"
+          ],
+          [
+            "|4 |      \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|5 |      \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|6 |      \u2514\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "==================================================================="
+          ],
+          [
+            "Outputs & filters:"
+          ],
+          [
+            "-------------------------------------"
+          ],
+          [
+            "  0 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      limit(1), offset(nil)"
+          ],
+          [
+            "  1 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      distinct([UNION([2])], [UNION([1])], [UNION([3])])"
+          ],
+          [
+            "  2 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      sort_keys([UNION([2]), ASC], [UNION([1]), ASC], [UNION([3]), ASC])"
+          ],
+          [
+            "  3 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "  4 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(0,MIN,MIN ; 0,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 0])"
+          ],
+          [
+            "  5 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(1,MIN,MIN ; 1,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 1])"
+          ],
+          [
+            "  6 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(2,MIN,MIN ; 2,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 2])"
+          ]
+        ],
+        "candidate": [
+          [
+            "==============================================================="
+          ],
+          [
+            "|ID|OPERATOR            |NAME           |EST.ROWS|EST.TIME(us)|"
+          ],
+          [
+            "---------------------------------------------------------------"
+          ],
+          [
+            "|0 |TOP-N SORT          |               |1       |22          |"
+          ],
+          [
+            "|1 |\u2514\u2500UNION ALL         |               |3       |21          |"
+          ],
+          [
+            "|2 |  \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|3 |  \u251c\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "|4 |  \u2514\u2500TABLE RANGE SCAN|tasks(schedule)|1       |7           |"
+          ],
+          [
+            "==============================================================="
+          ],
+          [
+            "Outputs & filters:"
+          ],
+          [
+            "-------------------------------------"
+          ],
+          [
+            "  0 - output([UNION([1])], [UNION([2])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "      sort_keys([UNION([2]), ASC]), topn(1)"
+          ],
+          [
+            "  1 - output([UNION([2])], [UNION([1])], [UNION([3])]), filter(nil), rowset=16"
+          ],
+          [
+            "  2 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(0,MIN,MIN ; 0,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 0])"
+          ],
+          [
+            "  3 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(1,MIN,MIN ; 1,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 1])"
+          ],
+          [
+            "  4 - output([tasks.id], [tasks.eligible_ts], [tasks.payload]), filter(nil), rowset=16"
+          ],
+          [
+            "      access([tasks.id], [tasks.eligible_ts], [tasks.payload]), partitions(p0)"
+          ],
+          [
+            "      limit(1), offset(nil), is_index_back=true, is_global_index=false, "
+          ],
+          [
+            "      range_key([tasks.state], [tasks.eligible_ts], [tasks.id]), range(2,MIN,MIN ; 2,MAX,MAX), "
+          ],
+          [
+            "      range_cond([tasks.state = 2])"
+          ]
+        ]
+      }
+    }
+  ]
+}
