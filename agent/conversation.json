@@ -20,6 +20,10 @@
       "design": {
         "thread_id": "01a2458f-c09f-7111-9a47-ea4a4a6d70e1",
         "session_file_relative_to_codex_sessions": "2026/12/05/rollout-2026-12-05T17-36-18-01a2458f-c09f-7111-9a47-ea4a4a6d70e1.jsonl"
+      },
+      "local_qps": {
+        "thread_id": "01a19f27-3636-7433-a6d1-dba1fa0d95c5",
+        "session_file_relative_to_codex_sessions": "2026/11/03/rollout-2026-11-03T10-05-09-01a19f27-3636-7433-a6d1-dba1fa0d95c5.jsonl"
       }
     },
     "message_text_json_pointer": "/payload/content/0/text",
@@ -153,6 +157,41 @@
         "role": "user",
         "timestamp_utc": "2026-12-05T06:12:36.647Z",
         "content_sha256": "599cb543fd477184ce0b253c5c8d8a77e771223c783401925f8e82c815fe58ad"
+      },
+      "msg_01a24659-77b3-7220-9601-3a8cff0a49e2": {
+        "transcript": "local_qps",
+        "jsonl_line": 17399,
+        "role": "user",
+        "timestamp_utc": "2026-12-05T13:16:38.195Z",
+        "content_sha256": "92529358e220c894444b2ecace9f84f159147c90adb6b177a0c29526a577fadd"
+      },
+      "msg_0235b545e5655df2016b140edadbc887d2814435dcb9a77161": {
+        "transcript": "local_qps",
+        "jsonl_line": 17434,
+        "role": "assistant",
+        "timestamp_utc": "2026-12-05T13:17:32.639Z",
+        "content_sha256": "a32c86a3b1471f1ba33b109b90f5188efba7f3eb2fdbf3e87341a32516719ce2"
+      },
+      "msg_01a2465e-f6d8-7ae1-b9cc-19f22dc53b50": {
+        "transcript": "local_qps",
+        "jsonl_line": 17441,
+        "role": "user",
+        "timestamp_utc": "2026-12-05T13:22:38.424Z",
+        "content_sha256": "946c28cbb0b305c2336a1b00a7fa45ec64a425720c46159a92781a20e6dbd525"
+      },
+      "msg_0235b545e5655df2016b14104de7d087d2b0c0eeb31cd53d28": {
+        "transcript": "local_qps",
+        "jsonl_line": 17477,
+        "role": "assistant",
+        "timestamp_utc": "2026-12-05T13:23:27.567Z",
+        "content_sha256": "28673f932856a56c73e11b9d8c4b3fa890cef4b1e6f6fd59d117edb0385bcb41"
+      },
+      "msg_0235b545e5655df2016b141071878487d2af3b5be1d8218d42": {
+        "transcript": "local_qps",
+        "jsonl_line": 17493,
+        "role": "assistant",
+        "timestamp_utc": "2026-12-05T13:24:10.802Z",
+        "content_sha256": "eab0cbba0add8cdc1560aa1da9fe527f5866647126246f7ea46a4cfa4e0a95f2"
       }
     }
   },
@@ -1193,6 +1232,51 @@
           ]
         }
       ]
+    },
+    {
+      "id": 21,
+      "topic": "静态和持续更新 QPS 的版本对照与连接复用",
+      "domain": "查询执行与性能",
+      "status": "连接复用代码检查通过，端到端静态与持续更新 QPS 待自测",
+      "participant_evidence": {
+        "quote_ids": [
+          "21-qps-regression",
+          "21-qps-priority"
+        ],
+        "supported_role": "报告最高指标 91，提出优先比较静态和动态 QPS、先核对历史版本并明确由本人执行下一轮本地自测",
+        "independent_experiment_execution": "本轮尚未执行",
+        "post_second_round_technical_review": "待实际压测"
+      },
+      "experiment_plan_quote_ids": [
+        "21-pool-plan",
+        "21-paired-benchmark"
+      ],
+      "baseline_result_quote_id": "21-history",
+      "adopted_iteration_quote_ids": [],
+      "latest_result_quote_id": "21-pool-checks",
+      "technical_assessment": {
+        "author": "assistant",
+        "interpretation": "版本回顾后仅调整普通查询的连接生命周期。连接初始化执行五条会话设置，成功的自动提交查询释放后可复用连接。模拟连接检查覆盖并发独占、闲置数量上限、失败连接丢弃及清理。",
+        "remaining": "91 是用户报告的指标。87.40 和 65.55 是历史本地结果，缺少与 91 的同机配对。候选缺少正式负载的静态与持续更新 QPS，复测使用相同二进制、数据、并发和评测脚本。"
+      },
+      "evidence": [
+        {
+          "path": "tests/performance/multimodal_search/local_validation/c2-baseline/benchmark/summary.json",
+          "static_qps": 44.05,
+          "update_qps": 43.35,
+          "root": "repository",
+          "recorded_in_commit": "08d5cf4e8",
+          "sha256": "76011c8cf9a6447b784f387090335cafa70c4a7679f8ff54f952f2e38d650d72"
+        },
+        {
+          "path": "tests/performance/multimodal_search/local_validation/c2-candidate/benchmark/summary.json",
+          "static_qps": 33.7,
+          "update_qps": 31.85,
+          "root": "repository",
+          "recorded_in_commit": "08d5cf4e8",
+          "sha256": "633f09cbe1d15f389a38895bd2d08b12128bde7ae2102fb7bc6ff97cf8248a29"
+        }
+      ]
     }
   ],
   "previous_unit_index": [
@@ -1269,7 +1353,8 @@
         8,
         9,
         10,
-        20
+        20,
+        21
       ]
     },
     {
@@ -1279,7 +1364,8 @@
         5,
         16,
         19,
-        20
+        20,
+        21
       ]
     },
     {
@@ -3477,15 +3563,87 @@
         "end": 3009,
         "relation": "助手第二轮实测复盘"
       }
+    },
+    {
+      "id": "21-qps-regression",
+      "role": "user",
+      "content": "现在比对8a8b8d53f1ca24的性能部分有什么问题，为什么分数降低了，目前最高分是91.我们的瓶颈是哪一部份，可以怎么优化",
+      "characters": 64,
+      "source": {
+        "message_id": "msg_01a24659-77b3-7220-9601-3a8cff0a49e2",
+        "start": 0,
+        "end": 64,
+        "relation": "学生报告当前最高指标并追问版本退化和瓶颈"
+      }
+    },
+    {
+      "id": "21-pool-plan",
+      "role": "assistant",
+      "content": "**如果正式评测允许使用参赛方 Adapter，优先试有界连接池。** 将 5 条会话设置移到建连时，同时验证连接复用后的事务状态和会话隔离。",
+      "characters": 71,
+      "source": {
+        "message_id": "msg_0235b545e5655df2016b140edadbc887d2814435dcb9a77161",
+        "start": 1114,
+        "end": 1185,
+        "relation": "助手建议减少查询连接初始化开销"
+      }
+    },
+    {
+      "id": "21-qps-priority",
+      "role": "user",
+      "content": "query相关的前面的超时错误已经说了，不需要管，现在重点是静态qps和动态qps的分数，看看前面是否有版本比当前的更好，没有的话进行优化，优化完成后告诉我，我来进行本地自测",
+      "characters": 87,
+      "source": {
+        "message_id": "msg_01a2465e-f6d8-7ae1-b9cc-19f22dc53b50",
+        "start": 0,
+        "end": 87,
+        "relation": "学生明确静态和动态吞吐优先并要求先查历史版本"
+      }
+    },
+    {
+      "id": "21-history",
+      "role": "assistant",
+      "content": "现有记录里，旧基线的有效 QPS 是 87.40，另一个候选是 65.55。没有找到旧版在同环境下超过当前 91 分的证据。我会在当前版本上复用普通检索的数据库连接，减少每次请求重复建连和执行 5 条会话设置的开销。",
+      "characters": 108,
+      "source": {
+        "message_id": "msg_0235b545e5655df2016b14104de7d087d2b0c0eeb31cd53d28",
+        "start": 0,
+        "end": 108,
+        "relation": "助手核对已有 QPS 记录并决定保留当前版本作为基线"
+      }
+    },
+    {
+      "id": "21-pool-checks",
+      "role": "assistant",
+      "content": "新版让静态和持续更新场景的普通查询**复用数据库连接**。每条连接首次建立时执行 5 条会话设置，后续请求直接复用。并发查询独占各自借到的连接，写入和显式快照仍走专用连接。已检查并发借用、连接回收和重置清理。**实际 QPS 提升还要等你压测。**",
+      "characters": 124,
+      "source": {
+        "message_id": "msg_0235b545e5655df2016b141071878487d2af3b5be1d8218d42",
+        "start": 150,
+        "end": 274,
+        "relation": "助手说明实现和已核对项"
+      }
+    },
+    {
+      "id": "21-paired-benchmark",
+      "role": "assistant",
+      "content": "重点比较 `scenarios.static.query_qps` 和 `scenarios.update.query_qps`，看是哪一项提升，以及两项合计是否超过同机旧版。",
+      "characters": 88,
+      "source": {
+        "message_id": "msg_0235b545e5655df2016b141071878487d2af3b5be1d8218d42",
+        "start": 932,
+        "end": 1020,
+        "relation": "助手给出同机自测验收项"
+      }
     }
   ],
   "local_verification": {
-    "units": 20,
-    "quotes": 142,
-    "distinct_quote_texts": 142,
+    "units": 21,
+    "quotes": 148,
+    "distinct_quote_texts": 148,
     "longest_quote_characters": 180,
-    "participant_topic_quotes": 15,
-    "units_with_participant_topic_quote": 14,
+    "participant_topic_quotes": 17,
+    "units_with_participant_topic_quote": 15,
     "shared_plan_adoption_messages": 2
   }
 }
