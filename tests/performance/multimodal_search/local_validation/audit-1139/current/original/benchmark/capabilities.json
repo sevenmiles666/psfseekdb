@@ -1,0 +1,9 @@
+{
+  "database_ai_columns": true,
+  "typed_image_input": true,
+  "database_fusion": true,
+  "snapshot_reads": true,
+  "ready_includes_indexes": true,
+  "full_process_resources": true,
+  "concurrent_visibility_audit": true
+}

@@ -1,0 +1,70 @@
+{
+  "probe": {
+    "1": {
+      "count": 12,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.61,
+          "p99_ms": 4.454
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 2.288,
+          "p99_ms": 3.98
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.577,
+          "p99_ms": 1.52
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.062,
+          "p99_ms": 0.098
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 3.982,
+          "p99_ms": 5.538
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 0.293,
+          "p99_ms": 0.487
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 7.093,
+          "p99_ms": 9.541
+        }
+      }
+    },
+    "64": {
+      "count": 192,
+      "phases": {
+        "commit_start_to_commit_ack": {
+          "median_ms": 1.477,
+          "p99_ms": 2.687
+        },
+        "commit_ack_to_worker_claim": {
+          "median_ms": 77.027,
+          "p99_ms": 152.275
+        },
+        "worker_claim_to_mock_start": {
+          "median_ms": 0.439,
+          "p99_ms": 0.905
+        },
+        "mock_start_to_mock_return": {
+          "median_ms": 0.065,
+          "p99_ms": 0.542
+        },
+        "mock_return_to_write_visible": {
+          "median_ms": 5.764,
+          "p99_ms": 11.415
+        },
+        "write_visible_to_ann_visible": {
+          "median_ms": 1.322,
+          "p99_ms": 4.11
+        },
+        "commit_ack_to_ann_visible": {
+          "median_ms": 83.915,
+          "p99_ms": 156.08
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "query_qps": 35.15,
+  "query_error_rate": 0.0,
+  "unfinished_query_rate": 0.08344198174706649,
+  "resource_peaks": {
+    "rss_bytes": 502718464,
+    "backlog": 2,
+    "oldest_task_age_seconds": 0.0754
+  },
+  "reasons": [],
+  "p99_ms": 1935.1961550000851,
+  "ready_p99_ms": 962.5252440000622,
+  "checkpoints": [
+    {
+      "seconds": 8.82187601700025,
+      "snapshot_id": "81428474208b4484b8d1a490080bfb6e:snapshot:baa559617b7640cdab149d62d5a8a4cc"
+    },
+    {
+      "seconds": 9.561035729999276,
+      "snapshot_id": "81428474208b4484b8d1a490080bfb6e:snapshot:655c91923dd349698a51dc7997b060aa"
+    },
+    {
+      "seconds": 9.31750760200157,
+      "snapshot_id": "81428474208b4484b8d1a490080bfb6e:snapshot:1a8b7584d3c64cad9b72233364ddbaf3"
+    }
+  ],
+  "passed": true,
+  "score": 35.15,
+  "scoring_mode": "qps_sum"
+}
